@@ -2,7 +2,7 @@
 
 本仓库是 [LINboss666/keil-uvision-cn](https://github.com/LINboss666/keil-uvision-cn) 公开汉化工作的本地增强分支，记录 RC8 的补丁工具、翻译数据、启动器源码、验证截图和发布说明。
 
-> 仓库默认设为 **私有**，用于备份个人本地构建成果。上游 LICENSE 明确说明其仓库只包含本地化脚本和翻译数据，不应包含 Keil/Arm 二进制；因此本仓库 Git 树也不提交任何 Arm 二进制，发布用 ZIP 仅作为私有 Release 附件保存。请勿将修改后的 Arm 程序公开再分发。
+> 本仓库公开分享 RC8 的补丁源码、翻译数据与构建记录。上游 LICENSE 的附加声明指出其仓库只包含本地化脚本和翻译数据，不应提交 Keil/Arm 二进制；因此本仓库 Git 树也不提交任何 Arm 二进制，用户本地构建的完整 ZIP 仅作为 Release 附件提供，供持有相应 Keil 安装与许可的用户测试、备份。Arm、Keil、µVision 等商标与官方二进制归其权利人所有。
 
 ## RC8 改进
 
@@ -13,7 +13,7 @@
 - 原生 C# 启动器 `UV4_ZH_Launcher.cs`：自动把常见 MFC 对话框的 OK/Cancel/Help 改为 确定/取消/帮助，不改系统文件、不注入其他进程。
 - 最终主程序 SHA-256：`178466e5a82fb78bb23eb1d41ec406bcb69154ba4eaf3290f31b8c922b0e4a2f`。
 
-## 私有 Release 附件
+## Release 附件
 
 - Release 标签：`rc8`
 - 附件：`Keil-uVision-CN-RC8.zip`（约 5.7 MB）
