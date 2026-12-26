@@ -1,0 +1,3496 @@
+{
+ "version": 2,
+ "generator": "apply_translation.py (Keil Resource Localization Applier)",
+ "baseline": "docs/BASELINE.md — µVision 5.43.1.0",
+ "original_sha256": "428baf13d15e6760af1618def9c9815c97f0321cc5e459ec7adc4dde41c42f89",
+ "patched_sha256": "40ea75156fe78e1d77007774a734755eda96956cd2aa80e83db1a67cfa9154ca",
+ "targets": [
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 100,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:9",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 101,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:1",
+    "ctl:2"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 128,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:2",
+    "ctl:4",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 129,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:2",
+    "ctl:3",
+    "ctl:4",
+    "ctl:6",
+    "ctl:7",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 132,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:2",
+    "ctl:3",
+    "ctl:5",
+    "ctl:6",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 135,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:11",
+    "ctl:13",
+    "ctl:3",
+    "ctl:5",
+    "ctl:7",
+    "ctl:9",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 139,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:2",
+    "ctl:4",
+    "ctl:5",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 142,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:19",
+    "ctl:20",
+    "ctl:33",
+    "ctl:34"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 145,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 147,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:4",
+    "ctl:6",
+    "ctl:7",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 155,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:7",
+    "ctl:8"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 159,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:8",
+    "ctl:9"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 160,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:1",
+    "ctl:2"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 161,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:24",
+    "ctl:25"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 163,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:24",
+    "ctl:29",
+    "ctl:30",
+    "ctl:41",
+    "ctl:42",
+    "ctl:55"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 164,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 170,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:13",
+    "ctl:14",
+    "ctl:15",
+    "ctl:2",
+    "ctl:4",
+    "ctl:6",
+    "ctl:9",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 172,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:28",
+    "ctl:31",
+    "ctl:38",
+    "ctl:41"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 177,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:7",
+    "ctl:8"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 178,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:21",
+    "ctl:22",
+    "ctl:35",
+    "ctl:36"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 183,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:31",
+    "ctl:38",
+    "ctl:40",
+    "ctl:50",
+    "ctl:51"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 188,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:24",
+    "ctl:4",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 209,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:10",
+    "ctl:11",
+    "ctl:12",
+    "ctl:17",
+    "ctl:19",
+    "ctl:2",
+    "ctl:20",
+    "ctl:21",
+    "ctl:23",
+    "ctl:24",
+    "ctl:25",
+    "ctl:26",
+    "ctl:27",
+    "ctl:28",
+    "ctl:29",
+    "ctl:3",
+    "ctl:30",
+    "ctl:36",
+    "ctl:37",
+    "ctl:38",
+    "ctl:39",
+    "ctl:4",
+    "ctl:40",
+    "ctl:41",
+    "ctl:42",
+    "ctl:43",
+    "ctl:44",
+    "ctl:45",
+    "ctl:46",
+    "ctl:47",
+    "ctl:48",
+    "ctl:49",
+    "ctl:52",
+    "ctl:53",
+    "ctl:54",
+    "ctl:6",
+    "ctl:7",
+    "ctl:8",
+    "ctl:9",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 313,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:1",
+    "ctl:2"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 353,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:21"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 368,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:12",
+    "ctl:13"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 372,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 373,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:12"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 375,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:10",
+    "ctl:11",
+    "ctl:12",
+    "ctl:15",
+    "ctl:16",
+    "ctl:17",
+    "ctl:18",
+    "ctl:19",
+    "ctl:2",
+    "ctl:22",
+    "ctl:23",
+    "ctl:26",
+    "ctl:27",
+    "ctl:28",
+    "ctl:29",
+    "ctl:3",
+    "ctl:30",
+    "ctl:33",
+    "ctl:34",
+    "ctl:35",
+    "ctl:36",
+    "ctl:37",
+    "ctl:4",
+    "ctl:40",
+    "ctl:41",
+    "ctl:42",
+    "ctl:45",
+    "ctl:46",
+    "ctl:47",
+    "ctl:49",
+    "ctl:5",
+    "ctl:51",
+    "ctl:52",
+    "ctl:54",
+    "ctl:55",
+    "ctl:56",
+    "ctl:57",
+    "ctl:58",
+    "ctl:59",
+    "ctl:6",
+    "ctl:61",
+    "ctl:7",
+    "ctl:8",
+    "ctl:9",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 377,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:10",
+    "ctl:11",
+    "ctl:12",
+    "ctl:13",
+    "ctl:14",
+    "ctl:15",
+    "ctl:17",
+    "ctl:18",
+    "ctl:20",
+    "ctl:4",
+    "ctl:5",
+    "ctl:6",
+    "ctl:9",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 379,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:10"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 385,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:3",
+    "ctl:9"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 387,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:5"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 392,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:10",
+    "ctl:11"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 394,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:2",
+    "ctl:3"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 397,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:11",
+    "ctl:5",
+    "ctl:6"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 398,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:10",
+    "ctl:9"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 399,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:2",
+    "ctl:4",
+    "ctl:6",
+    "ctl:7",
+    "ctl:8",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 401,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:3",
+    "ctl:4"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 402,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 403,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:23",
+    "ctl:24"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 420,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:6",
+    "ctl:7"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 432,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:3"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 433,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 442,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:2"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 443,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:1",
+    "ctl:11",
+    "ctl:12",
+    "ctl:13",
+    "ctl:17",
+    "ctl:18",
+    "ctl:5",
+    "ctl:7",
+    "ctl:9",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 445,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:6",
+    "ctl:7"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 446,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:10",
+    "ctl:11",
+    "ctl:13",
+    "ctl:15",
+    "ctl:17",
+    "ctl:19",
+    "ctl:2",
+    "ctl:21",
+    "ctl:22",
+    "ctl:24",
+    "ctl:25",
+    "ctl:26",
+    "ctl:4",
+    "ctl:5",
+    "ctl:6",
+    "ctl:8",
+    "ctl:9",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 451,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:10",
+    "ctl:21",
+    "ctl:22",
+    "ctl:9"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 453,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:16",
+    "ctl:25",
+    "ctl:28",
+    "ctl:35",
+    "ctl:38",
+    "ctl:4",
+    "ctl:5",
+    "ctl:6",
+    "ctl:7",
+    "ctl:8",
+    "ctl:9",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 459,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:10",
+    "ctl:11",
+    "ctl:12",
+    "ctl:13",
+    "ctl:16",
+    "ctl:18",
+    "ctl:20",
+    "ctl:21",
+    "ctl:23",
+    "ctl:3",
+    "ctl:5",
+    "ctl:6",
+    "ctl:7",
+    "ctl:8",
+    "ctl:9",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 461,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:12",
+    "ctl:13",
+    "ctl:14",
+    "ctl:15",
+    "ctl:17",
+    "ctl:18",
+    "ctl:19",
+    "ctl:2",
+    "ctl:21",
+    "ctl:23",
+    "ctl:25",
+    "ctl:3",
+    "ctl:4",
+    "ctl:5",
+    "ctl:6",
+    "ctl:7",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 462,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:13",
+    "ctl:14",
+    "ctl:15",
+    "ctl:17",
+    "ctl:18",
+    "ctl:19",
+    "ctl:20",
+    "ctl:21",
+    "ctl:22",
+    "ctl:23",
+    "ctl:24",
+    "ctl:25",
+    "ctl:4",
+    "ctl:8",
+    "ctl:9",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 465,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:3",
+    "ctl:4",
+    "ctl:5",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 466,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:11",
+    "ctl:13",
+    "ctl:15",
+    "ctl:17",
+    "ctl:19",
+    "ctl:21",
+    "ctl:23",
+    "ctl:24",
+    "ctl:25",
+    "ctl:27",
+    "ctl:29",
+    "ctl:31",
+    "ctl:32",
+    "ctl:34",
+    "ctl:35",
+    "ctl:37",
+    "ctl:38",
+    "ctl:40",
+    "ctl:45",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 468,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:11",
+    "ctl:13",
+    "ctl:7",
+    "ctl:9",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 469,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:4",
+    "ctl:5"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 480,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:3"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 483,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:10",
+    "ctl:11",
+    "ctl:24",
+    "ctl:25"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 495,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:3"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 500,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:1",
+    "ctl:10",
+    "ctl:12",
+    "ctl:14",
+    "ctl:23",
+    "ctl:24",
+    "ctl:25",
+    "ctl:26",
+    "ctl:28",
+    "ctl:3",
+    "ctl:30",
+    "ctl:31",
+    "ctl:32",
+    "ctl:33",
+    "ctl:34",
+    "ctl:35",
+    "ctl:36",
+    "ctl:39",
+    "ctl:42",
+    "ctl:45",
+    "ctl:46",
+    "ctl:49",
+    "ctl:5",
+    "ctl:57",
+    "ctl:58",
+    "ctl:59",
+    "ctl:60",
+    "ctl:61",
+    "ctl:62",
+    "ctl:63",
+    "ctl:67",
+    "ctl:7",
+    "ctl:71",
+    "ctl:75",
+    "ctl:76",
+    "ctl:8",
+    "ctl:80",
+    "ctl:84",
+    "ctl:86",
+    "ctl:88",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 502,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:4",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 510,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:10",
+    "ctl:12",
+    "ctl:14",
+    "ctl:18",
+    "ctl:19",
+    "ctl:21",
+    "ctl:23",
+    "ctl:26",
+    "ctl:3",
+    "ctl:5",
+    "ctl:9",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 511,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:10",
+    "ctl:2",
+    "ctl:3",
+    "ctl:4",
+    "ctl:5",
+    "ctl:6",
+    "ctl:7",
+    "ctl:8",
+    "ctl:9",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 512,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 514,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:6",
+    "ctl:7"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 517,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:3",
+    "ctl:4"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 518,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:32"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 544,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 580,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 581,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 610,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:2",
+    "ctl:3"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 611,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:5"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 614,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:3",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 616,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:4",
+    "ctl:5"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 618,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:7",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 628,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 629,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 632,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 633,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:1",
+    "ctl:11"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 635,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 636,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 638,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 639,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 642,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:10",
+    "ctl:12",
+    "ctl:13",
+    "ctl:17",
+    "ctl:18",
+    "ctl:19",
+    "ctl:20",
+    "ctl:21",
+    "ctl:22",
+    "ctl:23",
+    "ctl:24",
+    "ctl:25",
+    "ctl:26",
+    "ctl:28",
+    "ctl:29",
+    "ctl:3",
+    "ctl:30",
+    "ctl:31",
+    "ctl:32",
+    "ctl:5",
+    "ctl:8",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 644,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 645,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:4"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 646,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 647,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:6",
+    "ctl:7"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 801,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 815,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 819,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:14",
+    "ctl:15",
+    "ctl:16",
+    "ctl:7"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 823,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 832,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 835,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:13",
+    "ctl:15",
+    "ctl:16"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 856,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:12"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 2000,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:10",
+    "ctl:11"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 2036,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:9"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 2045,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 2046,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:2",
+    "ctl:3"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 2047,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:2",
+    "ctl:3",
+    "ctl:4",
+    "ctl:8",
+    "ctl:9",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 5028,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 9569,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:10",
+    "ctl:11",
+    "ctl:12",
+    "ctl:2",
+    "ctl:9"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 20500,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 20507,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:8",
+    "ctl:9"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 20508,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:4",
+    "ctl:5"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 20512,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:10",
+    "ctl:11"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 20697,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:7"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 21209,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 21210,
+   "lang": 1033,
+   "item_refs": [
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 21214,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:1",
+    "ctl:2"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 22700,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:7"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 22701,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:11"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 22702,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:15"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 22703,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:6",
+    "ctl:7"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 30721,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:2",
+    "ctl:3",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 30722,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:9"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 32703,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:1",
+    "ctl:2"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 32708,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:27",
+    "ctl:30"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 32709,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:10",
+    "ctl:21",
+    "ctl:22",
+    "ctl:9"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 32710,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:1",
+    "ctl:2"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 32716,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 32718,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:13",
+    "ctl:14",
+    "ctl:15",
+    "ctl:16",
+    "ctl:17",
+    "ctl:18",
+    "ctl:19",
+    "ctl:2",
+    "ctl:20",
+    "ctl:5",
+    "ctl:6",
+    "ctl:7",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 32719,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:19",
+    "ctl:30",
+    "ctl:31"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 32722,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:2",
+    "ctl:3"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 32725,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:10",
+    "ctl:12",
+    "ctl:14",
+    "ctl:15",
+    "ctl:16",
+    "ctl:17",
+    "ctl:18",
+    "ctl:2",
+    "ctl:5",
+    "ctl:6",
+    "ctl:7",
+    "ctl:8",
+    "ctl:9",
+    "title"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 32727,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:10"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 32728,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 32729,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 32730,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:15"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 32731,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:1",
+    "ctl:2"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 32737,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1"
+   ]
+  },
+  {
+   "resource_type": "RT_DIALOG",
+   "resource_id": 32738,
+   "lang": 1033,
+   "item_refs": [
+    "ctl:0",
+    "ctl:1",
+    "ctl:2"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 120,
+   "lang": 1033,
+   "item_refs": [
+    "1",
+    "1/0"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 130,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/1",
+    "0/3"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 143,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/10",
+    "0/11",
+    "0/13",
+    "0/14",
+    "0/15",
+    "0/16",
+    "0/18",
+    "0/2",
+    "0/3",
+    "0/4",
+    "0/5",
+    "0/6",
+    "0/8",
+    "0/9"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 191,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/1",
+    "0/11",
+    "0/12",
+    "0/14",
+    "0/14/0",
+    "0/14/1",
+    "0/15",
+    "0/15/0",
+    "0/15/1",
+    "0/15/2",
+    "0/15/4",
+    "0/17",
+    "0/19",
+    "0/2",
+    "0/4",
+    "0/5",
+    "0/6",
+    "0/8",
+    "0/9"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 208,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/1",
+    "0/2",
+    "0/4",
+    "0/6"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 362,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/1",
+    "0/3"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 370,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/1",
+    "0/1/0",
+    "0/1/1",
+    "0/1/2",
+    "0/1/3",
+    "0/2",
+    "0/2/0",
+    "0/2/1",
+    "0/2/2",
+    "0/2/3",
+    "0/4",
+    "0/5",
+    "0/6"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 400,
+   "lang": 1033,
+   "item_refs": [
+    "0/0"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 425,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/0/0",
+    "0/0/1",
+    "1/0",
+    "1/0/0",
+    "1/0/1"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 427,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/1"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 509,
+   "lang": 1033,
+   "item_refs": [
+    "0/0"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 516,
+   "lang": 1033,
+   "item_refs": [
+    "0/0"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 592,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/11",
+    "0/2",
+    "0/4",
+    "0/5",
+    "0/6",
+    "0/7",
+    "0/9"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 624,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/11",
+    "0/12",
+    "0/13",
+    "0/14",
+    "0/16",
+    "0/2",
+    "0/4",
+    "0/6",
+    "0/7",
+    "0/8",
+    "0/9"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 800,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/1",
+    "0/11",
+    "0/12",
+    "0/14",
+    "0/14/0",
+    "0/14/1",
+    "0/15",
+    "0/15/0",
+    "0/15/1",
+    "0/15/2",
+    "0/15/4",
+    "0/17",
+    "0/19",
+    "0/2",
+    "0/4",
+    "0/5",
+    "0/6",
+    "0/8",
+    "0/9"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 1200,
+   "lang": 1033,
+   "item_refs": [
+    "0",
+    "0/0",
+    "0/0/0",
+    "0/0/2",
+    "0/0/4",
+    "0/0/5",
+    "0/1",
+    "0/1/0",
+    "0/1/10",
+    "0/1/11",
+    "0/1/12",
+    "0/1/2",
+    "0/1/3",
+    "0/1/4",
+    "0/1/6",
+    "0/1/7",
+    "0/1/9",
+    "0/2",
+    "0/2/0",
+    "0/2/1",
+    "0/2/2",
+    "0/2/3",
+    "0/3"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 1201,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/2",
+    "0/3",
+    "0/5"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 1202,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/2"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 1204,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/1"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 1205,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/1",
+    "0/10",
+    "0/2",
+    "0/4",
+    "0/5",
+    "0/7",
+    "0/8",
+    "0/9",
+    "1/0",
+    "1/1",
+    "1/10",
+    "1/11",
+    "1/12",
+    "1/2",
+    "1/3",
+    "1/4",
+    "1/5",
+    "1/6",
+    "1/7",
+    "1/9",
+    "2/1",
+    "2/2",
+    "2/3",
+    "2/4",
+    "2/6"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 1206,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/1",
+    "0/3",
+    "0/4",
+    "0/5"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 1207,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/1",
+    "0/2",
+    "0/4",
+    "0/5",
+    "0/6",
+    "0/7",
+    "0/9"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 1208,
+   "lang": 1033,
+   "item_refs": [
+    "0/0"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 1209,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/1",
+    "0/3",
+    "0/5"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 1210,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/1",
+    "0/3"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 20620,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/1"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 21208,
+   "lang": 1033,
+   "item_refs": [
+    "0",
+    "0/0",
+    "0/2",
+    "1",
+    "1/0"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 21215,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/1",
+    "0/2",
+    "0/3",
+    "0/5",
+    "0/6",
+    "0/8"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 21216,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/2"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 21217,
+   "lang": 1033,
+   "item_refs": [
+    "0",
+    "0/0",
+    "0/1",
+    "0/2",
+    "0/3",
+    "0/5",
+    "1",
+    "1/0",
+    "1/1",
+    "1/2",
+    "1/3",
+    "1/5",
+    "1/7",
+    "2",
+    "2/0",
+    "2/1",
+    "2/2",
+    "2/3",
+    "2/4",
+    "2/6",
+    "2/8",
+    "3",
+    "3/0",
+    "3/0/0",
+    "3/0/1",
+    "3/0/2",
+    "3/0/3",
+    "3/0/5",
+    "3/0/6",
+    "3/1",
+    "3/1/0",
+    "3/1/1",
+    "3/2",
+    "3/2/0",
+    "3/2/1",
+    "3/3",
+    "3/3/0",
+    "3/3/1",
+    "3/3/2",
+    "3/5",
+    "3/6",
+    "3/8",
+    "4",
+    "4/0"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 22565,
+   "lang": 1033,
+   "item_refs": [
+    "0/0",
+    "0/1",
+    "0/3",
+    "0/4",
+    "0/5",
+    "0/7"
+   ]
+  },
+  {
+   "resource_type": "RT_MENU",
+   "resource_id": 31238,
+   "lang": 1033,
+   "item_refs": [
+    "1",
+    "1/0"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 7,
+   "lang": 1033,
+   "item_refs": [
+    "102",
+    "103",
+    "104",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 8,
+   "lang": 1033,
+   "item_refs": [
+    "112",
+    "115",
+    "116",
+    "117",
+    "121",
+    "124",
+    "125"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 9,
+   "lang": 1033,
+   "item_refs": [
+    "128",
+    "130",
+    "131",
+    "132",
+    "133",
+    "134",
+    "135",
+    "136",
+    "137",
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 10,
+   "lang": 1033,
+   "item_refs": [
+    "144",
+    "145",
+    "146",
+    "147",
+    "148",
+    "149",
+    "151",
+    "152",
+    "153",
+    "154",
+    "155",
+    "156",
+    "157",
+    "158",
+    "159"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 11,
+   "lang": 1033,
+   "item_refs": [
+    "160",
+    "161",
+    "162",
+    "163",
+    "164",
+    "165",
+    "166",
+    "167",
+    "168",
+    "172",
+    "175"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 12,
+   "lang": 1033,
+   "item_refs": [
+    "177",
+    "178",
+    "179",
+    "180",
+    "181",
+    "186"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 13,
+   "lang": 1033,
+   "item_refs": [
+    "200",
+    "201",
+    "202",
+    "203"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 14,
+   "lang": 1033,
+   "item_refs": [
+    "221"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 15,
+   "lang": 1033,
+   "item_refs": [
+    "231",
+    "232",
+    "233",
+    "234",
+    "235"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 17,
+   "lang": 1033,
+   "item_refs": [
+    "270",
+    "271"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 18,
+   "lang": 1033,
+   "item_refs": [
+    "272"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 19,
+   "lang": 1033,
+   "item_refs": [
+    "297"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 20,
+   "lang": 1033,
+   "item_refs": [
+    "315",
+    "316",
+    "319"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 21,
+   "lang": 1033,
+   "item_refs": [
+    "326",
+    "332",
+    "333",
+    "334",
+    "335"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 22,
+   "lang": 1033,
+   "item_refs": [
+    "337",
+    "339"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 27,
+   "lang": 1033,
+   "item_refs": [
+    "424"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 28,
+   "lang": 1033,
+   "item_refs": [
+    "437",
+    "438",
+    "446",
+    "447"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 29,
+   "lang": 1033,
+   "item_refs": [
+    "451",
+    "463"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 30,
+   "lang": 1033,
+   "item_refs": [
+    "464",
+    "465",
+    "467"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 31,
+   "lang": 1033,
+   "item_refs": [
+    "480",
+    "485",
+    "486",
+    "490",
+    "491",
+    "492",
+    "493",
+    "494",
+    "495"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 32,
+   "lang": 1033,
+   "item_refs": [
+    "496",
+    "497",
+    "498",
+    "503"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 40,
+   "lang": 1033,
+   "item_refs": [
+    "626"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 41,
+   "lang": 1033,
+   "item_refs": [
+    "649",
+    "650",
+    "651",
+    "652",
+    "653",
+    "654",
+    "655"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 42,
+   "lang": 1033,
+   "item_refs": [
+    "656",
+    "657",
+    "658",
+    "659",
+    "660",
+    "661",
+    "662",
+    "663",
+    "664",
+    "665",
+    "666",
+    "667",
+    "668",
+    "669",
+    "670",
+    "671"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 43,
+   "lang": 1033,
+   "item_refs": [
+    "672",
+    "673",
+    "674",
+    "675",
+    "676",
+    "677",
+    "678",
+    "679",
+    "680",
+    "681",
+    "682",
+    "683",
+    "684",
+    "685",
+    "686",
+    "687"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 44,
+   "lang": 1033,
+   "item_refs": [
+    "688",
+    "689",
+    "690",
+    "691",
+    "692",
+    "693",
+    "694",
+    "695",
+    "696",
+    "697",
+    "698",
+    "699",
+    "700",
+    "701",
+    "702",
+    "703"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 45,
+   "lang": 1033,
+   "item_refs": [
+    "704",
+    "705",
+    "706",
+    "707",
+    "708",
+    "709",
+    "710",
+    "711",
+    "712",
+    "713",
+    "714",
+    "715",
+    "716",
+    "717",
+    "718",
+    "719"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 46,
+   "lang": 1033,
+   "item_refs": [
+    "720",
+    "721",
+    "722",
+    "723",
+    "724",
+    "725",
+    "726",
+    "727",
+    "728",
+    "729",
+    "730",
+    "731",
+    "732",
+    "733",
+    "734",
+    "735"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 47,
+   "lang": 1033,
+   "item_refs": [
+    "736",
+    "737",
+    "738",
+    "739",
+    "740",
+    "741",
+    "742",
+    "743",
+    "744",
+    "745",
+    "746",
+    "747",
+    "748"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 48,
+   "lang": 1033,
+   "item_refs": [
+    "756",
+    "757",
+    "758",
+    "759",
+    "760",
+    "761",
+    "762",
+    "763",
+    "764",
+    "765",
+    "766",
+    "767"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 49,
+   "lang": 1033,
+   "item_refs": [
+    "768",
+    "769",
+    "770",
+    "771",
+    "772",
+    "773",
+    "774",
+    "775",
+    "776",
+    "777",
+    "778",
+    "779",
+    "780",
+    "781",
+    "782",
+    "783"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 50,
+   "lang": 1033,
+   "item_refs": [
+    "784",
+    "785",
+    "786",
+    "787",
+    "789",
+    "790",
+    "791",
+    "792",
+    "793",
+    "794",
+    "795",
+    "796",
+    "797",
+    "798",
+    "799"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 51,
+   "lang": 1033,
+   "item_refs": [
+    "801",
+    "802",
+    "803",
+    "804",
+    "805",
+    "806",
+    "809",
+    "810"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 52,
+   "lang": 1033,
+   "item_refs": [
+    "827"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 53,
+   "lang": 1033,
+   "item_refs": [
+    "832",
+    "833"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 69,
+   "lang": 1033,
+   "item_refs": [
+    "1088"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 77,
+   "lang": 1033,
+   "item_refs": [
+    "1223"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 97,
+   "lang": 1033,
+   "item_refs": [
+    "1540"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 117,
+   "lang": 1033,
+   "item_refs": [
+    "1862",
+    "1863"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 122,
+   "lang": 1033,
+   "item_refs": [
+    "1939",
+    "1940",
+    "1941",
+    "1942"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 129,
+   "lang": 1033,
+   "item_refs": [
+    "2054"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 130,
+   "lang": 1033,
+   "item_refs": [
+    "2070",
+    "2071"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 157,
+   "lang": 1033,
+   "item_refs": [
+    "2509"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 599,
+   "lang": 1033,
+   "item_refs": [
+    "9570"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 1283,
+   "lang": 1033,
+   "item_refs": [
+    "20526",
+    "20527"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 1284,
+   "lang": 1033,
+   "item_refs": [
+    "20528",
+    "20529",
+    "20530",
+    "20531",
+    "20532",
+    "20533",
+    "20534",
+    "20535",
+    "20536",
+    "20537",
+    "20538"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 1289,
+   "lang": 1033,
+   "item_refs": [
+    "20619",
+    "20621"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 1290,
+   "lang": 1033,
+   "item_refs": [
+    "20625",
+    "20626",
+    "20628",
+    "20629",
+    "20630",
+    "20631",
+    "20632",
+    "20633",
+    "20634"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 1291,
+   "lang": 1033,
+   "item_refs": [
+    "20655"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 1292,
+   "lang": 1033,
+   "item_refs": [
+    "20657",
+    "20658",
+    "20659",
+    "20660",
+    "20663",
+    "20664",
+    "20665",
+    "20666",
+    "20667",
+    "20668",
+    "20669",
+    "20670",
+    "20671"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 1293,
+   "lang": 1033,
+   "item_refs": [
+    "20672",
+    "20673",
+    "20676",
+    "20678",
+    "20679",
+    "20680",
+    "20681",
+    "20682",
+    "20684",
+    "20685",
+    "20686",
+    "20687"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 1294,
+   "lang": 1033,
+   "item_refs": [
+    "20688",
+    "20689",
+    "20690",
+    "20698",
+    "20699",
+    "20700",
+    "20701",
+    "20702",
+    "20703"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 1295,
+   "lang": 1033,
+   "item_refs": [
+    "20704",
+    "20705",
+    "20706",
+    "20707",
+    "20708"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 1443,
+   "lang": 1033,
+   "item_refs": [
+    "23075"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 1444,
+   "lang": 1033,
+   "item_refs": [
+    "23100",
+    "23103"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 1876,
+   "lang": 1033,
+   "item_refs": [
+    "30000",
+    "30001",
+    "30002",
+    "30003",
+    "30004"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2044,
+   "lang": 1033,
+   "item_refs": [
+    "32702",
+    "32703"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2045,
+   "lang": 1033,
+   "item_refs": [
+    "32704",
+    "32707",
+    "32710",
+    "32712",
+    "32717",
+    "32719"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2046,
+   "lang": 1033,
+   "item_refs": [
+    "32720",
+    "32721",
+    "32732"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2047,
+   "lang": 1033,
+   "item_refs": [
+    "32741"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2048,
+   "lang": 1033,
+   "item_refs": [
+    "32752",
+    "32763",
+    "32765"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2050,
+   "lang": 1033,
+   "item_refs": [
+    "32791",
+    "32792",
+    "32793",
+    "32794",
+    "32795",
+    "32796",
+    "32797"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2051,
+   "lang": 1033,
+   "item_refs": [
+    "32802"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2052,
+   "lang": 1033,
+   "item_refs": [
+    "32816"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2055,
+   "lang": 1033,
+   "item_refs": [
+    "32870"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2064,
+   "lang": 1033,
+   "item_refs": [
+    "33010",
+    "33011",
+    "33012",
+    "33013",
+    "33014",
+    "33015",
+    "33016",
+    "33017",
+    "33018",
+    "33019"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2065,
+   "lang": 1033,
+   "item_refs": [
+    "33029",
+    "33030",
+    "33031",
+    "33032",
+    "33033",
+    "33034",
+    "33035",
+    "33036",
+    "33037",
+    "33038"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2188,
+   "lang": 1033,
+   "item_refs": [
+    "35000"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2189,
+   "lang": 1033,
+   "item_refs": [
+    "35011",
+    "35012",
+    "35015",
+    "35016",
+    "35017",
+    "35019",
+    "35020"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2190,
+   "lang": 1033,
+   "item_refs": [
+    "35033",
+    "35037",
+    "35038",
+    "35039"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2191,
+   "lang": 1033,
+   "item_refs": [
+    "35040",
+    "35041",
+    "35043",
+    "35047",
+    "35048",
+    "35051"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2192,
+   "lang": 1033,
+   "item_refs": [
+    "35056",
+    "35058",
+    "35059",
+    "35060",
+    "35061",
+    "35062",
+    "35063",
+    "35064",
+    "35065",
+    "35066",
+    "35067",
+    "35069",
+    "35070",
+    "35071"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2193,
+   "lang": 1033,
+   "item_refs": [
+    "35072",
+    "35073",
+    "35079",
+    "35081",
+    "35082",
+    "35083",
+    "35085"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2194,
+   "lang": 1033,
+   "item_refs": [
+    "35089",
+    "35090",
+    "35094",
+    "35095",
+    "35096",
+    "35101",
+    "35103"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2195,
+   "lang": 1033,
+   "item_refs": [
+    "35105",
+    "35113"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2196,
+   "lang": 1033,
+   "item_refs": [
+    "35129",
+    "35130",
+    "35134",
+    "35135"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2197,
+   "lang": 1033,
+   "item_refs": [
+    "35136",
+    "35137",
+    "35140"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2200,
+   "lang": 1033,
+   "item_refs": [
+    "35190",
+    "35191",
+    "35192",
+    "35193",
+    "35194"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2213,
+   "lang": 1033,
+   "item_refs": [
+    "35400",
+    "35404",
+    "35405",
+    "35407"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2214,
+   "lang": 1033,
+   "item_refs": [
+    "35408",
+    "35409",
+    "35411",
+    "35415"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2215,
+   "lang": 1033,
+   "item_refs": [
+    "35429",
+    "35437",
+    "35438",
+    "35439"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2216,
+   "lang": 1033,
+   "item_refs": [
+    "35440",
+    "35441",
+    "35442",
+    "35443",
+    "35444",
+    "35445",
+    "35446",
+    "35448",
+    "35449",
+    "35450",
+    "35451"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2217,
+   "lang": 1033,
+   "item_refs": [
+    "35457",
+    "35458",
+    "35461",
+    "35462",
+    "35464",
+    "35465",
+    "35466",
+    "35467",
+    "35468",
+    "35469",
+    "35470",
+    "35471"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2218,
+   "lang": 1033,
+   "item_refs": [
+    "35472",
+    "35473",
+    "35474",
+    "35475",
+    "35476",
+    "35477",
+    "35478",
+    "35479",
+    "35480",
+    "35481",
+    "35482",
+    "35484",
+    "35486"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2219,
+   "lang": 1033,
+   "item_refs": [
+    "35488",
+    "35490"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2220,
+   "lang": 1033,
+   "item_refs": [
+    "35504",
+    "35515"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2221,
+   "lang": 1033,
+   "item_refs": [
+    "35521"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2238,
+   "lang": 1033,
+   "item_refs": [
+    "35794",
+    "35795",
+    "35796",
+    "35797",
+    "35800",
+    "35801",
+    "35804"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2239,
+   "lang": 1033,
+   "item_refs": [
+    "35809",
+    "35810",
+    "35811",
+    "35812",
+    "35822"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2243,
+   "lang": 1033,
+   "item_refs": [
+    "35883"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2245,
+   "lang": 1033,
+   "item_refs": [
+    "35916"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2688,
+   "lang": 1033,
+   "item_refs": [
+    "43004",
+    "43005",
+    "43006",
+    "43007"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2689,
+   "lang": 1033,
+   "item_refs": [
+    "43008",
+    "43009",
+    "43010",
+    "43011",
+    "43012",
+    "43013",
+    "43014",
+    "43015",
+    "43016",
+    "43017",
+    "43018",
+    "43019",
+    "43020",
+    "43021",
+    "43022",
+    "43023"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2690,
+   "lang": 1033,
+   "item_refs": [
+    "43024",
+    "43025",
+    "43026",
+    "43027",
+    "43028",
+    "43029",
+    "43030",
+    "43031",
+    "43032",
+    "43033",
+    "43034",
+    "43035",
+    "43036",
+    "43037",
+    "43038",
+    "43039"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2691,
+   "lang": 1033,
+   "item_refs": [
+    "43040",
+    "43041",
+    "43042",
+    "43044",
+    "43045",
+    "43046",
+    "43047",
+    "43048",
+    "43049",
+    "43050",
+    "43051",
+    "43052",
+    "43054",
+    "43055"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2814,
+   "lang": 1033,
+   "item_refs": [
+    "45022"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2815,
+   "lang": 1033,
+   "item_refs": [
+    "45039"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2816,
+   "lang": 1033,
+   "item_refs": [
+    "45041",
+    "45042",
+    "45043",
+    "45044",
+    "45045"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2830,
+   "lang": 1033,
+   "item_refs": [
+    "45267"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2832,
+   "lang": 1033,
+   "item_refs": [
+    "45300"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2834,
+   "lang": 1033,
+   "item_refs": [
+    "45333"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2836,
+   "lang": 1033,
+   "item_refs": [
+    "45366"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 2854,
+   "lang": 1033,
+   "item_refs": [
+    "45660",
+    "45661",
+    "45662",
+    "45663"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 3585,
+   "lang": 1033,
+   "item_refs": [
+    "57345",
+    "57346"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 3601,
+   "lang": 1033,
+   "item_refs": [
+    "57600",
+    "57601",
+    "57602",
+    "57603",
+    "57604",
+    "57605",
+    "57606",
+    "57607",
+    "57609"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 3602,
+   "lang": 1033,
+   "item_refs": [
+    "57616",
+    "57617",
+    "57618",
+    "57619",
+    "57620",
+    "57621",
+    "57622",
+    "57623",
+    "57624",
+    "57625",
+    "57626",
+    "57627",
+    "57628",
+    "57629",
+    "57630",
+    "57631"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 3603,
+   "lang": 1033,
+   "item_refs": [
+    "57632",
+    "57633",
+    "57634",
+    "57635",
+    "57636",
+    "57637",
+    "57640",
+    "57641",
+    "57642",
+    "57643",
+    "57644"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 3604,
+   "lang": 1033,
+   "item_refs": [
+    "57653"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 3605,
+   "lang": 1033,
+   "item_refs": [
+    "57664",
+    "57665",
+    "57667",
+    "57669",
+    "57670"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 3606,
+   "lang": 1033,
+   "item_refs": [
+    "57680",
+    "57681"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 3697,
+   "lang": 1033,
+   "item_refs": [
+    "59136",
+    "59137",
+    "59138",
+    "59139",
+    "59140",
+    "59141"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 3713,
+   "lang": 1033,
+   "item_refs": [
+    "59392",
+    "59393"
+   ]
+  },
+  {
+   "resource_type": "RT_STRING",
+   "resource_id": 3841,
+   "lang": 1033,
+   "item_refs": [
+    "61447",
+    "61448"
+   ]
+  }
+ ]
+}

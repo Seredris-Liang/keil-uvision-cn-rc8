@@ -1,0 +1,549 @@
+{
+  "description": "RC8: expanded resources + in-place ANSI pane, menu, dialog and configuration captions",
+  "input_sha256": "40ea75156fe78e1d77007774a734755eda96956cd2aa80e83db1a67cfa9154ca",
+  "output_sha256": "178466e5a82fb78bb23eb1d41ec406bcb69154ba4eaf3290f31b8c922b0e4a2f",
+  "entries": 60,
+  "changed_byte_count": 840,
+  "records": [
+    {
+      "file_offset": "0x7cf0d0",
+      "original": "Instruction Trace",
+      "translation": "指令跟踪",
+      "gbk_hex": "d6 b8 c1 ee b8 fa d7 d9",
+      "original_bytes": 17,
+      "localized_bytes": 8,
+      "slack_bytes": 9
+    },
+    {
+      "file_offset": "0x7cf0e4",
+      "original": "Logic Analyzer",
+      "translation": "逻辑分析仪",
+      "gbk_hex": "c2 df bc ad b7 d6 ce f6 d2 c7",
+      "original_bytes": 14,
+      "localized_bytes": 10,
+      "slack_bytes": 4
+    },
+    {
+      "file_offset": "0x7cf15c",
+      "original": "UART #3",
+      "translation": "串口 #3",
+      "gbk_hex": "b4 ae bf da 20 23 33",
+      "original_bytes": 7,
+      "localized_bytes": 7,
+      "slack_bytes": 0
+    },
+    {
+      "file_offset": "0x7cf164",
+      "original": "Debug (printf) Viewer",
+      "translation": "调试 (printf) 查看器",
+      "gbk_hex": "b5 f7 ca d4 20 28 70 72 69 6e 74 66 29 20 b2 e9 bf b4 c6 f7",
+      "original_bytes": 21,
+      "localized_bytes": 20,
+      "slack_bytes": 1
+    },
+    {
+      "file_offset": "0x7cf17c",
+      "original": "Symbols Window",
+      "translation": "符号窗口",
+      "gbk_hex": "b7 fb ba c5 b4 b0 bf da",
+      "original_bytes": 14,
+      "localized_bytes": 8,
+      "slack_bytes": 6
+    },
+    {
+      "file_offset": "0x7cf18c",
+      "original": "Trace Overview",
+      "translation": "跟踪概览",
+      "gbk_hex": "b8 fa d7 d9 b8 c5 c0 c0",
+      "original_bytes": 14,
+      "localized_bytes": 8,
+      "slack_bytes": 6
+    },
+    {
+      "file_offset": "0x7cf19c",
+      "original": "Performance Analyzer",
+      "translation": "性能分析器",
+      "gbk_hex": "d0 d4 c4 dc b7 d6 ce f6 c6 f7",
+      "original_bytes": 20,
+      "localized_bytes": 10,
+      "slack_bytes": 10
+    },
+    {
+      "file_offset": "0x7cf1b4",
+      "original": "Code Coverage",
+      "translation": "代码覆盖",
+      "gbk_hex": "b4 fa c2 eb b8 b2 b8 c7",
+      "original_bytes": 13,
+      "localized_bytes": 8,
+      "slack_bytes": 5
+    },
+    {
+      "file_offset": "0x7cf1c4",
+      "original": "UART #1",
+      "translation": "串口 #1",
+      "gbk_hex": "b4 ae bf da 20 23 31",
+      "original_bytes": 7,
+      "localized_bytes": 7,
+      "slack_bytes": 0
+    },
+    {
+      "file_offset": "0x7cf1cc",
+      "original": "UART #2",
+      "translation": "串口 #2",
+      "gbk_hex": "b4 ae bf da 20 23 32",
+      "original_bytes": 7,
+      "localized_bytes": 7,
+      "slack_bytes": 0
+    },
+    {
+      "file_offset": "0x7cf20c",
+      "original": "System Analyzer",
+      "translation": "系统分析器",
+      "gbk_hex": "cf b5 cd b3 b7 d6 ce f6 c6 f7",
+      "original_bytes": 15,
+      "localized_bytes": 10,
+      "slack_bytes": 5
+    },
+    {
+      "file_offset": "0x7cf23c",
+      "original": "Project",
+      "translation": "工程",
+      "gbk_hex": "b9 a4 b3 cc",
+      "original_bytes": 7,
+      "localized_bytes": 4,
+      "slack_bytes": 3
+    },
+    {
+      "file_offset": "0x7cf244",
+      "original": "Books",
+      "translation": "书籍",
+      "gbk_hex": "ca e9 bc ae",
+      "original_bytes": 5,
+      "localized_bytes": 4,
+      "slack_bytes": 1
+    },
+    {
+      "file_offset": "0x7cf24c",
+      "original": "Functions",
+      "translation": "函数",
+      "gbk_hex": "ba af ca fd",
+      "original_bytes": 9,
+      "localized_bytes": 4,
+      "slack_bytes": 5
+    },
+    {
+      "file_offset": "0x7cf258",
+      "original": "Templates",
+      "translation": "模板",
+      "gbk_hex": "c4 a3 b0 e5",
+      "original_bytes": 9,
+      "localized_bytes": 4,
+      "slack_bytes": 5
+    },
+    {
+      "file_offset": "0x7cf264",
+      "original": "No valid tool path found. Failed to launch help.",
+      "translation": "未找到有效的工具路径，无法启动帮助。",
+      "gbk_hex": "ce b4 d5 d2 b5 bd d3 d0 d0 a7 b5 c4 b9 a4 be df c2 b7 be b6 a3 ac ce de b7 a8 c6 f4 b6 af b0 ef d6 fa a1 a3",
+      "original_bytes": 48,
+      "localized_bytes": 36,
+      "slack_bytes": 12
+    },
+    {
+      "file_offset": "0x7cf2ac",
+      "original": "Help File not found",
+      "translation": "未找到帮助文件",
+      "gbk_hex": "ce b4 d5 d2 b5 bd b0 ef d6 fa ce c4 bc fe",
+      "original_bytes": 19,
+      "localized_bytes": 14,
+      "slack_bytes": 5
+    },
+    {
+      "file_offset": "0x7cf2c0",
+      "original": "Watch Windows",
+      "translation": "观察窗口",
+      "gbk_hex": "b9 db b2 ec b4 b0 bf da",
+      "original_bytes": 13,
+      "localized_bytes": 8,
+      "slack_bytes": 5
+    },
+    {
+      "file_offset": "0x7cf2d0",
+      "original": "Memory Windows",
+      "translation": "内存窗口",
+      "gbk_hex": "c4 da b4 e6 b4 b0 bf da",
+      "original_bytes": 14,
+      "localized_bytes": 8,
+      "slack_bytes": 6
+    },
+    {
+      "file_offset": "0x7cf2e0",
+      "original": "Serial Windows",
+      "translation": "串口窗口",
+      "gbk_hex": "b4 ae bf da b4 b0 bf da",
+      "original_bytes": 14,
+      "localized_bytes": 8,
+      "slack_bytes": 6
+    },
+    {
+      "file_offset": "0x7cf300",
+      "original": "Source Browser",
+      "translation": "源浏览器",
+      "gbk_hex": "d4 b4 e4 af c0 c0 c6 f7",
+      "original_bytes": 14,
+      "localized_bytes": 8,
+      "slack_bytes": 6
+    },
+    {
+      "file_offset": "0x7cf310",
+      "original": "Build Output",
+      "translation": "编译输出",
+      "gbk_hex": "b1 e0 d2 eb ca e4 b3 f6",
+      "original_bytes": 12,
+      "localized_bytes": 8,
+      "slack_bytes": 4
+    },
+    {
+      "file_offset": "0x7cf320",
+      "original": "Find Output",
+      "translation": "查找输出",
+      "gbk_hex": "b2 e9 d5 d2 ca e4 b3 f6",
+      "original_bytes": 11,
+      "localized_bytes": 8,
+      "slack_bytes": 3
+    },
+    {
+      "file_offset": "0x7cf32c",
+      "original": "Project Windows",
+      "translation": "工程窗口",
+      "gbk_hex": "b9 a4 b3 cc b4 b0 bf da",
+      "original_bytes": 15,
+      "localized_bytes": 8,
+      "slack_bytes": 7
+    },
+    {
+      "file_offset": "0x7cf33c",
+      "original": "Update Windows",
+      "translation": "更新窗口",
+      "gbk_hex": "b8 fc d0 c2 b4 b0 bf da",
+      "original_bytes": 14,
+      "localized_bytes": 8,
+      "slack_bytes": 6
+    },
+    {
+      "file_offset": "0x7cf360",
+      "original": "Symbols",
+      "translation": "符号",
+      "gbk_hex": "b7 fb ba c5",
+      "original_bytes": 7,
+      "localized_bytes": 4,
+      "slack_bytes": 3
+    },
+    {
+      "file_offset": "0x7cf368",
+      "original": "Watch %d",
+      "translation": "观察 %d",
+      "gbk_hex": "b9 db b2 ec 20 25 64",
+      "original_bytes": 8,
+      "localized_bytes": 7,
+      "slack_bytes": 1
+    },
+    {
+      "file_offset": "0x7cf374",
+      "original": "Analysis Windows",
+      "translation": "分析窗口",
+      "gbk_hex": "b7 d6 ce f6 b4 b0 bf da",
+      "original_bytes": 16,
+      "localized_bytes": 8,
+      "slack_bytes": 8
+    },
+    {
+      "file_offset": "0x7cf39c",
+      "original": "Trace Windows",
+      "translation": "跟踪窗口",
+      "gbk_hex": "b8 fa d7 d9 b4 b0 bf da",
+      "original_bytes": 13,
+      "localized_bytes": 8,
+      "slack_bytes": 5
+    },
+    {
+      "file_offset": "0x7cf3ac",
+      "original": "System Viewer Windows",
+      "translation": "系统查看器窗口",
+      "gbk_hex": "cf b5 cd b3 b2 e9 bf b4 c6 f7 b4 b0 bf da",
+      "original_bytes": 21,
+      "localized_bytes": 14,
+      "slack_bytes": 7
+    },
+    {
+      "file_offset": "0x7cf3c4",
+      "original": "Disassembly",
+      "translation": "反汇编",
+      "gbk_hex": "b7 b4 bb e3 b1 e0",
+      "original_bytes": 11,
+      "localized_bytes": 6,
+      "slack_bytes": 5
+    },
+    {
+      "file_offset": "0x7cf3e4",
+      "original": "All References",
+      "translation": "所有引用",
+      "gbk_hex": "cb f9 d3 d0 d2 fd d3 c3",
+      "original_bytes": 14,
+      "localized_bytes": 8,
+      "slack_bytes": 6
+    },
+    {
+      "file_offset": "0x7cf3f4",
+      "original": "Find In Files",
+      "translation": "文件中查找",
+      "gbk_hex": "ce c4 bc fe d6 d0 b2 e9 d5 d2",
+      "original_bytes": 13,
+      "localized_bytes": 10,
+      "slack_bytes": 3
+    },
+    {
+      "file_offset": "0x7cf404",
+      "original": "Trace Exceptions",
+      "translation": "跟踪异常",
+      "gbk_hex": "b8 fa d7 d9 d2 ec b3 a3",
+      "original_bytes": 16,
+      "localized_bytes": 8,
+      "slack_bytes": 8
+    },
+    {
+      "file_offset": "0x7cf418",
+      "original": "Memory %d",
+      "translation": "内存 %d",
+      "gbk_hex": "c4 da b4 e6 20 25 64",
+      "original_bytes": 9,
+      "localized_bytes": 7,
+      "slack_bytes": 2
+    },
+    {
+      "file_offset": "0x7cf424",
+      "original": "Call Stack + Locals",
+      "translation": "调用栈 + 局部变量",
+      "gbk_hex": "b5 f7 d3 c3 d5 bb 20 2b 20 be d6 b2 bf b1 e4 c1 bf",
+      "original_bytes": 19,
+      "localized_bytes": 17,
+      "slack_bytes": 2
+    },
+    {
+      "file_offset": "0x7cf438",
+      "original": "UART #%d",
+      "translation": "串口 #%d",
+      "gbk_hex": "b4 ae bf da 20 23 25 64",
+      "original_bytes": 8,
+      "localized_bytes": 8,
+      "slack_bytes": 0
+    },
+    {
+      "file_offset": "0x7cf444",
+      "original": "Loading Files ...",
+      "translation": "正在加载文件...",
+      "gbk_hex": "d5 fd d4 da bc d3 d4 d8 ce c4 bc fe 2e 2e 2e",
+      "original_bytes": 17,
+      "localized_bytes": 15,
+      "slack_bytes": 2
+    },
+    {
+      "file_offset": "0x7cf458",
+      "original": "Workspace",
+      "translation": "工作区",
+      "gbk_hex": "b9 a4 d7 f7 c7 f8",
+      "original_bytes": 9,
+      "localized_bytes": 6,
+      "slack_bytes": 3
+    },
+    {
+      "file_offset": "0x7cf550",
+      "original": "Configuration",
+      "translation": "配置",
+      "gbk_hex": "c5 e4 d6 c3",
+      "original_bytes": 13,
+      "localized_bytes": 4,
+      "slack_bytes": 9
+    },
+    {
+      "file_offset": "0x7cf6f0",
+      "original": "Executable is outdated, continue ?",
+      "translation": "可执行文件已过时，是否继续？",
+      "gbk_hex": "bf c9 d6 b4 d0 d0 ce c4 bc fe d2 d1 b9 fd ca b1 a3 ac ca c7 b7 f1 bc cc d0 f8 a3 bf",
+      "original_bytes": 34,
+      "localized_bytes": 28,
+      "slack_bytes": 6
+    },
+    {
+      "file_offset": "0x7cf7c8",
+      "original": "<Unknown DLL>",
+      "translation": "<未知 DLL>",
+      "gbk_hex": "3c ce b4 d6 aa 20 44 4c 4c 3e",
+      "original_bytes": 13,
+      "localized_bytes": 10,
+      "slack_bytes": 3
+    },
+    {
+      "file_offset": "0x7bf71c",
+      "original": "Recent Files",
+      "translation": "最近文件",
+      "gbk_hex": "d7 ee bd fc ce c4 bc fe",
+      "original_bytes": 12,
+      "localized_bytes": 8,
+      "slack_bytes": 4
+    },
+    {
+      "file_offset": "0x7bf798",
+      "original": "Currently Open Files",
+      "translation": "当前打开的文件",
+      "gbk_hex": "b5 b1 c7 b0 b4 f2 bf aa b5 c4 ce c4 bc fe",
+      "original_bytes": 20,
+      "localized_bytes": 14,
+      "slack_bytes": 6
+    },
+    {
+      "file_offset": "0x795120",
+      "original": "Build Output Window",
+      "translation": "编译输出窗口",
+      "gbk_hex": "b1 e0 d2 eb ca e4 b3 f6 b4 b0 bf da",
+      "original_bytes": 19,
+      "localized_bytes": 12,
+      "slack_bytes": 7
+    },
+    {
+      "file_offset": "0x7f84cc",
+      "original": "User Keywords:",
+      "translation": "用户关键字:",
+      "gbk_hex": "d3 c3 bb a7 b9 d8 bc fc d7 d6 3a",
+      "original_bytes": 14,
+      "localized_bytes": 11,
+      "slack_bytes": 3
+    },
+    {
+      "file_offset": "0x7f7ee4",
+      "original": "Templates:",
+      "translation": "模板:",
+      "gbk_hex": "c4 a3 b0 e5 3a",
+      "original_bytes": 10,
+      "localized_bytes": 5,
+      "slack_bytes": 5
+    },
+    {
+      "file_offset": "0x794c00",
+      "original": "All Editors",
+      "translation": "所有编辑器",
+      "gbk_hex": "cb f9 d3 d0 b1 e0 bc ad c6 f7",
+      "original_bytes": 11,
+      "localized_bytes": 10,
+      "slack_bytes": 1
+    },
+    {
+      "file_offset": "0x794d48",
+      "original": "Disassembly Window",
+      "translation": "反汇编窗口",
+      "gbk_hex": "b7 b4 bb e3 b1 e0 b4 b0 bf da",
+      "original_bytes": 18,
+      "localized_bytes": 10,
+      "slack_bytes": 8
+    },
+    {
+      "file_offset": "0x794e90",
+      "original": "Memory Window",
+      "translation": "内存窗口",
+      "gbk_hex": "c4 da b4 e6 b4 b0 bf da",
+      "original_bytes": 13,
+      "localized_bytes": 8,
+      "slack_bytes": 5
+    },
+    {
+      "file_offset": "0x794fd8",
+      "original": "Debug Command Window",
+      "translation": "调试命令窗口",
+      "gbk_hex": "b5 f7 ca d4 c3 fc c1 ee b4 b0 bf da",
+      "original_bytes": 20,
+      "localized_bytes": 12,
+      "slack_bytes": 8
+    },
+    {
+      "file_offset": "0x795268",
+      "original": "UART #1 Window",
+      "translation": "串口 1 窗口",
+      "gbk_hex": "b4 ae bf da 20 31 20 b4 b0 bf da",
+      "original_bytes": 14,
+      "localized_bytes": 11,
+      "slack_bytes": 3
+    },
+    {
+      "file_offset": "0x7953b0",
+      "original": "UART #2 Window",
+      "translation": "串口 2 窗口",
+      "gbk_hex": "b4 ae bf da 20 32 20 b4 b0 bf da",
+      "original_bytes": 14,
+      "localized_bytes": 11,
+      "slack_bytes": 3
+    },
+    {
+      "file_offset": "0x7954f8",
+      "original": "UART #3 Window",
+      "translation": "串口 3 窗口",
+      "gbk_hex": "b4 ae bf da 20 33 20 b4 b0 bf da",
+      "original_bytes": 14,
+      "localized_bytes": 11,
+      "slack_bytes": 3
+    },
+    {
+      "file_offset": "0x795640",
+      "original": "Debug (printf) Viewer",
+      "translation": "调试(printf)查看器",
+      "gbk_hex": "b5 f7 ca d4 28 70 72 69 6e 74 66 29 b2 e9 bf b4 c6 f7",
+      "original_bytes": 21,
+      "localized_bytes": 18,
+      "slack_bytes": 3
+    },
+    {
+      "file_offset": "0x795788",
+      "original": "Logic Analyzer",
+      "translation": "逻辑分析仪",
+      "gbk_hex": "c2 df bc ad b7 d6 ce f6 d2 c7",
+      "original_bytes": 14,
+      "localized_bytes": 10,
+      "slack_bytes": 4
+    },
+    {
+      "file_offset": "0x7d860c",
+      "original": "Text Selection",
+      "translation": "文本选择",
+      "gbk_hex": "ce c4 b1 be d1 a1 d4 f1",
+      "original_bytes": 14,
+      "localized_bytes": 8,
+      "slack_bytes": 6
+    },
+    {
+      "file_offset": "0x7d861c",
+      "original": "Right Margin",
+      "translation": "右边距",
+      "gbk_hex": "d3 d2 b1 df be e0",
+      "original_bytes": 12,
+      "localized_bytes": 6,
+      "slack_bytes": 6
+    },
+    {
+      "file_offset": "0x7d8644",
+      "original": "Caret Line",
+      "translation": "插入符行",
+      "gbk_hex": "b2 e5 c8 eb b7 fb d0 d0",
+      "original_bytes": 10,
+      "localized_bytes": 8,
+      "slack_bytes": 2
+    },
+    {
+      "file_offset": "0x7c3ab0",
+      "original": "Encode in ANSI",
+      "translation": "ANSI 编码",
+      "gbk_hex": "41 4e 53 49 20 b1 e0 c2 eb",
+      "original_bytes": 14,
+      "localized_bytes": 9,
+      "slack_bytes": 5
+    }
+  ]
+}
