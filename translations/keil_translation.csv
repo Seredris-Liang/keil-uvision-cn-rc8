@@ -20,8 +20,8 @@ STRING,9,132,,,1033,Windows...,窗口...,DONE,File>Windows... 窗口列表
 STRING,9,136,,,1033,&Print...	Ctrl+P,打印(&P)	Ctrl+P,DONE,File>Print
 STRING,9,137,,,1033,Print Pre&view,打印预览(&V),DONE,File>Print Preview
 STRING,9,138,,,1033,E&xit,退出(&X),DONE,File>Exit
-STRING,10,152,,,1033,&Build Target	F7,编译目标(&B)	F7,DONE,Build Target
-STRING,10,154,,,1033,&Rebuild all target files,重新编译所有目标文件(&R),DONE,Rebuild all target files
+STRING,10,152,,,1033,&Build Target	F7,构建目标(&B)	F7,DONE,Build Target
+STRING,10,154,,,1033,&Rebuild all target files,重新构建当前目标(&R),DONE,Rebuild all target files
 STRING,11,166,,,1033,&Download,下载(&D),DONE,Flash>Download
 STRING,47,738,,,1033,Run-Time &Environment...,运行时环境(&E)...,DONE,Manage Run-Time Environment
 STRING,47,741,,,1033,Pack &Installer...,Pack 安装器(&I)...,DONE,Pack Installer
@@ -33,9 +33,9 @@ STRING,48,760,,,1033,Start/Stop &Debug Session	Ctrl+F5,开始/停止调试(&D)	C
 STRING,48,761,,,1033,Reset &CPU,复位 CPU(&C),DONE,Reset CPU
 STRING,48,762,,,1033,&Run	F5,运行(&R)	F5,DONE,Debug>Run
 STRING,48,763,,,1033,&Stop	Esc,停止(&S)	Esc,DONE,Debug>Stop
-STRING,48,764,,,1033,S&tep	F11,单步(&T)	F11,DONE,Debug>Step
-STRING,48,765,,,1033,Step O&ver	F10,跳过(&V)	F10,DONE,Debug>Step Over
-STRING,48,766,,,1033,Ste&p Out	Ctrl+F11,跳出(&P)	Ctrl+F11,DONE,Debug>Step Out
+STRING,48,764,,,1033,S&tep	F11,单步进入(&T)	F11,DONE,Debug>Step
+STRING,48,765,,,1033,Step O&ver	F10,单步越过(&V)	F10,DONE,Debug>Step Over
+STRING,48,766,,,1033,Ste&p Out	Ctrl+F11,跳出函数(&P)	Ctrl+F11,DONE,Debug>Step Out
 STRING,48,767,,,1033,Run to Cursor &Line	Ctrl+F10,运行到光标行(&L)	Ctrl+F10,DONE,Debug>Run to Cursor Line
 STRING,49,768,,,1033,Show Ne&xt Statement,显示下一条语句(&X),DONE,Debug>Show Next Statement
 STRING,49,769,,,1033,&Breakpoints...,断点(&B)...,DONE,Debug>Breakpoints
@@ -69,26 +69,26 @@ STRING,42,661,,,1033,&Go To Line...	Ctrl G,转到行(&G)...	Ctrl G,DONE,Edit/Vie
 STRING,42,663,,,1033,Go To Matching B&race	Ctrl E,转到匹配括号(&R)	Ctrl E,DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,42,666,,,1033,Make &Uppercase,转为大写(&U),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,42,667,,,1033,Make &Lowercase,转为小写(&L),DONE,Edit/View/Project/Tools/Help (1B1)
-STRING,42,668,,,1033,Co&mment Selection,注释所选(&M),DONE,Edit/View/Project/Tools/Help (1B1)
-STRING,42,669,,,1033,Uncomm&ent Selection,取消注释所选(&E),DONE,Edit/View/Project/Tools/Help (1B1)
-STRING,42,670,,,1033,&Indent Selection,缩进所选(&I),DONE,Edit/View/Project/Tools/Help (1B1)
-STRING,42,671,,,1033,U&nindent Selection,取消缩进所选(&N),DONE,Edit/View/Project/Tools/Help (1B1)
+STRING,42,668,,,1033,Co&mment Selection,注释所选内容(&M),DONE,Edit/View/Project/Tools/Help (1B1)
+STRING,42,669,,,1033,Uncomm&ent Selection,取消注释所选内容(&E),DONE,Edit/View/Project/Tools/Help (1B1)
+STRING,42,670,,,1033,&Indent Selection,缩进所选内容(&I),DONE,Edit/View/Project/Tools/Help (1B1)
+STRING,42,671,,,1033,U&nindent Selection,取消缩进所选内容(&N),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,43,674,,,1033,Delete Trailing &White Space,删除尾随空白(&W),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,43,675,,,1033,Delete &Horizontal White Space,删除水平空白(&H),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,43,676,,,1033,&Cut Current Line,剪切当前行(&C),DONE,Edit/View/Project/Tools/Help (1B1)
-STRING,43,677,,,1033,Go to &Definition of current Word,转到当前词的定义(&D),DONE,Edit/View/Project/Tools/Help (1B1)
+STRING,43,677,,,1033,Go to &Definition of current Word,转到当前单词的定义(&D),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,43,680,,,1033,C&onfiguration...,配置(&O)...,DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,43,683,,,1033,T&oolbars,工具栏(&O),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,43,684,,,1033,&File Toolbar,文件工具栏(&F),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,43,685,,,1033,&Edit Toolbar,编辑工具栏(&E),DONE,Edit/View/Project/Tools/Help (1B1)
-STRING,43,686,,,1033,&Build Toolbar,编译工具栏(&B),DONE,Edit/View/Project/Tools/Help (1B1)
+STRING,43,686,,,1033,&Build Toolbar,构建工具栏(&B),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,43,687,,,1033,&Debug Toolbar,调试工具栏(&D),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,44,688,,,1033,&Project Window,工程窗口(&P),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,44,689,,,1033,Boo&ks Window,书籍窗口(&K),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,44,690,,,1033,Functions Window,函数窗口,DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,44,691,,,1033,Templates &Window,模板窗口(&W),DONE,Edit/View/Project/Tools/Help (1B1)
-STRING,44,692,,,1033,Source &Browser Window,源代码浏览器窗口(&B),DONE,Edit/View/Project/Tools/Help (1B1)
-STRING,44,693,,,1033,Build Output Wi&ndow,编译输出窗口(&N),DONE,Edit/View/Project/Tools/Help (1B1)
+STRING,44,692,,,1033,Source &Browser Window,源浏览器窗口(&B),DONE,Edit/View/Project/Tools/Help (1B1)
+STRING,44,693,,,1033,Build Output Wi&ndow,构建输出窗口(&N),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,44,694,,,1033,&Error List Window,错误列表窗口(&E),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,44,695,,,1033,F&ind In Files Window,在文件中查找窗口(&I),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,44,696,,,1033,&Command Window,命令窗口(&C),DONE,Edit/View/Project/Tools/Help (1B1)
@@ -96,7 +96,7 @@ STRING,44,697,,,1033,&Disassembly Window,反汇编窗口(&D),DONE,Edit/View/Proj
 STRING,44,698,,,1033,Symbo&ls Window,符号窗口(&L),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,44,699,,,1033,Re&gisters Window,寄存器窗口(&G),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,44,700,,,1033,Call &Stack Window,调用栈窗口(&S),DONE,Edit/View/Project/Tools/Help (1B1)
-STRING,44,701,,,1033,Watc&h Windows,Watch 窗口(&H),DONE,Edit/View/Project/Tools/Help (1B1)
+STRING,44,701,,,1033,Watc&h Windows,观察窗口(&H),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,45,704,,,1033,&Memory Windows,内存窗口(&M),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,45,705,,,1033,Memory &1,内存 1(&1),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,45,706,,,1033,Memory &2,内存 2(&2),DONE,Edit/View/Project/Tools/Help (1B1)
@@ -110,16 +110,16 @@ STRING,46,724,,,1033,&Show Records in Disassembly,在反汇编中显示记录(&S
 STRING,46,725,,,1033,&Enable Trace Recording,启用跟踪记录(&E),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,46,726,,,1033,&Toolbox Window,工具箱窗口(&T),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,46,727,,,1033,System &Viewer,系统查看器(&V),DONE,Edit/View/Project/Tools/Help (1B1)
-STRING,46,728,,,1033,Periodic Window &Update,定期窗口刷新(&U),DONE,Edit/View/Project/Tools/Help (1B1)
-STRING,46,730,,,1033,New Multi-Project &Workspace...,新建多工程工作空间(&W)...,DONE,Edit/View/Project/Tools/Help (1B1)
+STRING,46,728,,,1033,Periodic Window &Update,定期刷新窗口(&U),DONE,Edit/View/Project/Tools/Help (1B1)
+STRING,46,730,,,1033,New Multi-Project &Workspace...,新建多工程工作区(&W)...,DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,46,731,,,1033,&Open Project...,打开工程(&O)...,DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,46,732,,,1033,&Close Project,关闭工程(&C),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,46,733,,,1033,&Export,导出(&E),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,46,734,,,1033,&Manage,管理(&M),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,31,490,,,1033,&Import,导入(&I),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,31,492,,,1033,Import Project from &CPRJ Format,从 CPRJ 格式导入工程(&C),DONE,Edit/View/Project/Tools/Help (1B1)
-STRING,32,496,,,1033,Batch Buil&d,批量编译(&D),DONE,Edit/View/Project/Tools/Help (1B1)
-STRING,11,161,,,1033,Batc&h Setup...,批量编译设置(&H)...,DONE,Edit/View/Project/Tools/Help (1B1)
+STRING,32,496,,,1033,Batch Buil&d,批量构建(&D),DONE,Edit/View/Project/Tools/Help (1B1)
+STRING,11,161,,,1033,Batc&h Setup...,批量构建设置(&H)...,DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,50,787,,,1033,Set-up &PC-Lint...,设置 PC-Lint(&P)...,DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,50,789,,,1033,&Lint,Lint 检查(&L),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,50,791,,,1033,Configure &Merge Tool...,配置合并工具(&M)...,DONE,Edit/View/Project/Tools/Help (1B1)
@@ -128,7 +128,7 @@ STRING,51,801,,,1033,&Open Books Window,打开书籍窗口(&O),DONE,Edit/View/Pr
 STRING,51,804,,,1033,&Contact Support,联系技术支持(&C),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,51,805,,,1033,Check for &Update,检查更新(&U),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,51,806,,,1033,Set-&up Static Code Analyzer...,设置静态代码分析器(&U)...,DONE,Edit/View/Project/Tools/Help (1B1)
-STRING,3841,61447,,,1033,µVision &Help,µVision帮助(&H),DONE,Edit/View/Project/Tools/Help (1B1)
+STRING,3841,61447,,,1033,µVision &Help,µVision 帮助(&H),DONE,Edit/View/Project/Tools/Help (1B1)
 STRING,3841,61448,,,1033,&About µVision...,关于 µVision(&A)...,DONE,Edit/View/Project/Tools/Help (1B1)
 MENU,143,0/0,,,1033,O&ptions...	Alt+F7,选项(&P)...	Alt+F7,DONE,工程窗口右键>Options
 MENU,143,0/2,,,1033,Add New &Item to Group...,向组添加新条目(&I)...,DONE,工程窗口右键
@@ -137,13 +137,13 @@ MENU,143,0/4,,,1033,A&dd Group...,添加组(&D)...,DONE,工程窗口右键
 MENU,143,0/5,,,1033,R&emove Item,移除条目(&E),DONE,工程窗口右键
 MENU,143,0/6,,,1033,Mana&ge Project Items...,管理工程条目(&G)...,DONE,工程窗口右键
 MENU,143,0/8,,,1033,&Open File,打开文件(&O),DONE,工程窗口右键
-MENU,143,0/9,,,1033,Open &List File,打开 List 文件(&L),DONE,工程窗口右键
-MENU,143,0/10,,,1033,Open &Map File,打开 Map 文件(&M),DONE,工程窗口右键
-MENU,143,0/11,,,1033,Op&en Build Log,打开编译日志(&E),DONE,工程窗口右键
-MENU,143,0/13,,,1033,&Rebuild target,重新编译目标(&R),DONE,工程窗口右键
-MENU,143,0/14,,,1033,&Build target	F7,编译目标(&B)	F7,DONE,工程窗口右键
+MENU,143,0/9,,,1033,Open &List File,打开列表文件(&L),DONE,工程窗口右键
+MENU,143,0/10,,,1033,Open &Map File,打开映射文件(&M),DONE,工程窗口右键
+MENU,143,0/11,,,1033,Op&en Build Log,打开构建日志(&E),DONE,工程窗口右键
+MENU,143,0/13,,,1033,&Rebuild target,重新构建目标(&R),DONE,工程窗口右键
+MENU,143,0/14,,,1033,&Build target	F7,构建目标(&B)	F7,DONE,工程窗口右键
 MENU,143,0/15,,,1033,Tr&anslate File,编译当前文件(&A),DONE,工程窗口右键
-MENU,143,0/16,,,1033,Stop b&uild,停止编译(&U),DONE,工程窗口右键
+MENU,143,0/16,,,1033,Stop b&uild,停止构建(&U),DONE,工程窗口右键
 MENU,143,0/18,,,1033,Show I&nclude File Dependencies,显示头文件依赖关系(&N),DONE,工程窗口右键
 MENU,1200,0/0,,,1033,Global Outlining,全局大纲,DONE,编辑器右键>Global Outlining
 MENU,1200,0/0/0,,,1033,Collapse All Definitions,折叠全部定义,DONE,编辑器右键
@@ -188,13 +188,13 @@ MENU,1205,2/3,,,1033,Move To Next Tab Group,移到下一标签组,DONE,标签组
 MENU,1205,2/4,,,1033,Move To Previous Tab Group,移到上一标签组,DONE,标签组右键
 STRING,10,159,,,1033,New µ&Vision Project...,新建 µVision 工程(&V)...,DONE,Project>New µVision Project (1B1 漏项)
 STRING,11,162,,,1033,Tr&anslate...	Ctrl+F7,编译当前文件(&A)...	Ctrl+F7,DONE,Project>Translate
-STRING,11,164,,,1033,Stop b&uild,停止编译(&U),DONE,Project>Stop build
+STRING,11,164,,,1033,Stop b&uild,停止构建(&U),DONE,Project>Stop build
 STRING,11,167,,,1033,&Erase,擦除(&E),DONE,Flash>Erase
-STRING,47,744,,,1033,Remo&ve Item,移除条目(&E),DONE,Project>Remove Item (GUI 实际来源)
+STRING,47,744,,,1033,Remo&ve Item,移除条目(&V),DONE,Project>Remove Item (GUI 实际来源)
 STRING,49,770,,,1033,I&nsert/Remove Breakpoint,插入/移除断点(&N),DONE,编辑器右键>Breakpoint
 STRING,49,771,,,1033,&Enable/Disable Breakpoint,启用/禁用断点(&E),DONE,编辑器右键>Breakpoint
-STRING,7,104,,,1033,Update Source Browser Information,更新源代码浏览器信息,DONE,编辑器右键>Source Browser
-STRING,12,181,,,1033,Refresh Source Browser View,刷新源代码浏览器视图,DONE,编辑器右键>Source Browser
+STRING,7,104,,,1033,Update Source Browser Information,更新源浏览器信息,DONE,编辑器右键>Source Browser
+STRING,12,181,,,1033,Refresh Source Browser View,刷新源浏览器视图,DONE,编辑器右键>Source Browser
 STRING,1290,20628,,,1033,&Undo	Ctrl+Z,撤销(&U)	Ctrl+Z,DONE,编辑器右键备用串
 STRING,1290,20629,,,1033,Cu&t	Ctrl+X,剪切(&T)	Ctrl+X,DONE,编辑器右键备用串
 STRING,1290,20630,,,1033,&Copy	Ctrl+C,复制(&C)	Ctrl+C,DONE,编辑器右键备用串
@@ -219,13 +219,13 @@ Undo","撤销上一步操作
 STRING,3603,57644,,,1033,"Redo the previous Undo action
 Redo","重做上一次撤销操作
 重做",DONE,"command prompt 57644 (整条处理,2 段)"
-MENU,592,0/7,,,1033,Stop b&uild,停止编译(&U),DONE,工程树根右键
+MENU,592,0/7,,,1033,Stop b&uild,停止构建(&U),DONE,工程树根右键
 MENU,592,0/9,,,1033,Mana&ge Project Items...,管理工程条目(&G)...,DONE,工程树根右键
 MENU,592,0/11,,,1033,Show I&nclude File Dependencies,显示头文件依赖关系(&N),DONE,工程树根右键
 MENU,624,0/4,,,1033,Mana&ge Project Items...,管理工程条目(&G)...,DONE,工程树组右键
-MENU,624,0/8,,,1033,Open &Map File,打开 Map 文件(&M),DONE,工程树组右键
-MENU,624,0/9,,,1033,Op&en Build Log,打开编译日志(&E),DONE,工程树组右键
-MENU,624,0/14,,,1033,Stop b&uild,停止编译(&U),DONE,工程树组右键
+MENU,624,0/8,,,1033,Open &Map File,打开映射文件(&M),DONE,工程树组右键
+MENU,624,0/9,,,1033,Op&en Build Log,打开构建日志(&E),DONE,工程树组右键
+MENU,624,0/14,,,1033,Stop b&uild,停止构建(&U),DONE,工程树组右键
 MENU,624,0/16,,,1033,Show I&nclude File Dependencies,显示头文件依赖关系(&N),DONE,工程树组右键
 MENU,191,0/8,,,1033,Insert/Remove &Breakpoint,插入/移除断点(&B),DONE,"编辑器右键 DbWinMenu, 保持原助记键 B"
 MENU,191,0/9,,,1033,&Enable/Disable Breakpoint,启用/禁用断点(&E),DONE,编辑器右键 DbWinMenu
@@ -251,17 +251,17 @@ DIALOG,129,ctl:3,1539,BUTTON,1033,&Copy all Settings from Current Target,从当�
 DIALOG,129,ctl:4,4294967295,BUTTON,1033, &Available Targets: , 可用目标(&A): ,DONE,Targets 组框标题
 DIALOG,129,ctl:6,1026,BUTTON,1033,&Set as Current Target,设为当前目标(&S),DONE,Targets
 DIALOG,129,ctl:7,1023,BUTTON,1033,&Remove Target,移除目标(&R),DONE,Targets
-DIALOG,511,title,,,1033,Batch Setup,批量编译设置,DONE,Project>Batch Setup (仅标题)
+DIALOG,511,title,,,1033,Batch Setup,批量构建设置,DONE,Project>Batch Setup (仅标题)
 DIALOG,511,ctl:0,4294967295,STATIC,1033,Select Project Targets:,选择工程目标:,DONE,Batch Setup 静态标签
-DIALOG,511,ctl:2,1223,BUTTON,1033,Build,编译,DONE,Batch Setup
-DIALOG,511,ctl:3,1862,BUTTON,1033,Rebuild,重新编译,DONE,Batch Setup
+DIALOG,511,ctl:2,1223,BUTTON,1033,Build,构建,DONE,Batch Setup
+DIALOG,511,ctl:3,1862,BUTTON,1033,Rebuild,重新构建,DONE,Batch Setup
 DIALOG,511,ctl:4,1863,BUTTON,1033,Clean,清理,DONE,Batch Setup
 DIALOG,511,ctl:5,1864,BUTTON,1033,Select All,全选,DONE,Batch Setup
 DIALOG,511,ctl:6,1865,BUTTON,1033,Deselect All,取消全选,DONE,"Batch Setup (与 Select All 同 ID, 按 index 定位)"
 DIALOG,511,ctl:7,2,BUTTON,1033,Cancel,取消,DONE,Batch Setup
 DIALOG,511,ctl:8,57670,BUTTON,1033,&Help,帮助(&H),DONE,Batch Setup
 DIALOG,511,ctl:9,1,BUTTON,1033,Close,关闭,DONE,Batch Setup
-DIALOG,511,ctl:10,2253,BUTTON,1033,Stop after first failing project,在首个失败工程后停止,DONE,Batch Setup
+DIALOG,511,ctl:10,2253,BUTTON,1033,Stop after first failing project,遇到首个失败的工程时停止,DONE,Batch Setup
 DIALOG,128,title,,,1033,Files in Project,工程内文件,DONE,PHASE 1B2.2 批次 (title)
 DIALOG,128,ctl:0,4294967295,STATIC,1033,&Select Group:,选择组(&S):,DONE,PHASE 1B2.2 批次
 DIALOG,128,ctl:2,4294967295,STATIC,1033,&Files in Groups:,组内文件(&F):,DONE,PHASE 1B2.2 批次
@@ -288,7 +288,7 @@ DIALOG,139,ctl:4,1,BUTTON,1033,&OK,确定(&O),DONE,PHASE 1B2.2 批次
 DIALOG,139,ctl:5,2,BUTTON,1033,&Cancel,取消(&C),DONE,PHASE 1B2.2 批次
 DIALOG,147,title,,,1033,Options,选项,DONE,PHASE 1B2.2 批次 (title)
 DIALOG,147,ctl:0,4294967295,STATIC,1033,Target:,目标:,DONE,PHASE 1B2.2 批次
-DIALOG,147,ctl:4,4294967295,STATIC,1033,Translators Command Line:,翻译器命令行:,DONE,PHASE 1B2.2 批次
+DIALOG,147,ctl:4,4294967295,STATIC,1033,Translators Command Line:,编译和汇编命令行:,DONE,PHASE 1B2.2 批次
 DIALOG,147,ctl:6,1,BUTTON,1033,OK,确定,DONE,PHASE 1B2.2 批次
 DIALOG,147,ctl:7,2,BUTTON,1033,Cancel,取消,DONE,PHASE 1B2.2 批次
 DIALOG,170,title,,,1033,Device,器件,DONE,PHASE 1B2.2 批次 (title)
@@ -297,25 +297,25 @@ DIALOG,170,ctl:2,4294967295,STATIC,1033,Device:,器件:,DONE,PHASE 1B2.2 批次
 DIALOG,170,ctl:4,4294967295,STATIC,1033,Toolset:,工具集:,DONE,PHASE 1B2.2 批次
 DIALOG,170,ctl:6,4294967295,STATIC,1033,Search:,搜索:,DONE,PHASE 1B2.2 批次
 DIALOG,170,ctl:9,4294967295,STATIC,1033,Des&cription:,描述(&C):,DONE,PHASE 1B2.2 批次
-DIALOG,170,ctl:13,1605,BUTTON,1033,Use Extended &Linker (LX51) instead of BL51,使用扩展链接器(&L)替代 BL51,DONE,PHASE 1B2.2 批次
-DIALOG,170,ctl:14,1606,BUTTON,1033,Use Extended &Assembler (AX51) instead of A51 ,使用扩展汇编器(&A)替代 A51,DONE,PHASE 1B2.2 批次
-DIALOG,170,ctl:15,4294967295,STATIC,1033,&Select Toolset:,选择工具集(&S),DONE,PHASE 1B2.2 批次
+DIALOG,170,ctl:13,1605,BUTTON,1033,Use Extended &Linker (LX51) instead of BL51,用扩展链接器 &LX51 替代 BL51,DONE,PHASE 1B2.2 批次
+DIALOG,170,ctl:14,1606,BUTTON,1033,Use Extended &Assembler (AX51) instead of A51 ,用扩展汇编器 &AX51 替代 A51,DONE,PHASE 1B2.2 批次
+DIALOG,170,ctl:15,4294967295,STATIC,1033,&Select Toolset:,选择工具集(&S):,DONE,PHASE 1B2.2 批次
 DIALOG,614,title,,,1033,Manage Run-Time Environment,管理运行时环境,DONE,PHASE 1B2.2 批次 (title)
 DIALOG,614,ctl:0,1,BUTTON,1033,OK,确定,DONE,PHASE 1B2.2 批次
 DIALOG,614,ctl:1,2,BUTTON,1033,Cancel,取消,DONE,PHASE 1B2.2 批次
 DIALOG,614,ctl:3,57670,BUTTON,1033,Help,帮助,DONE,PHASE 1B2.2 批次
 DIALOG,2047,title,,,1033,MDK Version 5: Device Support,MDK Version 5: 器件支持,DONE,PHASE 1B2.2 批次 (title)
-DIALOG,2047,ctl:2,4294967295,STATIC,1033,Install Software Pack with device support and select device,安装包含器件支持的 Software Pack 并选择器件,DONE,PHASE 1B2.2 批次
+DIALOG,2047,ctl:2,4294967295,STATIC,1033,Install Software Pack with device support and select device,安装器件支持软件包并选择器件,DONE,PHASE 1B2.2 批次
 DIALOG,2047,ctl:3,4294967295,STATIC,1033,Device:,器件:,DONE,PHASE 1B2.2 批次
 DIALOG,2047,ctl:4,4294967295,STATIC,1033,Vendor:,厂商:,DONE,PHASE 1B2.2 批次
-DIALOG,2047,ctl:8,10003,STATIC,1033,The device support for MDK Version 5 is provided as Software Pack.,MDK Version 5 的器件支持以 Software Pack 形式提供。,DONE,PHASE 1B2.2 批次
+DIALOG,2047,ctl:8,10003,STATIC,1033,The device support for MDK Version 5 is provided as Software Pack.,MDK 5 通过软件包提供器件支持。,DONE,PHASE 1B2.2 批次
 DIALOG,2047,ctl:9,4294967295,STATIC,1033,Project:,工程:,DONE,PHASE 1B2.2 批次
 DIALOG,2047,ctl:0,1,BUTTON,1033,OK,确定,DONE,PHASE 1B2.2 批次
 DIALOG,2047,ctl:1,2,BUTTON,1033,Cancel,取消,DONE,PHASE 1B2.2 批次
 DIALOG,500,title,,,1033,Target,目标,DONE,1B2.3 Options sheet
 DIALOG,500,ctl:1,4294967295,STATIC,1033,&Xtal (MHz):,晶振(&X)(MHz):,DONE,1B2.3 Options sheet
 DIALOG,500,ctl:3,4294967295,STATIC,1033,Operating system:,操作系统:,DONE,1B2.3 Options sheet
-DIALOG,500,ctl:5,4294967295,STATIC,1033,System Viewer File:,System Viewer 文件:,DONE,1B2.3 Options sheet
+DIALOG,500,ctl:5,4294967295,STATIC,1033,System Viewer File:,系统查看器文件:,DONE,1B2.3 Options sheet
 DIALOG,500,ctl:7,1700,BUTTON,1033,Use Custom File,使用自定义文件,DONE,1B2.3 Options sheet
 DIALOG,500,ctl:8,4294967295,BUTTON,1033,Code Generation,代码生成,DONE,1B2.3 Options sheet
 DIALOG,500,ctl:10,1904,STATIC,1033,ARM Compiler:,ARM 编译器:,DONE,1B2.3 Options sheet
@@ -354,8 +354,8 @@ DIALOG,500,ctl:86,1434,BUTTON,1033,...,...,DONE,1B2.3 Options sheet
 DIALOG,500,ctl:88,2218,STATIC,1033,Branch Protection:,分支保护:,DONE,1B2.3 Options sheet
 DIALOG,642,title,,,1033,C/C++ (AC6),C/C++ (AC6),DONE,1B2.3 Options sheet
 DIALOG,642,ctl:0,4294967295,BUTTON,1033, Preprocessor Symbols , 预处理器符号 ,DONE,1B2.3 Options sheet
-DIALOG,642,ctl:1,4294967295,STATIC,1033,&Define:,定义(&D):,DONE,1B2.3 Options sheet
-DIALOG,642,ctl:3,4294967295,STATIC,1033,U&ndefine:,取消定义(&U):,DONE,1B2.3 Options sheet
+DIALOG,642,ctl:1,4294967295,STATIC,1033,&Define:,定义(&D),DONE,1B2.3 Options sheet
+DIALOG,642,ctl:3,4294967295,STATIC,1033,U&ndefine:,取消定义(&N),DONE,1B2.3 Options sheet
 DIALOG,642,ctl:5,4294967295,STATIC,1033,"&Include
 Paths","包含
 路径(&I)",DONE,1B2.3 Options sheet
@@ -373,19 +373,19 @@ DIALOG,642,ctl:17,4294967295,STATIC,1033,&Warnings:,警告(&W):,DONE,1B2.3 Optio
 DIALOG,642,ctl:18,4294967295,STATIC,1033,Language C:,C 语言:,DONE,1B2.3 Options sheet
 DIALOG,642,ctl:20,1686,BUTTON,1033,One &ELF Section per Function,每个函数独立 &ELF 段,DONE,1B2.3 Options sheet
 DIALOG,642,ctl:22,1714,BUTTON,1033,Thum&b Mode,Thumb 模式(&B),DONE,1B2.3 Options sheet
-DIALOG,642,ctl:23,1685,BUTTON,1033,&Split Load and Store Multiple,拆分加载与存储多重指令(&S),DONE,1B2.3 Options sheet
+DIALOG,642,ctl:23,1685,BUTTON,1033,&Split Load and Store Multiple,拆分多寄存器访存指令(&S),DONE,1B2.3 Options sheet
 DIALOG,642,ctl:24,1613,BUTTON,1033,Read-Onl&y Position Independent,只读位置无关(&Y),DONE,1B2.3 Options sheet
 DIALOG,642,ctl:25,1614,BUTTON,1033,&Read-Write Position Independent,读写位置无关(&R),DONE,1B2.3 Options sheet
-DIALOG,642,ctl:26,1612,BUTTON,1033,&Plain Char is Signed,普通 char 为有符号(&P),DONE,1B2.3 Options sheet
+DIALOG,642,ctl:26,1612,BUTTON,1033,&Plain Char is Signed,char 默认为有符号(&P),DONE,1B2.3 Options sheet
 DIALOG,642,ctl:28,4294967295,STATIC,1033,Language C++:,C++ 语言:,DONE,1B2.3 Options sheet
 DIALOG,642,ctl:29,1615,BUTTON,1033,&Short enums/wchar,短枚举/wchar(&S),DONE,1B2.3 Options sheet
 DIALOG,642,ctl:30,1616,BUTTON,1033,Link-Time Optimization,链接时优化,DONE,1B2.3 Options sheet
 DIALOG,642,ctl:31,1617,BUTTON,1033,Turn Warnings into Errors,警告转为错误,DONE,1B2.3 Options sheet
 DIALOG,642,ctl:32,1618,BUTTON,1033,use RTTI,使用 RTTI,DONE,1B2.3 Options sheet
 DIALOG,209,title,,,1033,Debug,调试,DONE,1B2.3 Options sheet
-DIALOG,209,ctl:0,1423,BUTTON,1033,Use &Simulator,使用仿真器(&S),DONE,1B2.3 Options sheet
+DIALOG,209,ctl:0,1423,BUTTON,1033,Use &Simulator,软件仿真(&S),DONE,1B2.3 Options sheet
 DIALOG,209,ctl:1,1524,BUTTON,1033,Settings,设置,DONE,1B2.3 Options sheet
-DIALOG,209,ctl:2,1812,BUTTON,1033,Limit Speed to Real-Time,限制速度为实时,DONE,1B2.3 Options sheet
+DIALOG,209,ctl:2,1812,BUTTON,1033,Limit Speed to Real-Time,限制为实时仿真速度,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:3,1426,BUTTON,1033,Load Application at Startup,启动时加载应用程序,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:4,1451,BUTTON,1033,Run to main(),运行到 main(),DONE,1B2.3 Options sheet
 DIALOG,209,ctl:6,1429,BUTTON,1033,...,...,DONE,1B2.3 Options sheet
@@ -394,8 +394,8 @@ DIALOG,209,ctl:8,1430,BUTTON,1033,Breakpoints,断点,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:9,1431,BUTTON,1033,Watch Windows && Performance Analyzer,观察窗口与性能分析器,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:10,1432,BUTTON,1033,Memory Display,内存显示,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:11,1194,BUTTON,1033,Toolbox,工具箱,DONE,1B2.3 Options sheet
-DIALOG,209,ctl:12,1193,BUTTON,1033,System Viewer,System Viewer,DONE,1B2.3 Options sheet
-DIALOG,209,ctl:17,1424,BUTTON,1033,&Use:,使用(&U):,DONE,1B2.3 Options sheet
+DIALOG,209,ctl:12,1193,BUTTON,1033,System Viewer,系统查看器,DONE,1B2.3 Options sheet
+DIALOG,209,ctl:17,1424,BUTTON,1033,&Use:,用(&U):,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:19,1523,BUTTON,1033,Settings,设置,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:20,1427,BUTTON,1033,Load Application at Startup,启动时加载应用程序,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:21,1452,BUTTON,1033,Run to main(),运行到 main(),DONE,1B2.3 Options sheet
@@ -406,22 +406,22 @@ DIALOG,209,ctl:26,1202,BUTTON,1033,Watch Windows,观察窗口,DONE,1B2.3 Options
 DIALOG,209,ctl:27,1200,BUTTON,1033,Memory Display,内存显示,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:28,1201,BUTTON,1033,Toolbox,工具箱,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:29,1205,BUTTON,1033,Tracepoints,跟踪点,DONE,1B2.3 Options sheet
-DIALOG,209,ctl:30,1207,BUTTON,1033,System Viewer,System Viewer,DONE,1B2.3 Options sheet
+DIALOG,209,ctl:30,1207,BUTTON,1033,System Viewer,系统查看器,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:36,4294967295,STATIC,1033,Initialization File:,初始化文件:,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:37,4294967295,BUTTON,1033,Restore Debug Session Settings,恢复调试会话设置,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:38,4294967295,STATIC,1033,CPU DLL:,CPU DLL:,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:39,4294967295,STATIC,1033,Parameter:,参数:,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:40,1434,BUTTON,1033,CPU DLL Settings...,CPU DLL 设置...,DONE,1B2.3 Options sheet
-DIALOG,209,ctl:41,4294967295,STATIC,1033,Dialog DLL:,Dialog DLL:,DONE,1B2.3 Options sheet
+DIALOG,209,ctl:41,4294967295,STATIC,1033,Dialog DLL:,对话框 DLL:,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:42,4294967295,STATIC,1033,Parameter:,参数:,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:43,4294967295,STATIC,1033,Initialization File:,初始化文件:,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:44,4294967295,BUTTON,1033,Restore Debug Session Settings,恢复调试会话设置,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:45,4294967295,STATIC,1033,Driver DLL:,驱动 DLL:,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:46,4294967295,STATIC,1033,Parameter:,参数:,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:47,1233,BUTTON,1033,Driver DLL Settings...,驱动 DLL 设置...,DONE,1B2.3 Options sheet
-DIALOG,209,ctl:48,4294967295,STATIC,1033,Dialog DLL:,Dialog DLL:,DONE,1B2.3 Options sheet
+DIALOG,209,ctl:48,4294967295,STATIC,1033,Dialog DLL:,对话框 DLL:,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:49,4294967295,STATIC,1033,Parameter:,参数:,DONE,1B2.3 Options sheet
-DIALOG,209,ctl:52,1223,BUTTON,1033,Manage Component Viewer Description Files ...,管理 Component Viewer 描述文件...,DONE,1B2.3 Options sheet
+DIALOG,209,ctl:52,1223,BUTTON,1033,Manage Component Viewer Description Files ...,管理组件查看器描述文件...,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:53,1453,BUTTON,1033,Warn if outdated Executable is loaded,加载过期的可执行文件时警告,DONE,1B2.3 Options sheet
 DIALOG,209,ctl:54,2153,BUTTON,1033,Warn if outdated Executable is loaded,加载过期的可执行文件时警告,DONE,1B2.3 Options sheet
 DIALOG,446,title,,,1033,Utilities,实用工具,DONE,1B2.3 Options sheet
@@ -446,34 +446,34 @@ DIALOG,446,ctl:25,4294967295,STATIC,1033,Image Files Root Folder:,映像文件�
 DIALOG,446,ctl:26,2003,BUTTON,1033,Generate Listing,生成列表,DONE,1B2.3 Options sheet
 DIALOG,510,title,,,1033,User,用户,DONE,1B2.3 Options sheet
 DIALOG,510,ctl:0,4294967295,BUTTON,1033,Run User Programs Before Compilation of a C/C++ File,在编译 C/C++ 文件前运行用户程序,DONE,1B2.3 Options sheet
-DIALOG,510,ctl:1,1842,BUTTON,1033,Run #1:,Run #1:,DONE,1B2.3 Options sheet
+DIALOG,510,ctl:1,1842,BUTTON,1033,Run #1:,运行 #1:,DONE,1B2.3 Options sheet
 DIALOG,510,ctl:3,1844,BUTTON,1033,...,...,DONE,1B2.3 Options sheet
-DIALOG,510,ctl:5,1859,BUTTON,1033,Run #2:,Run #2:,DONE,1B2.3 Options sheet
-DIALOG,510,ctl:9,4294967295,BUTTON,1033,Run User Programs Before Build/Rebuild,在构建/重构建前运行用户程序,DONE,1B2.3 Options sheet
-DIALOG,510,ctl:10,1847,BUTTON,1033,Run #1:,Run #1:,DONE,1B2.3 Options sheet
+DIALOG,510,ctl:5,1859,BUTTON,1033,Run #2:,运行 #2:,DONE,1B2.3 Options sheet
+DIALOG,510,ctl:9,4294967295,BUTTON,1033,Run User Programs Before Build/Rebuild,构建或重新构建前运行用户程序,DONE,1B2.3 Options sheet
+DIALOG,510,ctl:10,1847,BUTTON,1033,Run #1:,运行 #1:,DONE,1B2.3 Options sheet
 DIALOG,510,ctl:12,1846,BUTTON,1033,...,...,DONE,1B2.3 Options sheet
-DIALOG,510,ctl:14,1850,BUTTON,1033,Run #2:,Run #2:,DONE,1B2.3 Options sheet
-DIALOG,510,ctl:18,4294967295,BUTTON,1033,Run User Programs After Build/Rebuild,在构建/重构建后运行用户程序,DONE,1B2.3 Options sheet
-DIALOG,510,ctl:19,1853,BUTTON,1033,Run #1:,Run #1:,DONE,1B2.3 Options sheet
+DIALOG,510,ctl:14,1850,BUTTON,1033,Run #2:,运行 #2:,DONE,1B2.3 Options sheet
+DIALOG,510,ctl:18,4294967295,BUTTON,1033,Run User Programs After Build/Rebuild,构建或重新构建后运行用户程序,DONE,1B2.3 Options sheet
+DIALOG,510,ctl:19,1853,BUTTON,1033,Run #1:,运行 #1:,DONE,1B2.3 Options sheet
 DIALOG,510,ctl:21,1852,BUTTON,1033,...,...,DONE,1B2.3 Options sheet
-DIALOG,510,ctl:23,1855,BUTTON,1033,Run #2:,Run #2:,DONE,1B2.3 Options sheet
-DIALOG,510,ctl:26,1910,BUTTON,1033,DOS16,...,DONE,1B2.3 Options sheet
+DIALOG,510,ctl:23,1855,BUTTON,1033,Run #2:,运行 #2:,DONE,1B2.3 Options sheet
+DIALOG,510,ctl:26,1910,BUTTON,1033,DOS16,DOS16,DONE,1B2.3 Options sheet
 DIALOG,443,title,,,1033,Device,器件,DONE,1B2.4 批次 (title)
 DIALOG,443,ctl:1,1223,BUTTON,1033,Device &Options...,器件选项(&O)...,DONE,1B2.4 批次
 DIALOG,443,ctl:5,4294967295,STATIC,1033,Vendor:,厂商:,DONE,1B2.4 批次
 DIALOG,443,ctl:7,4294967295,STATIC,1033,Device:,器件:,DONE,1B2.4 批次
 DIALOG,443,ctl:9,4294967295,STATIC,1033,Toolset:,工具集:,DONE,1B2.4 批次
 DIALOG,443,ctl:11,4294967295,STATIC,1033,Search:,搜索:,DONE,1B2.4 批次
-DIALOG,443,ctl:12,2093,BUTTON,1033,Software Pack,Software Pack,DONE,1B2.4 批次
+DIALOG,443,ctl:12,2093,BUTTON,1033,Software Pack,软件包,DONE,1B2.4 批次
 DIALOG,443,ctl:13,2094,STATIC,1033,Pack:,软件包:,DONE,1B2.4 批次
-DIALOG,443,ctl:17,1605,BUTTON,1033,Use Extended &Linker (LX51) instead of BL51,使用扩展链接器(&L)替代 BL51,DONE,1B2.4 批次
-DIALOG,443,ctl:18,1606,BUTTON,1033,Use Extended &Assembler (AX51) instead of A51 ,使用扩展汇编器(&A)替代 A51,DONE,1B2.4 批次
+DIALOG,443,ctl:17,1605,BUTTON,1033,Use Extended &Linker (LX51) instead of BL51,用扩展链接器 &LX51 替代 BL51,DONE,1B2.4 批次
+DIALOG,443,ctl:18,1606,BUTTON,1033,Use Extended &Assembler (AX51) instead of A51 ,用扩展汇编器 &AX51 替代 A51,DONE,1B2.4 批次
 DIALOG,462,title,,,1033,Listing,列表文件,DONE,1B2.4 批次 (title)
 DIALOG,462,ctl:0,1709,BUTTON,1033,&Select Folder for Listings...,选择列表文件目录(&S)...,DONE,1B2.4 批次
 DIALOG,462,ctl:1,4294967295,STATIC,1033,Page &Width:,页面宽度(&W):,DONE,1B2.4 批次
 DIALOG,462,ctl:4,4294967295,STATIC,1033,Pag&e Length:,页面长度(&E):,DONE,1B2.4 批次
 DIALOG,462,ctl:8,1710,BUTTON,1033,&Assembler Listing: *.lst (relative Pfad-Ausgabe),汇编列表: *.lst(&A),DONE,1B2.4 批次
-DIALOG,462,ctl:9,1699,BUTTON,1033,&Cross Reference,交叉引用(&X),DONE,1B2.4 批次
+DIALOG,462,ctl:9,1699,BUTTON,1033,&Cross Reference,交叉引用(&C),DONE,1B2.4 批次
 DIALOG,462,ctl:13,1712,BUTTON,1033,&Compiler Listing: *.lst (relative Pfad-Ausgabe),编译列表: *.lst(&C),DONE,1B2.4 批次
 DIALOG,462,ctl:14,1296,BUTTON,1033,C Preprocessor Listing: *.lst (relative Pfad-Ausgabe),C 预处理器列表: *.lst,DONE,1B2.4 批次
 DIALOG,462,ctl:15,1714,BUTTON,1033,&Cross Reference,交叉引用(&C),DONE,1B2.4 批次
@@ -488,15 +488,15 @@ DIALOG,462,ctl:24,1706,BUTTON,1033,Unuse&d Sections Info,未用段信息(&D),DON
 DIALOG,462,ctl:25,1707,BUTTON,1033,&Veneers Info,Veneers 信息(&V),DONE,1B2.4 批次
 DIALOG,459,title,,,1033,Asm,汇编,DONE,1B2.4 批次 (title)
 DIALOG,459,ctl:0,4294967295,BUTTON,1033, Conditional Assembly Control Symbols , 条件汇编控制符号 ,DONE,1B2.4 批次
-DIALOG,459,ctl:1,4294967295,STATIC,1033,&Define:,定义(&D):,DONE,1B2.4 批次
-DIALOG,459,ctl:3,4294967295,STATIC,1033,U&ndefine:,取消定义(&U):,DONE,1B2.4 批次
+DIALOG,459,ctl:1,4294967295,STATIC,1033,&Define:,定义(&D),DONE,1B2.4 批次
+DIALOG,459,ctl:3,4294967295,STATIC,1033,U&ndefine:,取消定义(&N),DONE,1B2.4 批次
 DIALOG,459,ctl:5,4294967295,BUTTON,1033, Language / Code Generation, 语言 / 代码生成,DONE,1B2.4 批次
-DIALOG,459,ctl:6,1684,BUTTON,1033,&Enable ARM/Thumb Interworking,启用 ARM/Thumb 交互(&E),DONE,1B2.4 批次
+DIALOG,459,ctl:6,1684,BUTTON,1033,&Enable ARM/Thumb Interworking,启用 ARM/Thumb 互操作(&E),DONE,1B2.4 批次
 DIALOG,459,ctl:7,1712,BUTTON,1033,Read-&Only Position Independent,只读位置无关(&O),DONE,1B2.4 批次
 DIALOG,459,ctl:8,1713,BUTTON,1033,Read-&Write Position Independent,读写位置无关(&W),DONE,1B2.4 批次
 DIALOG,459,ctl:9,1687,BUTTON,1033,&Thumb Mode,Thumb 模式(&T),DONE,1B2.4 批次
-DIALOG,459,ctl:10,1689,BUTTON,1033,No W&arnings,无警告(&W),DONE,1B2.4 批次
-DIALOG,459,ctl:11,1685,BUTTON,1033,Split &Load and Store Multiple,拆分加载与存储多重指令(&L),DONE,1B2.4 批次
+DIALOG,459,ctl:10,1689,BUTTON,1033,No W&arnings,禁用警告(&A),DONE,1B2.4 批次
+DIALOG,459,ctl:11,1685,BUTTON,1033,Split &Load and Store Multiple,拆分多寄存器访存指令(&L),DONE,1B2.4 批次
 DIALOG,459,ctl:12,1688,BUTTON,1033,Software Stack-&Checking,软件栈检查(&C),DONE,1B2.4 批次
 DIALOG,459,ctl:13,4294967295,STATIC,1033,"&Include
 Paths","包含
@@ -517,7 +517,7 @@ DIALOG,461,ctl:0,1625,BUTTON,1033,&Use Memory Layout from Target Dialog,使用�
 DIALOG,461,ctl:1,1694,BUTTON,1033,Ma&ke RW Sections Position Independent,读写段位置无关(&K),DONE,1B2.4 批次
 DIALOG,461,ctl:2,1693,BUTTON,1033,M&ake RO Sections Position Independent,只读段位置无关(&A),DONE,1B2.4 批次
 DIALOG,461,ctl:3,1692,BUTTON,1033,Do&n't Search Standard Libraries,不搜索标准库(&N),DONE,1B2.4 批次
-DIALOG,461,ctl:4,1697,BUTTON,1033,Report 'mi&ght fail' Conditions as Errors,'可能失败'条件报告为错误(&G),DONE,1B2.4 批次
+DIALOG,461,ctl:4,1697,BUTTON,1033,Report 'mi&ght fail' Conditions as Errors,将“可能失败”报告为错误(&G),DONE,1B2.4 批次
 DIALOG,461,ctl:5,4294967295,STATIC,1033,&R/O Base:,R/O 基址(&R):,DONE,1B2.4 批次
 DIALOG,461,ctl:6,4294967295,STATIC,1033,R/&W Base,R/W 基址(&W):,DONE,1B2.4 批次
 DIALOG,461,ctl:7,4294967295,STATIC,1033,&disable Warnings:,禁用警告(&D):,DONE,1B2.4 批次
@@ -537,10 +537,10 @@ string","链接器
 控制
 字符串(&L)",DONE,1B2.4 批次
 DIALOG,461,ctl:25,4294967295,STATIC,1033,&X/O Base:,X/O 基址(&X):,DONE,1B2.4 批次
-DIALOG,465,title,,,1033,Project Items,工程项目,DONE,property page title (1B2.1b1)
+DIALOG,465,title,,,1033,Project Items,工程条目,DONE,property page title (1B2.1b1)
 DIALOG,465,ctl:3,1728,BUTTON,1033,&Set as Current Target,设为当前目标(&S),DONE,1B2.1b1
 DIALOG,465,ctl:4,1729,BUTTON,1033,&Add Files...,添加文件(&A)...,DONE,1B2.1b1
-DIALOG,465,ctl:5,1730,BUTTON,1033,Add Files as &Image...,添加文件为图像(&I)...,DONE,1B2.1b1
+DIALOG,465,ctl:5,1730,BUTTON,1033,Add Files as &Image...,添加为映像文件(&I)...,DONE,1B2.1b1
 DIALOG,466,title,,,1033,Folders/Extensions,文件夹/扩展名,DONE,property page title (1B2.1b1)
 DIALOG,466,ctl:0,1534,BUTTON,1033,&Use Settings from TOOLS.INI:,使用 TOOLS.INI 中的设置(&U):,DONE,1B2.1b1
 DIALOG,466,ctl:1,4294967295,STATIC,1033,Tool Base Folder:,工具基础目录:,DONE,1B2.1b1
@@ -570,7 +570,7 @@ DIALOG,468,ctl:9,4294967295,STATIC,1033,Default Root:,默认根目录:,DONE,1B2.
 DIALOG,468,ctl:11,4294967295,STATIC,1033,Default Root:,默认根目录:,DONE,1B2.1b1
 DIALOG,468,ctl:13,1223,BUTTON,1033,New/Change Book...,新建/更改书籍...,DONE,1B2.1b1
 STRING,2045,32704,,,1033,"Manage Project Items
-File Extensions, Books and Environment...","管理工程项目
+File Extensions, Books and Environment...","管理工程条目
 设置文件扩展名、书籍和开发环境...",DONE,"Manage Project Items 属性表标题/command prompt (整条处理,2 段,1B2.1b1)"
 DIALOG,642,ctl:19,1715,BUTTON,1033,No Auto Includes,禁止自动包含,DONE,hotfix: 恢复 1B2.3 GUI 已验证翻译
 DIALOG,642,ctl:21,2097,BUTTON,1033,Execute-only Code,仅执行代码,DONE,hotfix: 恢复 1B2.3 GUI 已验证翻译
@@ -794,8 +794,8 @@ DIALOG,32709,ctl:22,4294967295,STATIC,1033,Size:,大小:,DONE,1B3 auto-standard
 DIALOG,32710,ctl:1,1,BUTTON,1033,OK,确定,DONE,1B3 auto-standard
 DIALOG,32710,ctl:2,2,BUTTON,1033,Cancel,取消,DONE,1B3 auto-standard
 DIALOG,32719,ctl:19,35469,BUTTON,1033,Undo,撤销,DONE,1B3 auto-standard
-DIALOG,32719,ctl:30,1232,BUTTON,1033,Prev,上一个,DONE,1B3 auto-standard
-DIALOG,32719,ctl:31,1233,BUTTON,1033,Next,下一个,DONE,1B3 auto-standard
+DIALOG,32719,ctl:30,1232,BUTTON,1033,Prev,前,DONE,1B3 auto-standard
+DIALOG,32719,ctl:31,1233,BUTTON,1033,Next,后,DONE,1B3 auto-standard
 DIALOG,32722,ctl:2,2,BUTTON,1033,Cancel,取消,DONE,1B3 auto-standard
 DIALOG,32722,ctl:3,1,BUTTON,1033,OK,确定,DONE,1B3 auto-standard
 DIALOG,32727,ctl:10,2,BUTTON,1033,Cancel,取消,DONE,1B3 auto-standard
@@ -811,8 +811,8 @@ DIALOG,32738,ctl:1,2,BUTTON,1033,Cancel,取消,DONE,1B3 auto-standard
 DIALOG,32738,ctl:2,57670,BUTTON,1033,Help,帮助,DONE,1B3 auto-standard
 DIALOG,375,title,,,1033,Editor,编辑器,DONE,RC2 config
 DIALOG,375,ctl:2,1484,BUTTON,1033,Virtual Spaces,虚拟空格,DONE,RC2 config
-DIALOG,375,ctl:3,1486,BUTTON,1033,View White Space,查看空白字符,DONE,RC2 config
-DIALOG,375,ctl:4,405,BUTTON,1033,View End of Line,查看行尾,DONE,RC2 config
+DIALOG,375,ctl:3,1486,BUTTON,1033,View White Space,显示空白字符,DONE,RC2 config
+DIALOG,375,ctl:4,405,BUTTON,1033,View End of Line,显示行尾符,DONE,RC2 config
 DIALOG,375,ctl:5,1504,BUTTON,1033,Display Modules,显示模块,DONE,RC2 config
 DIALOG,375,ctl:6,1492,BUTTON,1033,Scan function names in project files,扫描工程文件中的函数名,DONE,RC2 config
 DIALOG,375,ctl:7,1494,BUTTON,1033,Scan function names in current editor files,扫描当前编辑器文件中的函数名,DONE,RC2 config
@@ -825,40 +825,40 @@ DIALOG,375,ctl:15,1482,BUTTON,1033,Create Backup files (*.BAK),创建备份文�
 DIALOG,375,ctl:16,1490,BUTTON,1033,Automatic reload of externally modified files,自动重载外部修改的文件,DONE,RC2 config
 DIALOG,375,ctl:17,1839,BUTTON,1033,Save Project before entering Debug,进入调试前保存工程,DONE,RC2 config
 DIALOG,375,ctl:18,1841,BUTTON,1033,Save Files before entering Debug,进入调试前保存文件,DONE,RC2 config
-DIALOG,375,ctl:19,2001,BUTTON,1033,Auto save modified File every,自动保存已修改文件，每,DONE,RC2 config
+DIALOG,375,ctl:19,2001,BUTTON,1033,Auto save modified File every,已修改文件自动保存间隔,DONE,RC2 config
 DIALOG,375,ctl:22,1485,BUTTON,1033,Use syntax coloring,使用语法着色,DONE,RC2 config
-DIALOG,375,ctl:23,1487,BUTTON,1033,Insert spaces for tabs,Tab 插入空格,DONE,RC2 config
+DIALOG,375,ctl:23,1487,BUTTON,1033,Insert spaces for tabs,以空格代替 Tab,DONE,RC2 config
 DIALOG,375,ctl:26,1491,BUTTON,1033,Show Line Numbers,显示行号,DONE,RC2 config
 DIALOG,375,ctl:27,407,BUTTON,1033,Use monospaced Font,使用等宽字体,DONE,RC2 config
 DIALOG,375,ctl:28,1986,BUTTON,1033,Open with Outlining,打开时显示大纲,DONE,RC2 config
 DIALOG,375,ctl:29,1495,BUTTON,1033,Use syntax coloring,使用语法着色,DONE,RC2 config
-DIALOG,375,ctl:30,1497,BUTTON,1033,Insert spaces for tabs,Tab 插入空格,DONE,RC2 config
+DIALOG,375,ctl:30,1497,BUTTON,1033,Insert spaces for tabs,以空格代替 Tab,DONE,RC2 config
 DIALOG,375,ctl:33,1503,BUTTON,1033,Show Line Numbers,显示行号,DONE,RC2 config
 DIALOG,375,ctl:34,408,BUTTON,1033,Use monospaced Font,使用等宽字体,DONE,RC2 config
 DIALOG,375,ctl:35,1194,BUTTON,1033,Use syntax coloring,使用语法着色,DONE,RC2 config
-DIALOG,375,ctl:36,1196,BUTTON,1033,Insert spaces for tabs,Tab 插入空格,DONE,RC2 config
-DIALOG,375,ctl:37,4294967295,STATIC,1033,Tab size:,Tab 大小:,DONE,RC2 config
+DIALOG,375,ctl:36,1196,BUTTON,1033,Insert spaces for tabs,以空格代替 Tab,DONE,RC2 config
+DIALOG,375,ctl:37,4294967295,STATIC,1033,Tab size:,Tab 宽度:,DONE,RC2 config
 DIALOG,375,ctl:40,1505,BUTTON,1033,Show Line Numbers,显示行号,DONE,RC2 config
 DIALOG,375,ctl:41,409,BUTTON,1033,Use monospaced Font,使用等宽字体,DONE,RC2 config
 DIALOG,375,ctl:42,4294967295,STATIC,1033,Function Display:,函数显示:,DONE,RC2 config
 DIALOG,375,ctl:47,4294967295,STATIC,1033,C/C++ Files:,C/C++ 文件:,DONE,RC2 config
-DIALOG,375,ctl:49,4294967295,STATIC,1033,Tab size:,Tab 大小:,DONE,RC2 config
+DIALOG,375,ctl:49,4294967295,STATIC,1033,Tab size:,Tab 宽度:,DONE,RC2 config
 DIALOG,375,ctl:51,4294967295,STATIC,1033,ASM Files:,ASM文件:,DONE,RC8 对话框与属性页补全
-DIALOG,375,ctl:52,4294967295,STATIC,1033,Tab size:,Tab 大小:,DONE,RC2 config
+DIALOG,375,ctl:52,4294967295,STATIC,1033,Tab size:,Tab 宽度:,DONE,RC2 config
 DIALOG,375,ctl:54,4294967295,STATIC,1033,Other Files:,其他文件:,DONE,RC2 config
 DIALOG,375,ctl:55,4294967295,STATIC,1033,Encoding:,编码:,DONE,RC2 config
 DIALOG,375,ctl:56,4294967295,STATIC,1033,General Editor Settings:,常规编辑器设置:,DONE,RC2 config
 DIALOG,375,ctl:57,4294967295,STATIC,1033,Auto Indent:,自动缩进:,DONE,RC2 config
 DIALOG,375,ctl:58,4294967295,STATIC,1033,Minutes.,分钟。,DONE,RC2 config
 DIALOG,375,ctl:59,4294967295,STATIC,1033,Right Margin:,右边距:,DONE,RC2 config
-DIALOG,375,ctl:61,4294967295,STATIC,1033,at,位于,DONE,RC2 config
+DIALOG,375,ctl:61,4294967295,STATIC,1033,at,列,DONE,RC2 config
 DIALOG,399,title,,,1033,Shortcut Keys,快捷键,DONE,RC2 config
 DIALOG,32716,title,,,1033,User Keywords,用户关键字,DONE,RC2 config
 DIALOG,32718,title,,,1033,Text Completion,文本补全,DONE,RC2 config
 STRING,49,772,,,1033,Disable &All Breakpoints in current Target,禁用当前目标的所有断点(&A),DONE,RC3 Debug/Window menu
-STRING,49,773,,,1033,&Kill All Breakpoints in Current Target,终止当前目标的所有断点(&K),DONE,RC3 Debug/Window menu
+STRING,49,773,,,1033,&Kill All Breakpoints in Current Target,清除当前目标的所有断点(&K),DONE,RC3 Debug/Window menu
 STRING,49,774,,,1033,&OS Support,操作系统支持(&O),DONE,RC3 Debug/Window menu
-STRING,49,775,,,1033,Execut&ion Profiling,执行分析(&I),DONE,RC3 Debug/Window menu
+STRING,49,775,,,1033,Execut&ion Profiling,执行性能分析(&I),DONE,RC3 Debug/Window menu
 STRING,49,780,,,1033,&Memory Map…,内存映射(&M)…,DONE,RC3 Debug/Window menu
 STRING,49,781,,,1033,Inline Assembl&y...,内联汇编(&Y)...,DONE,RC3 Debug/Window menu
 STRING,50,796,,,1033,&Reset View to Defaults,重置视图为默认布局(&R),DONE,RC3 Debug/Window menu
@@ -866,15 +866,15 @@ STRING,50,797,,,1033,&Split,拆分(&S),DONE,RC3 Debug/Window menu
 STRING,50,798,,,1033,C&lose All,全部关闭(&L),DONE,RC3 Debug/Window menu
 DIALOG,399,ctl:0,4294967295,BUTTON,1033,&Select a Command:,选择命令(&S):,DONE,RC3.1
 DIALOG,399,ctl:2,4294967295,BUTTON,1033,Description:,描述:,DONE,RC3.1
-DIALOG,399,ctl:4,4294967295,BUTTON,1033,Assigned Short&cuts:,已分配快捷键(&S):,DONE,RC3.1
-DIALOG,399,ctl:6,43063,BUTTON,1033,&Create Shortcut,创建快捷方式(&C),DONE,RC3.1
-DIALOG,399,ctl:7,43064,BUTTON,1033,&Remove Shortcut,移除快捷方式(&R),DONE,RC3.1
-DIALOG,399,ctl:8,43067,BUTTON,1033,Reset A&ll Shortcuts,重置快捷键(&L),DONE,RC8 对话框与属性页补全
+DIALOG,399,ctl:4,4294967295,BUTTON,1033,Assigned Short&cuts:,已分配快捷键(&C):,DONE,RC3.1
+DIALOG,399,ctl:6,43063,BUTTON,1033,&Create Shortcut,创建快捷键(&C),DONE,RC3.1
+DIALOG,399,ctl:7,43064,BUTTON,1033,&Remove Shortcut,移除快捷键(&R),DONE,RC3.1
+DIALOG,399,ctl:8,43067,BUTTON,1033,Reset A&ll Shortcuts,全部重置(&L),DONE,RC8 对话框与属性页补全
 DIALOG,32716,ctl:0,4294967295,STATIC,1033,Text File Types:,文本文件类型:,DONE,RC3.1
-DIALOG,32718,ctl:0,430,BUTTON,1033,Struct / Class Members,结构 / 类成员,DONE,RC3.1
+DIALOG,32718,ctl:0,430,BUTTON,1033,Struct / Class Members,结构体或类成员,DONE,RC3.1
 DIALOG,32718,ctl:1,427,BUTTON,1033,Function Parameters,函数参数,DONE,RC3.1
-DIALOG,32718,ctl:2,432,BUTTON,1033,Symbols after,符号（在以下字符数后）,DONE,RC3.1
-DIALOG,32718,ctl:5,2117,BUTTON,1033,ENTER/TAB as fill-up character,ENTER/TAB 作为补全字符,DONE,RC3.1
+DIALOG,32718,ctl:2,432,BUTTON,1033,Symbols after,符号至少,DONE,RC3.1
+DIALOG,32718,ctl:5,2117,BUTTON,1033,ENTER/TAB as fill-up character,按 Enter 或 Tab 补全,DONE,RC3.1
 DIALOG,32718,ctl:6,431,BUTTON,1033,Enable,启用,DONE,RC3.1
 DIALOG,32718,ctl:7,2237,BUTTON,1033,Auto update every ,自动更新间隔 ,DONE,RC3.1
 DIALOG,32718,ctl:13,4294967295,STATIC,1033,Text File Types:,文本文件类型:,DONE,RC3.1
@@ -900,7 +900,7 @@ MENU,130,0/3,,,1033,&Clear Window,清除窗口(&C),DONE,RC4 增补菜单汉化
 MENU,191,0/0,,,1033,&Mixed Mode,混合模式(&M),DONE,RC4 增补菜单汉化
 MENU,191,0/1,,,1033,&Assembly Mode,汇编模式(&A),DONE,RC4 增补菜单汉化
 MENU,191,0/2,,,1033,A&ddress Range,地址范围(&D),DONE,RC4 增补菜单汉化
-MENU,191,0/4,,,1033,&Show Disassembly at Address...,在地址处显示反汇编(&S)...,DONE,RC4 增补菜单汉化
+MENU,191,0/4,,,1033,&Show Disassembly at Address...,显示指定地址的反汇编(&S)...,DONE,RC4 增补菜单汉化
 MENU,191,0/5,,,1033,Set Program Counter,设置程序计数器,DONE,RC4 增补菜单汉化
 MENU,191,0/6,,,1033,&Run to Cursor line	Ctrl+F10,运行到光标行(&R)	Ctrl+F10,DONE,RC4 增补菜单汉化
 MENU,191,0/11,,,1033,&Inline Assembly...,内联汇编(&I)...,DONE,RC4 增补菜单汉化
@@ -910,9 +910,9 @@ MENU,191,0/14/0,,,1033,&Enable Trace Recording,启用跟踪记录(&E),DONE,RC4 �
 MENU,191,0/14/1,,,1033,&Show Records in Disassembly,在反汇编中显示记录(&S),DONE,RC4 增补菜单汉化
 MENU,191,0/15,,,1033,Execut&ion Profiling,执行性能分析(&I),DONE,RC4 增补菜单汉化
 MENU,191,0/15/0,,,1033,&Disabled,禁用(&D),DONE,RC4 增补菜单汉化
-MENU,191,0/15/1,,,1033,Show &Time,显示时间(&T),DONE,RC4 增补菜单汉化
-MENU,191,0/15/2,,,1033,Show &Calls,显示调用(&C),DONE,RC4 增补菜单汉化
-MENU,191,0/15/4,,,1033,&Reset Information,重置信息(&R),DONE,RC4 增补菜单汉化
+MENU,191,0/15/1,,,1033,Show &Time,显示累计时间(&T),DONE,RC4 增补菜单汉化
+MENU,191,0/15/2,,,1033,Show &Calls,显示执行次数(&C),DONE,RC4 增补菜单汉化
+MENU,191,0/15/4,,,1033,&Reset Information,重置统计数据(&R),DONE,RC4 增补菜单汉化
 MENU,208,0/0,,,1033,Ascii Format,ASCII 格式,DONE,RC4 增补菜单汉化
 MENU,208,0/1,,,1033,Byte Format,字节格式,DONE,RC4 增补菜单汉化
 MENU,208,0/2,,,1033,Word Format,字格式,DONE,RC4 增补菜单汉化
@@ -947,20 +947,20 @@ MENU,509,0/0,,,1033,Set as Active Project,设为活动工程,DONE,RC4 增补菜�
 MENU,516,0/0,,,1033,&Manage Multi-Project Workspace...,管理多工程工作区(&M)...,DONE,RC4 增补菜单汉化
 MENU,592,0/0,,,1033,O&ptions...	Alt+F7,选项(&P)...	Alt+F7,DONE,RC4 增补菜单汉化
 MENU,592,0/2,,,1033,Open &Documentation,打开文档(&D),DONE,RC4 增补菜单汉化
-MENU,592,0/4,,,1033,&Rebuild target,重新编译目标(&R),DONE,RC4 增补菜单汉化
-MENU,592,0/5,,,1033,&Build target	F7,编译目标(&B)	F7,DONE,RC4 增补菜单汉化
+MENU,592,0/4,,,1033,&Rebuild target,重新构建目标(&R),DONE,RC4 增补菜单汉化
+MENU,592,0/5,,,1033,&Build target	F7,构建目标(&B)	F7,DONE,RC4 增补菜单汉化
 MENU,592,0/6,,,1033,Tr&anslate File,编译当前文件(&A),DONE,RC4 增补菜单汉化
 MENU,624,0/0,,,1033,O&ptions...	Alt+F7,选项(&P)...	Alt+F7,DONE,RC4 增补菜单汉化
 MENU,624,0/2,,,1033,Open &Documentation,打开文档(&D),DONE,RC4 增补菜单汉化
 MENU,624,0/6,,,1033,&Open File,打开文件(&O),DONE,RC4 增补菜单汉化
-MENU,624,0/7,,,1033,Open &List File,打开 List 文件(&L),DONE,RC4 增补菜单汉化
-MENU,624,0/11,,,1033,&Rebuild target,重新编译目标(&R),DONE,RC4 增补菜单汉化
-MENU,624,0/12,,,1033,&Build target	F7,编译目标(&B)	F7,DONE,RC4 增补菜单汉化
+MENU,624,0/7,,,1033,Open &List File,打开列表文件(&L),DONE,RC4 增补菜单汉化
+MENU,624,0/11,,,1033,&Rebuild target,重新构建目标(&R),DONE,RC4 增补菜单汉化
+MENU,624,0/12,,,1033,&Build target	F7,构建目标(&B)	F7,DONE,RC4 增补菜单汉化
 MENU,624,0/13,,,1033,Tr&anslate File,编译当前文件(&A),DONE,RC4 增补菜单汉化
 MENU,800,0/0,,,1033,&Mixed Mode,混合模式(&M),DONE,RC4 增补菜单汉化
 MENU,800,0/1,,,1033,&Assembly Mode,汇编模式(&A),DONE,RC4 增补菜单汉化
 MENU,800,0/2,,,1033,A&ddress Range,地址范围(&D),DONE,RC4 增补菜单汉化
-MENU,800,0/4,,,1033,&Show Disassembly at Address...,在地址处显示反汇编(&S)...,DONE,RC4 增补菜单汉化
+MENU,800,0/4,,,1033,&Show Disassembly at Address...,显示指定地址的反汇编(&S)...,DONE,RC4 增补菜单汉化
 MENU,800,0/5,,,1033,Set Program Counter,设置程序计数器,DONE,RC4 增补菜单汉化
 MENU,800,0/6,,,1033,&Run to Cursor line	Ctrl+F10,运行到光标行(&R)	Ctrl+F10,DONE,RC4 增补菜单汉化
 MENU,800,0/11,,,1033,&Inline Assembly...,内联汇编(&I)...,DONE,RC4 增补菜单汉化
@@ -970,9 +970,9 @@ MENU,800,0/14/0,,,1033,&Enable Trace Recording,启用跟踪记录(&E),DONE,RC4 �
 MENU,800,0/14/1,,,1033,&Show Records in Disassembly,在反汇编中显示记录(&S),DONE,RC4 增补菜单汉化
 MENU,800,0/15,,,1033,Execut&ion Profiling,执行性能分析(&I),DONE,RC4 增补菜单汉化
 MENU,800,0/15/0,,,1033,&Disabled,禁用(&D),DONE,RC4 增补菜单汉化
-MENU,800,0/15/1,,,1033,Show &Time,显示时间(&T),DONE,RC4 增补菜单汉化
-MENU,800,0/15/2,,,1033,Show &Calls,显示调用(&C),DONE,RC4 增补菜单汉化
-MENU,800,0/15/4,,,1033,&Reset Information,重置信息(&R),DONE,RC4 增补菜单汉化
+MENU,800,0/15/1,,,1033,Show &Time,显示累计时间(&T),DONE,RC4 增补菜单汉化
+MENU,800,0/15/2,,,1033,Show &Calls,显示执行次数(&C),DONE,RC4 增补菜单汉化
+MENU,800,0/15/4,,,1033,&Reset Information,重置统计数据(&R),DONE,RC4 增补菜单汉化
 MENU,1200,0,,,1033,&Edit,编辑(&E),DONE,RC4 增补菜单汉化
 MENU,1200,0/1/2,,,1033,Collapse Selected Definitions,折叠所选定义,DONE,RC4 增补菜单汉化
 MENU,1200,0/1/6,,,1033,Collapse Selected Comments,折叠所选注释,DONE,RC4 增补菜单汉化
@@ -1085,19 +1085,19 @@ STRING,8,116,,,1033,Save Project &in µVision4 format,将工程保存为 µVisio
 STRING,9,133,,,1033,&Device Database…,器件数据库(&D)…,DONE,RC4 增补汉化
 STRING,9,134,,,1033,License &Management...,许可证管理(&M)...,DONE,RC4 增补汉化
 STRING,9,135,,,1033,P&rint Setup...,打印设置(&R)...,DONE,RC4 增补汉化
-STRING,10,153,,,1033,&Build '%s (%s)'	F7,编译 '%s (%s)'(&B)	F7,DONE,RC4 增补汉化
+STRING,10,153,,,1033,&Build '%s (%s)'	F7,构建 '%s (%s)'(&B)	F7,DONE,RC4 增补汉化
 STRING,10,155,,,1033,File View,文件视图,DONE,RC4 增补汉化
 STRING,10,156,,,1033,Class View,类视图,DONE,RC4 增补汉化
 STRING,10,157,,,1033,Output,输出,DONE,RC4 增补汉化
 STRING,10,158,,,1033,Properties,属性,DONE,RC4 增补汉化
-STRING,11,160,,,1033,&Rebuild '%s (%s)',重新编译 '%s (%s)'(&R),DONE,RC4 增补汉化
+STRING,11,160,,,1033,&Rebuild '%s (%s)',重新构建 '%s (%s)'(&R),DONE,RC4 增补汉化
 STRING,11,163,,,1033,Tr&anslate %s	Ctrl+F7,编译 %s(&A)	Ctrl+F7,DONE,RC4 增补汉化
 STRING,11,168,,,1033,Single File,单个文件,DONE,RC4 增补汉化
 STRING,11,172,,,1033,&System Analyzer,系统分析器(&S),DONE,RC4 增补汉化
 STRING,11,175,,,1033,Energy Measurement &without Debug,无调试能耗测量(&W),DONE,RC4 增补汉化
 STRING,12,177,,,1033,Go To Declaration &of current Word,转到当前单词的声明(&O),DONE,RC4 增补汉化
-STRING,12,178,,,1033,Go To Next Re&ference of current Word,转到当前单词的下一引用(&F),DONE,RC4 增补汉化
-STRING,12,179,,,1033,Go To &Previous Reference of current Word,转到当前单词的上一引用(&P),DONE,RC4 增补汉化
+STRING,12,178,,,1033,Go To Next Re&ference of current Word,转到当前单词的下一处引用(&F),DONE,RC4 增补汉化
+STRING,12,179,,,1033,Go To &Previous Reference of current Word,转到当前单词的上一处引用(&P),DONE,RC4 增补汉化
 STRING,12,180,,,1033,Show &All References of current Word,显示当前单词的所有引用(&A),DONE,RC4 增补汉化
 STRING,12,186,,,1033,"Select the target to use
 Select Target","选择要使用的目标
@@ -1199,15 +1199,15 @@ CPRJ 格式",DONE,RC4 增补汉化
 STRING,31,493,,,1033,Update Source Browser Information (only AC6),更新源浏览器信息（仅 AC6）,DONE,RC4 增补汉化
 STRING,31,494,,,1033,Save Project to csolution format,将工程保存为 csolution 格式,DONE,RC4 增补汉化
 STRING,31,495,,,1033,Save Project to c&solution format,保存工程为 csolution 格式(&S),DONE,RC4 增补汉化
-STRING,32,497,,,1033,Batch Rebuild,批量重新编译,DONE,RC4 增补汉化
+STRING,32,497,,,1033,Batch Rebuild,批量重新构建,DONE,RC4 增补汉化
 STRING,32,498,,,1033,µVision Memory Usage: 999%,µVision 内存使用量：999%,DONE,RC4 增补汉化
 STRING,32,503,,,1033,Batch Clean,批量清理,DONE,RC4 增补汉化
 STRING,40,626,,,1033,"Specify Software Packs used for Target
 Select Software Packs...","指定目标使用的软件包
 选择软件包...",DONE,RC4 增补汉化
 STRING,42,662,,,1033,Select Text bet&ween Matching Braces	Ctrl+Shift+E,选择匹配括号之间的文本(&W)	Ctrl+Shift+E,DONE,RC4 增补汉化
-STRING,42,664,,,1033,&Tabify Selection,将所选内容转换为 Tab(&T),DONE,RC4 增补汉化
-STRING,42,665,,,1033,Unta&bify Selection,将所选内容的 Tab 转为空格(&B),DONE,RC4 增补汉化
+STRING,42,664,,,1033,&Tabify Selection,将所选空格转为 Tab(&T),DONE,RC4 增补汉化
+STRING,42,665,,,1033,Unta&bify Selection,将所选 Tab 转为空格(&B),DONE,RC4 增补汉化
 STRING,43,672,,,1033,Indent &Selection with Text...,用指定文本缩进所选内容(&S)...,DONE,RC4 增补汉化
 STRING,43,673,,,1033,Unindent Selection with Te&xt...,用指定文本取消缩进(&X)...,DONE,RC4 增补汉化
 STRING,43,678,,,1033,Go to Reference of current Word,转到当前单词的引用,DONE,RC4 增补汉化
@@ -1233,10 +1233,10 @@ STRING,47,745,,,1033,Remo&ve File '%s',移除文件 '%s'(&V),DONE,RC4 增补汉�
 STRING,47,746,,,1033,&Select Device for Target '%s' …,为目标 '%s' 选择器件(&S) …,DONE,RC4 增补汉化
 STRING,47,747,,,1033,Remo&ve Group '%s' and its Files,移除组 '%s' 及其文件(&V),DONE,RC4 增补汉化
 STRING,48,757,,,1033,Clean '%s (%s)',清理 '%s (%s)',DONE,RC4 增补汉化
-STRING,49,776,,,1033,&Disabled,已禁用(&D),DONE,RC4 增补汉化
-STRING,49,777,,,1033,Show &Time,显示时间(&T),DONE,RC4 增补汉化
-STRING,49,778,,,1033,Show &Calls,显示调用(&C),DONE,RC4 增补汉化
-STRING,49,779,,,1033,&Reset Information,重置信息(&R),DONE,RC4 增补汉化
+STRING,49,776,,,1033,&Disabled,禁用(&D),DONE,RC4 增补汉化
+STRING,49,777,,,1033,Show &Time,显示累计时间(&T),DONE,RC4 增补汉化
+STRING,49,778,,,1033,Show &Calls,显示执行次数(&C),DONE,RC4 增补汉化
+STRING,49,779,,,1033,&Reset Information,重置统计数据(&R),DONE,RC4 增补汉化
 STRING,49,782,,,1033,F&unction Editor (Open Ini File)...,函数编辑器（打开 Ini 文件）(&U)...,DONE,RC4 增补汉化
 STRING,50,785,,,1033,Not debugging...,未在调试...,DONE,RC4 增补汉化
 STRING,50,790,,,1033,Lint &All C/C++ Source Files,对所有 C/C++ 源文件执行 Lint(&A),DONE,RC4 增补汉化
@@ -1245,19 +1245,19 @@ STRING,51,802,,,1033,&Simulated Peripherals for <Device>,<Device> 的模拟外�
 STRING,51,803,,,1033,&Simulated Peripherals for '%s','%s' 的模拟外设(&S),DONE,RC4 增补汉化
 STRING,51,809,,,1033,Single File,单个文件,DONE,RC4 增补汉化
 STRING,51,810,,,1033,Multiple Files,多个文件,DONE,RC4 增补汉化
-STRING,52,827,,,1033,&ULINKplus,ULINK(&U),DONE,RC4 增补汉化
+STRING,52,827,,,1033,&ULINKplus,&ULINKplus,DONE,RC4 增补汉化
 STRING,53,832,,,1033,Analyze &All C/C++ Source Files,分析所有 C/C++ 源文件(&A),DONE,RC4 增补汉化
 STRING,53,833,,,1033,Anal&yze,分析(&Y),DONE,RC4 增补汉化
 STRING,69,1088,,,1033,"Select the target to use
 Select Target","选择要使用的目标
 选择目标",DONE,RC4 增补汉化
 STRING,77,1223,,,1033,"Build selected project targets
-Batch Build","编译所选工程目标
-批量编译",DONE,RC4 增补汉化
+Batch Build","构建所选工程目标
+批量构建",DONE,RC4 增补汉化
 STRING,97,1540,,,1033,"Clear all the text from the window
 Clear Window","清除窗口中的所有文本
 清除窗口",DONE,RC4 增补汉化
-STRING,117,1862,,,1033,Rebuild selected project targets,重新编译所选工程目标,DONE,RC4 增补汉化
+STRING,117,1862,,,1033,Rebuild selected project targets,重新构建所选工程目标,DONE,RC4 增补汉化
 STRING,117,1863,,,1033,Clean selected project targets,清理所选工程目标,DONE,RC4 增补汉化
 STRING,122,1939,,,1033,"Show or hide the Serial 1
 Serial 1","显示或隐藏串口 1
@@ -1372,20 +1372,20 @@ STRING,2045,32717,,,1033,"Save all open documents and project settings
 Save All","保存所有打开的文档和工程设置
 全部保存",DONE,RC4 增补汉化
 STRING,2045,32719,,,1033,"Translate the currently active file
-Translate","编译当前活动文件
-编译",DONE,RC4 增补汉化
+Translate","编译或汇编当前文件
+编译当前文件",DONE,RC4 增补汉化
 STRING,2046,32720,,,1033,"Build target files
-Build","编译目标文件
-编译",DONE,RC4 增补汉化
+Build","编译受改动影响的文件并链接当前目标
+构建目标",DONE,RC4 增补汉化
 STRING,2046,32721,,,1033,"Cancel the current build
-Stop Build","取消当前编译
-停止编译",DONE,RC4 增补汉化
+Stop Build","取消当前构建
+停止构建",DONE,RC4 增补汉化
 STRING,2046,32732,,,1033,"Show or hide the Performance Analyzer Window
 Performance Analyzer Window","显示或隐藏性能分析器窗口
 性能分析器窗口",DONE,RC4 增补汉化
 STRING,2047,32741,,,1033,"Step out of the current function
-Step Out","跳出当前函数
-跳出",DONE,RC4 增补汉化
+Step Out","执行完当前函数后暂停
+跳出函数",DONE,RC4 增补汉化
 STRING,2048,32752,,,1033,"Show or hide the Disassembly Window
 Disassembly Window","显示或隐藏反汇编窗口
 反汇编窗口",DONE,RC4 增补汉化
@@ -1405,11 +1405,11 @@ STRING,2050,32793,,,1033,"Close current project (prompts to save modified docume
 Close Project","关闭当前工程（提示保存已修改的文档）
 关闭工程",DONE,RC4 增补汉化
 STRING,2050,32794,,,1033,"Step one line
-Step","单步执行一行
-单步",DONE,RC4 增补汉化
+Step","执行当前行，遇到函数调用时进入函数
+单步进入",DONE,RC4 增补汉化
 STRING,2050,32795,,,1033,"Step over the current line
-Step Over","单步跳过当前行
-跳过",DONE,RC4 增补汉化
+Step Over","执行当前行，不进入所调用的函数
+单步越过",DONE,RC4 增补汉化
 STRING,2050,32796,,,1033,"Run to the current cursor line
 Run to Cursor Line","运行到当前光标所在行
 运行到光标行",DONE,RC4 增补汉化
@@ -1420,8 +1420,8 @@ STRING,2051,32802,,,1033,"Enter or leave a debug session
 Start/Stop Debug Session","进入或退出调试会话
 开始/停止调试会话",DONE,RC4 增补汉化
 STRING,2052,32816,,,1033,"Rebuild all target files
-Rebuild","重新编译所有目标文件
-重新编译",DONE,RC4 增补汉化
+Rebuild","重新编译所有源文件并链接当前目标
+重新构建",DONE,RC4 增补汉化
 STRING,2055,32870,,,1033,"Current Target
 Current Target","当前目标
 当前目标",DONE,RC4 增补汉化
@@ -1456,11 +1456,11 @@ STRING,2064,33019,,,1033,"Hide the current comment
 Collapse Current Comment","隐藏当前注释
 折叠当前注释",DONE,RC4 增补汉化
 STRING,2065,33029,,,1033,"Replaces spaces with tabs in the current selection
-Tabify Selection","将当前所选内容中的空格替换为 Tab
-所选内容转为 Tab",DONE,RC4 增补汉化
+Tabify Selection","将所选内容中的空格替换为 Tab
+将所选空格转为 Tab",DONE,RC4 增补汉化
 STRING,2065,33030,,,1033,"Replaces tabs with spaces in the current selection
-Untabify Selection","将当前所选内容中的 Tab 替换为空格
-所选内容 Tab 转空格",DONE,RC4 增补汉化
+Untabify Selection","将所选内容中的 Tab 替换为空格
+将所选 Tab 转为空格",DONE,RC4 增补汉化
 STRING,2065,33031,,,1033,"Convert selected text to uppercase
 Make Uppercase","将所选文本转换为大写
 转为大写",DONE,RC4 增补汉化
@@ -1510,8 +1510,8 @@ STRING,2189,35020,,,1033,"Reset the CPU
 Reset","复位 CPU
 复位",DONE,RC4 增补汉化
 STRING,2190,35033,,,1033,"Show or hide the Build Output Window
-Build Output Window","显示或隐藏编译输出窗口
-编译输出窗口",DONE,RC4 增补汉化
+Build Output Window","显示或隐藏构建输出窗口
+构建输出窗口",DONE,RC4 增补汉化
 STRING,2190,35037,,,1033,"Show or hide the Project Window
 Project Window","显示或隐藏工程窗口
 工程窗口",DONE,RC4 增补汉化
@@ -1519,8 +1519,8 @@ STRING,2190,35038,,,1033,"Show or hide the File Toolbar
 File Toolbar","显示或隐藏文件工具栏
 文件工具栏",DONE,RC4 增补汉化
 STRING,2190,35039,,,1033,"Show or hide the Build Toolbar
-Build Toolbar","显示或隐藏编译工具栏
-编译工具栏",DONE,RC4 增补汉化
+Build Toolbar","显示或隐藏构建工具栏
+构建工具栏",DONE,RC4 增补汉化
 STRING,2191,35040,,,1033,"Show or hide the Debug Toolbar
 Debug Toolbar","显示或隐藏调试工具栏
 调试工具栏",DONE,RC4 增补汉化
@@ -1591,8 +1591,8 @@ STRING,2193,35079,,,1033,"Set-up the Performance Analyzer
 Setup PA...","设置性能分析器
 设置性能分析...",DONE,RC4 增补汉化
 STRING,2193,35081,,,1033,"Update debug windows while code is executing
-Periodic Window Update","代码执行时更新调试窗口
-周期性窗口更新",DONE,RC4 增补汉化
+Periodic Window Update","代码运行时定期刷新调试窗口
+定期刷新窗口",DONE,RC4 增补汉化
 STRING,2193,35082,,,1033,"Show inline assembly window
 Inline Assembly...","显示内联汇编窗口
 内联汇编...",DONE,RC4 增补汉化
@@ -1710,13 +1710,13 @@ License Management...","管理产品许可证
 许可证管理...",DONE,RC4 增补汉化
 STRING,2216,35443,,,1033,"Disable execution profiling
 Disabled","禁用执行性能分析
-已禁用",DONE,RC4 增补汉化
+禁用",DONE,RC4 增补汉化
 STRING,2216,35444,,,1033,"Show time based execution profiling
-Show Time","显示基于时间的执行性能分析
-显示时间",DONE,RC4 增补汉化
+Show Time","显示各条指令的累计执行时间
+显示累计时间",DONE,RC4 增补汉化
 STRING,2216,35445,,,1033,"Show calls based execution profiling
-Show Calls","显示基于调用的执行性能分析
-显示调用",DONE,RC4 增补汉化
+Show Calls","显示各条指令的执行次数
+显示执行次数",DONE,RC4 增补汉化
 STRING,2216,35446,,,1033,"Set-up the Logic Analyzer
 Set-up Logic Analyzer...","设置逻辑分析仪
 设置逻辑分析仪...",DONE,RC4 增补汉化
@@ -1803,21 +1803,21 @@ STRING,2218,35484,,,1033,"Set selected Project active
 Set as Active Project","将所选工程设为活动工程
 设为活动工程",DONE,RC4 增补汉化
 STRING,2218,35486,,,1033,"Batch Setup
-Batch Setup...","批量设置
-批量设置...",DONE,RC4 增补汉化
+Batch Setup...","设置批量构建选项
+批量构建设置...",DONE,RC4 增补汉化
 STRING,2219,35488,,,1033,"Delete intermediate files of project targets
 Clean Targets","删除工程目标的中间文件
 清理目标",DONE,RC4 增补汉化
 STRING,2219,35490,,,1033,"Create a new multi-project workspace
 New Project Workspace...","创建新的多工程工作区
-新建工程工作区...",DONE,RC4 增补汉化
+新建多工程工作区...",DONE,RC4 增补汉化
 STRING,2220,35504,,,1033,"Manage projects within current multi-project workspace
 Manage Multi-Project Workspace...","管理当前多工程工作区中的工程
 管理多工程工作区...",DONE,RC4 增补汉化
 STRING,2220,35515,,,1033,"Show or hide the Call Stack Window
 Call Stack Window","显示或隐藏调用栈窗口
 调用栈窗口",DONE,RC4 增补汉化
-STRING,2221,35521,,,1033,Go To &Previous Reference of '%s',转到 '%s' 的上一引用(&P),DONE,RC4 增补汉化
+STRING,2221,35521,,,1033,Go To &Previous Reference of '%s',转到 '%s' 的上一处引用(&P),DONE,RC4 增补汉化
 STRING,2238,35794,,,1033,"Show or hide the Memory 1 Window
 Memory 1 Window","显示或隐藏内存 1 窗口
 内存 1 窗口",DONE,RC4 增补汉化
@@ -1940,17 +1940,17 @@ STRING,2815,45039,,,1033,"Show Whitespace
 Show Whitespace","显示空白字符
 显示空白字符",DONE,RC4 增补汉化
 STRING,2816,45041,,,1033,"Find next occurence of current find text
-Find next occurence of current find text","查找当前查找文本的下一个匹配项
+Find next occurence of current find text","继续向下查找当前文本
 查找下一个匹配项",DONE,RC4 增补汉化
 STRING,2816,45042,,,1033,"Find next occurence of the selected text
-Find next occurence of the selected text","查找所选文本的下一个匹配项
-查找下一个匹配项",DONE,RC4 增补汉化
+Find next occurence of the selected text","向下查找所选文本
+向下查找所选文本",DONE,RC4 增补汉化
 STRING,2816,45043,,,1033,"Find previous occurence of current find text
-Find previous occurence of current find text","查找当前查找文本的上一个匹配项
+Find previous occurence of current find text","继续向上查找当前文本
 查找上一个匹配项",DONE,RC4 增补汉化
 STRING,2816,45044,,,1033,"Find previous occurence of the selected text
-Find previous occurence of the selected text","查找所选文本的上一个匹配项
-查找上一个匹配项",DONE,RC4 增补汉化
+Find previous occurence of the selected text","向上查找所选文本
+向上查找所选文本",DONE,RC4 增补汉化
 STRING,2816,45045,,,1033,"Cuts the current line to the clipboard
 Cuts the line at the current caret position to the clipboard","将当前行剪切到剪贴板
 将光标所在行剪切到剪贴板",DONE,RC4 增补汉化
@@ -1966,9 +1966,9 @@ Go to Previous Bookmark","将光标移到当前文档的上一个书签
 STRING,2836,45366,,,1033,"Clear all bookmarks in the current document
 Clear All Bookmarks","清除当前文档中的所有书签
 清除全部书签",DONE,RC4 增补汉化
-STRING,2854,45660,,,1033,Arranges the windows as overlapping tiles,将窗口排列为重叠平铺,DONE,RC4 增补汉化
-STRING,2854,45661,,,1033,"Arranges the windows as vertical, non-overlapping tiles",将窗口排列为垂直的不重叠平铺,DONE,RC4 增补汉化
-STRING,2854,45662,,,1033,"Arranges the windows as horizontal, non-overlapping tiles",将窗口排列为水平的不重叠平铺,DONE,RC4 增补汉化
+STRING,2854,45660,,,1033,Arranges the windows as overlapping tiles,层叠排列窗口,DONE,RC4 增补汉化
+STRING,2854,45661,,,1033,"Arranges the windows as vertical, non-overlapping tiles",垂直平铺窗口,DONE,RC4 增补汉化
+STRING,2854,45662,,,1033,"Arranges the windows as horizontal, non-overlapping tiles",水平平铺窗口,DONE,RC4 增补汉化
 STRING,2854,45663,,,1033,Arrange minimized icons,排列最小化的窗口图标,DONE,RC4 增补汉化
 STRING,3585,57345,,,1033,"For Help, press F1",有关帮助，请按 F1,DONE,RC4 增补汉化
 STRING,3585,57346,,,1033,Select an object on which to get Help,选择要获取帮助的对象,DONE,RC4 增补汉化
@@ -2072,17 +2072,17 @@ DIALOG,32725,ctl:1,1931,BUTTON,1033,&Enabled,启用(&E),DONE,RC8 对话框与属
 DIALOG,32725,ctl:2,4294967295,STATIC,1033,&Port:,端口(&P):,DONE,RC8 对话框与属性页补全
 DIALOG,32725,ctl:5,4294967295,BUTTON,1033,Startup (Require Restart),启动（需要重启）,DONE,RC8 对话框与属性页补全
 DIALOG,32725,ctl:6,2099,BUTTON,1033,&Show splash screen,显示启动画面(&S),DONE,RC8 对话框与属性页补全
-DIALOG,32725,ctl:7,2100,BUTTON,1033,Open &most recent project,打开最近工程(&M),DONE,RC8 对话框与属性页补全
+DIALOG,32725,ctl:7,2100,BUTTON,1033,Open &most recent project,打开上次使用的工程(&M),DONE,RC8 对话框与属性页补全
 DIALOG,32725,ctl:8,4294967295,BUTTON,1033,Debug,调试,DONE,RC8 对话框与属性页补全
-DIALOG,32725,ctl:9,2101,BUTTON,1033,Do not open matching source file after Run Stop,运行停止后不打开匹配的源文件,DONE,RC8 对话框与属性页补全
+DIALOG,32725,ctl:9,2101,BUTTON,1033,Do not open matching source file after Run Stop,停止运行后不打开对应的源文件,DONE,RC8 对话框与属性页补全
 DIALOG,32725,ctl:10,2131,STATIC,1033,Language:,语言:,DONE,RC8 对话框与属性页补全
-DIALOG,32725,ctl:12,4294967295,BUTTON,1033,Parallel Build Configuration,并行编译配置,DONE,RC8 对话框与属性页补全
-DIALOG,32725,ctl:14,2102,BUTTON,1033,Disable Parallel Build,禁用并行编译,DONE,RC8 对话框与属性页补全
+DIALOG,32725,ctl:12,4294967295,BUTTON,1033,Parallel Build Configuration,并行构建配置,DONE,RC8 对话框与属性页补全
+DIALOG,32725,ctl:14,2102,BUTTON,1033,Disable Parallel Build,禁用并行构建,DONE,RC8 对话框与属性页补全
 DIALOG,32725,ctl:15,2132,STATIC,1033,Number of parallel jobs:,并行任务数:,DONE,RC8 对话框与属性页补全
 DIALOG,32725,ctl:16,2250,BUTTON,1033,Memory Threshold,内存阈值,DONE,RC8 对话框与属性页补全
 DIALOG,32725,ctl:17,2251,STATIC,1033,"Stop generating Source Browse Information and
-Display Warning when µVision Memory Usage exceeds:","当 µVision 内存使用超过以下值时，停止生成源浏览信息
-并显示警告：",DONE,RC8 对话框与属性页补全
+Display Warning when µVision Memory Usage exceeds:","当 µVision 内存占用超过以下阈值时，
+停止生成源浏览信息并显示警告：",DONE,RC8 对话框与属性页补全
 DIALOG,32725,ctl:18,2249,BUTTON,1033,Show Warning Dialog,显示警告对话框,DONE,RC8 对话框与属性页补全
 DIALOG,375,ctl:45,4294967295,STATIC,1033,Look && Feel:,外观与体验:,DONE,RC8 对话框与属性页补全
 DIALOG,375,ctl:46,4294967295,STATIC,1033,File && Project Handling:,文件与工程处理:,DONE,RC8 对话框与属性页补全
@@ -2092,3 +2092,965 @@ DIALOG,377,ctl:6,2210,BUTTON,1033,Opaque,不透明,DONE,RC8 对话框与属性�
 DIALOG,377,ctl:11,4294967295,BUTTON,1033,Window,窗口,DONE,RC8 对话框与属性页补全
 DIALOG,377,ctl:12,4294967295,BUTTON,1033,Element,元素,DONE,RC8 对话框与属性页补全
 DIALOG,377,ctl:13,4294967295,BUTTON,1033,Font,字体,DONE,RC8 对话框与属性页补全
+STRING,1413,22600,,,1033,The file '%1' exists and is read-only. Please save to a different filename.,文件“%1”已存在且为只读，请换用其他文件名保存。,DONE,文件、编辑与窗口提示
+STRING,1413,22601,,,1033,Cannot find the string '%1'.,找不到“%1”。,DONE,文件、编辑与窗口提示
+STRING,1413,22602,,,1033,Finished searching for '%1'.,已完成对“%1”的搜索。,DONE,文件、编辑与窗口提示
+STRING,1413,22603,,,1033,Text is read-only. Cannot perform replace.,文本为只读，无法替换。,DONE,文件、编辑与窗口提示
+STRING,1413,22604,,,1033,Cannot replace text. Line would exceed %d characters.,无法替换文本，替换后该行将超过 %d 个字符。,DONE,文件、编辑与窗口提示
+STRING,1413,22605,,,1033,The selection has been searched and %d replacements were made.,已搜索选定文本，共替换 %d 处。,DONE,文件、编辑与窗口提示
+STRING,1413,22606,,,1033,The document has been searched and %d replacements were made.,已搜索整个文档，共替换 %d 处。,DONE,文件、编辑与窗口提示
+STRING,1413,22607,,,1033,Untitled,无标题,DONE,文件、编辑与窗口提示
+STRING,1414,22608,,,1033,Page: %d,第 %d 页,DONE,文件、编辑与窗口提示
+STRING,3825,61184,,,1033,Change the window size,调整窗口大小,DONE,文件、编辑与窗口提示
+STRING,3825,61185,,,1033,Change the window position,移动窗口,DONE,文件、编辑与窗口提示
+STRING,3825,61186,,,1033,Reduce the window to an icon,最小化窗口,DONE,文件、编辑与窗口提示
+STRING,3825,61187,,,1033,Enlarge the window to full size,最大化窗口,DONE,文件、编辑与窗口提示
+STRING,3825,61188,,,1033,Switch to the next document window,切换到下一个文档窗口,DONE,文件、编辑与窗口提示
+STRING,3825,61189,,,1033,Switch to the previous document window,切换到上一个文档窗口,DONE,文件、编辑与窗口提示
+STRING,3825,61190,,,1033,Close the active window and prompts to save the documents,关闭当前窗口并提示保存文档,DONE,文件、编辑与窗口提示
+STRING,3826,61202,,,1033,Restore the window to normal size,还原窗口大小,DONE,文件、编辑与窗口提示
+STRING,3826,61203,,,1033,Activate Task List,激活任务列表,DONE,文件、编辑与窗口提示
+STRING,3826,61215,,,1033,Activate this window,激活此窗口,DONE,文件、编辑与窗口提示
+STRING,3841,61440,,,1033,Open,打开,DONE,文件、编辑与窗口提示
+STRING,3841,61441,,,1033,Save As,另存为,DONE,文件、编辑与窗口提示
+STRING,3841,61442,,,1033,All Files (*.*),所有文件 (*.*),DONE,文件、编辑与窗口提示
+STRING,3841,61443,,,1033,Untitled,无标题,DONE,文件、编辑与窗口提示
+STRING,3841,61445,,,1033,"Close print preview mode
+Cancel Preview","关闭打印预览模式
+取消预览",DONE,文件、编辑与窗口提示
+STRING,3841,61446,,,1033,an unnamed file,未命名文件,DONE,文件、编辑与窗口提示
+STRING,3843,61472,,,1033,No error message is available.,没有可用的错误消息。,DONE,文件、编辑与窗口提示
+STRING,3843,61473,,,1033,Attempted an unsupported operation.,不支持此操作。,DONE,文件、编辑与窗口提示
+STRING,3843,61474,,,1033,A required resource was unavailable.,所需资源不可用。,DONE,文件、编辑与窗口提示
+STRING,3843,61475,,,1033,Out of memory.,内存不足。,DONE,文件、编辑与窗口提示
+STRING,3843,61476,,,1033,An unknown error has occurred.,发生未知错误。,DONE,文件、编辑与窗口提示
+STRING,3843,61477,,,1033,Encountered an improper argument.,参数有误。,DONE,文件、编辑与窗口提示
+STRING,3845,61505,,,1033,&One Page,单页(&O),DONE,文件、编辑与窗口提示
+STRING,3845,61506,,,1033,&Two Page,双页(&T),DONE,文件、编辑与窗口提示
+STRING,3845,61507,,,1033,Page %u,第 %u 页,DONE,文件、编辑与窗口提示
+STRING,3845,61508,,,1033,"Page %u
+Pages %u-%u
+","第 %u 页
+第 %u 至 %u 页
+",DONE,文件、编辑与窗口提示
+STRING,3845,61511,,,1033,Printer Files (*.prn)|*.prn|All Files (*.*)|*.*||,打印机文件 (*.prn)|*.prn|所有文件 (*.*)|*.*||,DONE,打印文件筛选器
+STRING,3845,61512,,,1033,Print to File,打印到文件,DONE,文件、编辑与窗口提示
+STRING,3857,61696,,,1033,Incorrect filename.,文件名无效。,DONE,文件、编辑与窗口提示
+STRING,3857,61697,,,1033,Failed to open document.,无法打开文档。,DONE,文件、编辑与窗口提示
+STRING,3857,61698,,,1033,Failed to save document.,无法保存文档。,DONE,文件、编辑与窗口提示
+STRING,3857,61699,,,1033,Save changes to %1?,是否保存对“%1”的更改？,DONE,文件、编辑与窗口提示
+STRING,3857,61700,,,1033,Failed to create empty document.,无法创建空文档。,DONE,文件、编辑与窗口提示
+STRING,3857,61701,,,1033,The file is too large to open.,文件过大，无法打开。,DONE,文件、编辑与窗口提示
+STRING,3857,61702,,,1033,Could not start print job.,无法启动打印任务。,DONE,文件、编辑与窗口提示
+STRING,3857,61703,,,1033,Failed to launch help.,无法启动帮助。,DONE,文件、编辑与窗口提示
+STRING,3857,61704,,,1033,Internal application error.,应用程序内部错误。,DONE,文件、编辑与窗口提示
+STRING,3857,61705,,,1033,Command failed.,命令执行失败。,DONE,文件、编辑与窗口提示
+STRING,3857,61706,,,1033,Insufficient memory to perform operation.,内存不足，无法完成操作。,DONE,文件、编辑与窗口提示
+STRING,3857,61707,,,1033,System registry entries have been removed and the INI file (if any) was deleted.,已移除系统注册表项，并删除了 INI 文件（如有）。,DONE,文件、编辑与窗口提示
+STRING,3857,61708,,,1033,Not all of the system registry entries (or INI file) were removed.,部分系统注册表项或 INI 文件未能移除。,DONE,文件、编辑与窗口提示
+STRING,3857,61709,,,1033,"This program requires the file %Ts, which was not found on this system.",在此系统上找不到程序所需的文件 %Ts。,DONE,文件、编辑与窗口提示
+STRING,3857,61710,,,1033,This program is linked to the missing export %Ts in the file %Ts. This machine may have an incompatible version of %Ts.,程序依赖的导出项 %Ts 在文件 %Ts 中缺失。此计算机上的 %Ts 版本可能不兼容。,DONE,文件、编辑与窗口提示
+STRING,3858,61712,,,1033,Enter an integer.,请输入整数。,DONE,文件、编辑与窗口提示
+STRING,3858,61713,,,1033,Enter a number.,请输入数字。,DONE,文件、编辑与窗口提示
+STRING,3858,61714,,,1033,Enter an integer between %1 and %2.,请输入 %1 到 %2 之间的整数。,DONE,文件、编辑与窗口提示
+STRING,3858,61715,,,1033,Enter a number between %1 and %2.,请输入 %1 到 %2 之间的数字。,DONE,文件、编辑与窗口提示
+STRING,3858,61716,,,1033,Enter no more than %1 characters.,输入内容不能超过 %1 个字符。,DONE,文件、编辑与窗口提示
+STRING,3858,61717,,,1033,Select a button.,请选择一个按钮。,DONE,文件、编辑与窗口提示
+STRING,3858,61718,,,1033,Enter an integer between 0 and 255.,请输入 0 到 255 之间的整数。,DONE,文件、编辑与窗口提示
+STRING,3858,61719,,,1033,Enter a positive integer.,请输入正整数。,DONE,文件、编辑与窗口提示
+STRING,3858,61720,,,1033,Enter a date and/or time.,请输入日期或时间，或同时输入两者。,DONE,文件、编辑与窗口提示
+STRING,3858,61721,,,1033,Enter a currency.,请输入货币金额。,DONE,文件、编辑与窗口提示
+STRING,3858,61722,,,1033,Enter a GUID.,请输入 GUID。,DONE,文件、编辑与窗口提示
+STRING,3858,61723,,,1033,Enter a time.,请输入时间。,DONE,文件、编辑与窗口提示
+STRING,3858,61724,,,1033,Enter a date.,请输入日期。,DONE,文件、编辑与窗口提示
+STRING,3859,61728,,,1033,Unexpected file format.,文件格式与预期不符。,DONE,文件、编辑与窗口提示
+STRING,3859,61729,,,1033,"%1
+Cannot find this file.
+Verify that the correct path and file name are given.","%1
+找不到此文件。
+请检查路径和文件名是否正确。",DONE,文件、编辑与窗口提示
+STRING,3859,61730,,,1033,Destination disk drive is full.,目标磁盘已满。,DONE,文件、编辑与窗口提示
+STRING,3859,61731,,,1033,"Unable to read from %1, it is opened by someone else.",无法读取“%1”，该文件已被其他用户打开。,DONE,文件、编辑与窗口提示
+STRING,3859,61732,,,1033,"Unable to write to %1, it is read-only or opened by someone else.",无法写入“%1”，该文件为只读或已被其他用户打开。,DONE,文件、编辑与窗口提示
+STRING,3859,61733,,,1033,Encountered an unexpected error while reading %1.,读取“%1”时发生意外错误。,DONE,文件、编辑与窗口提示
+STRING,3859,61734,,,1033,Encountered an unexpected error while writing %1.,写入“%1”时发生意外错误。,DONE,文件、编辑与窗口提示
+STRING,3860,61744,,,1033,"%1: %2
+Continue running script?","%1: %2
+是否继续运行脚本？",DONE,文件、编辑与窗口提示
+STRING,3860,61745,,,1033,Dispatch exception: %1,调度异常：%1,DONE,文件、编辑与窗口提示
+STRING,3867,61856,,,1033,No error occurred.,未发生错误。,DONE,文件、编辑与窗口提示
+STRING,3867,61857,,,1033,An unknown error occurred while accessing %1.,访问“%1”时发生未知错误。,DONE,文件、编辑与窗口提示
+STRING,3867,61858,,,1033,%1 was not found.,找不到“%1”。,DONE,文件、编辑与窗口提示
+STRING,3867,61859,,,1033,%1 contains an incorrect path.,“%1”中的路径有误。,DONE,文件、编辑与窗口提示
+STRING,3867,61860,,,1033,Could not open %1 because there are too many open files.,打开的文件过多，无法打开“%1”。,DONE,文件、编辑与窗口提示
+STRING,3867,61861,,,1033,Access to %1 was denied.,对“%1”的访问被拒绝。,DONE,文件、编辑与窗口提示
+STRING,3867,61862,,,1033,An incorrect file handle was associated with %1.,与“%1”关联的文件句柄有误。,DONE,文件、编辑与窗口提示
+STRING,3867,61863,,,1033,Could not remove %1 because it is the current directory.,无法删除“%1”，因为它是当前目录。,DONE,文件、编辑与窗口提示
+STRING,3867,61864,,,1033,Could not create %1 because the directory is full.,目录已满，无法创建“%1”。,DONE,文件、编辑与窗口提示
+STRING,3867,61865,,,1033,Seek failed on %1,在“%1”中定位失败。,DONE,文件、编辑与窗口提示
+STRING,3867,61866,,,1033,Encountered a hardware I/O error while accessing %1.,访问“%1”时发生硬件 I/O 错误。,DONE,文件、编辑与窗口提示
+STRING,3867,61867,,,1033,Encountered a sharing violation while accessing %1.,访问“%1”时发生共享冲突。,DONE,文件、编辑与窗口提示
+STRING,3867,61868,,,1033,Encountered a locking violation while accessing %1.,访问“%1”时发生锁定冲突。,DONE,文件、编辑与窗口提示
+STRING,3867,61869,,,1033,Disk full while accessing %1.,访问“%1”时磁盘已满。,DONE,文件、编辑与窗口提示
+STRING,3867,61870,,,1033,Attempted to access %1 past its end.,尝试访问“%1”末尾以外的位置。,DONE,文件、编辑与窗口提示
+STRING,3868,61872,,,1033,No error occurred.,未发生错误。,DONE,文件、编辑与窗口提示
+STRING,3868,61873,,,1033,An unknown error occurred while accessing %1.,访问“%1”时发生未知错误。,DONE,文件、编辑与窗口提示
+STRING,3868,61874,,,1033,Attempted to write to the reading %1.,尝试写入以读取模式打开的“%1”。,DONE,文件、编辑与窗口提示
+STRING,3868,61875,,,1033,Attempted to access %1 past its end.,尝试访问“%1”末尾以外的位置。,DONE,文件、编辑与窗口提示
+STRING,3868,61876,,,1033,Attempted to read from the writing %1.,尝试读取以写入模式打开的“%1”。,DONE,文件、编辑与窗口提示
+STRING,3868,61877,,,1033,%1 has a bad format.,“%1”的格式有误。,DONE,文件、编辑与窗口提示
+STRING,3868,61878,,,1033,%1 contained an unexpected object.,“%1”包含意外的对象。,DONE,文件、编辑与窗口提示
+STRING,3868,61879,,,1033,%1 contains an incorrect schema.,“%1”的架构不正确。,DONE,文件、编辑与窗口提示
+STRING,3869,61888,,,1033,pixels,像素,DONE,文件、编辑与窗口提示
+STRING,3887,62177,,,1033,Uncheck,取消选中,DONE,文件、编辑与窗口提示
+STRING,3887,62178,,,1033,Check,选中,DONE,文件、编辑与窗口提示
+STRING,3887,62179,,,1033,Mixed,混合,DONE,文件、编辑与窗口提示
+STRING,3887,62180,,,1033,One or more auto-saved documents were found.,找到了自动保存的文档。,DONE,文件、编辑与窗口提示
+STRING,3887,62181,,,1033,These are more recently saved than the currently open documents and contain changes that were made before the application closed.,这些版本比当前打开的文档更新，包含应用程序关闭前所做的更改。,DONE,文件、编辑与窗口提示
+STRING,3887,62182,,,1033,Do you want to recover these auto-saved documents?,是否恢复这些自动保存的文档？,DONE,文件、编辑与窗口提示
+STRING,3887,62183,,,1033,"Note that if you choose to recover the auto-saved documents, you must explicitly save them to overwrite the original documents.  If you choose to not recover the auto-saved versions, they will be deleted.",如果选择恢复，需手动保存才能覆盖原文档。如果放弃恢复，自动保存的版本将被删除。,DONE,文件、编辑与窗口提示
+STRING,3887,62184,,,1033,"Recover the auto-saved documents
+Open the auto-saved versions instead of the explicitly saved versions","恢复自动保存的文档
+打开自动保存的版本，替代上次手动保存的版本",DONE,文件、编辑与窗口提示
+STRING,3887,62185,,,1033,"Don't recover the auto-saved documents
+Use the last explicitly saved versions of the documents","放弃恢复自动保存的文档
+使用上次手动保存的版本",DONE,文件、编辑与窗口提示
+STRING,3887,62186,,,1033,%Ts [Recovered],%Ts [已恢复],DONE,文件、编辑与窗口提示
+DIALOG,101,title,,,1033,Progress,进度,DONE,编辑器、调试与工程对话框
+DIALOG,111,ctl:0,4294967295,STATIC,1033,min time:,最短时间:,DONE,编辑器、调试与工程对话框
+DIALOG,111,ctl:2,4294967295,STATIC,1033,max time:,最长时间:,DONE,编辑器、调试与工程对话框
+DIALOG,111,ctl:4,4294967295,STATIC,1033,avg time:,平均时间:,DONE,编辑器、调试与工程对话框
+DIALOG,111,ctl:6,4294967295,STATIC,1033,total time:,总时间:,DONE,编辑器、调试与工程对话框
+DIALOG,111,ctl:10,4294967295,STATIC,1033,count:,次数:,DONE,编辑器、调试与工程对话框
+DIALOG,111,ctl:12,1954,BUTTON,1033,Setup ...,设置...,DONE,编辑器、调试与工程对话框
+DIALOG,130,ctl:0,4294967295,STATIC,1033,Symbol:,符号:,DONE,编辑器、调试与工程对话框
+DIALOG,130,ctl:2,1022,STATIC,1033,Memory Spaces:,存储空间:,DONE,编辑器、调试与工程对话框
+DIALOG,130,ctl:3,4294967295,STATIC,1033,Filter on:,筛选:,DONE,编辑器、调试与工程对话框
+DIALOG,130,ctl:4,1005,BUTTON,1033,Macros,宏,DONE,编辑器、调试与工程对话框
+DIALOG,130,ctl:5,1007,BUTTON,1033,Data,数据,DONE,编辑器、调试与工程对话框
+DIALOG,130,ctl:7,1006,BUTTON,1033,Functions,函数,DONE,编辑器、调试与工程对话框
+DIALOG,130,ctl:8,1027,BUTTON,1033,Sfr(Bits),SFR (位),DONE,编辑器、调试与工程对话框
+DIALOG,130,ctl:9,4294967295,STATIC,1033,Sort on:,排序:,DONE,编辑器、调试与工程对话框
+DIALOG,130,ctl:10,1009,BUTTON,1033,Parameters,参数,DONE,编辑器、调试与工程对话框
+DIALOG,130,ctl:11,1008,BUTTON,1033,Types,类型,DONE,编辑器、调试与工程对话框
+DIALOG,130,ctl:12,4294967295,STATIC,1033,File Outline:,文件大纲:,DONE,编辑器、调试与工程对话框
+DIALOG,159,title,,,1033,Editor Options,编辑器选项,DONE,编辑器、调试与工程对话框
+DIALOG,159,ctl:0,1042,BUTTON,1033,S&yntax coloring...,语法着色(&Y)...,DONE,编辑器、调试与工程对话框
+DIALOG,159,ctl:1,1039,BUTTON,1033,F&ont...,字体(&O)...,DONE,编辑器、调试与工程对话框
+DIALOG,159,ctl:2,4294967295,BUTTON,1033,Tabs,制表符,DONE,编辑器、调试与工程对话框
+DIALOG,159,ctl:3,4294967295,STATIC,1033,&Tab size:,制表宽度(&T):,DONE,编辑器、调试与工程对话框
+DIALOG,159,ctl:5,1010,BUTTON,1033,&Show tabs,显示制表符(&S),DONE,编辑器、调试与工程对话框
+DIALOG,159,ctl:6,1028,BUTTON,1033,&Insert spaces,插入空格(&I),DONE,编辑器、调试与工程对话框
+DIALOG,159,ctl:7,1031,BUTTON,1033,&Keep tabs,保留制表符(&K),DONE,编辑器、调试与工程对话框
+DIALOG,160,title,,,1033,Choose a file type,选择文件类型,DONE,编辑器、调试与工程对话框
+DIALOG,161,title,,,1033,Syntax Coloring,语法着色,DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:1,32764,BUTTON,1033,&Use syntax coloring,启用语法着色(&U),DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:2,32766,BUTTON,1033,Case &sensitive,区分大小写(&S),DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:3,4294967295,BUTTON,1033,Current Colors,当前颜色,DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:4,32776,STATIC,1033,Keywords,关键字,DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:5,32767,BUTTON,1033,&Change...,更改(&C)...,DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:6,32777,STATIC,1033,Quotes,引号,DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:7,32769,BUTTON,1033,C&hange...,更改(&H)...,DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:8,32778,STATIC,1033,Comments,注释,DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:9,32768,BUTTON,1033,Ch&ange...,更改(&A)...,DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:10,32779,STATIC,1033,Default Text,默认文本,DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:11,32774,BUTTON,1033,Cha&nge...,更改(&N)...,DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:12,32780,STATIC,1033,Background,背景,DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:13,32775,BUTTON,1033,Chan&ge...,更改(&G)...,DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:14,4294967295,BUTTON,1033,Comment Definition #1,注释定义 1,DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:15,4294967295,STATIC,1033,S&tart,起始(&T),DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:17,4294967295,STATIC,1033,St&op,结束(&O),DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:19,4294967295,BUTTON,1033,Comment Definition #2,注释定义 2,DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:20,4294967295,STATIC,1033,Sta&rt,起始(&R),DONE,编辑器、调试与工程对话框
+DIALOG,161,ctl:22,4294967295,STATIC,1033,Sto&p,结束(&P),DONE,编辑器、调试与工程对话框
+DIALOG,373,title,,,1033,Memory Map,内存映射,DONE,编辑器、调试与工程对话框
+DIALOG,373,ctl:0,4294967295,STATIC,1033,Current Mapped Ranges:,已映射的范围:,DONE,编辑器、调试与工程对话框
+DIALOG,373,ctl:2,1475,BUTTON,1033,&Kill Selected Range,删除选中范围(&K),DONE,编辑器、调试与工程对话框
+DIALOG,373,ctl:3,1633,BUTTON,1033," Map Range - Example:  0x40000, 0x4FFFF","映射范围示例：0x40000, 0x4FFFF",DONE,编辑器、调试与工程对话框
+DIALOG,373,ctl:5,1476,BUTTON,1033,&Read,读(&R),DONE,编辑器、调试与工程对话框
+DIALOG,373,ctl:6,1477,BUTTON,1033,&Write,写(&W),DONE,编辑器、调试与工程对话框
+DIALOG,373,ctl:7,1478,BUTTON,1033,&Execute,执行(&E),DONE,编辑器、调试与工程对话框
+DIALOG,373,ctl:8,1479,BUTTON,1033,&von Neumann,冯·诺依曼(&V),DONE,编辑器、调试与工程对话框
+DIALOG,373,ctl:9,1480,BUTTON,1033,Map Range,映射范围,DONE,编辑器、调试与工程对话框
+DIALOG,373,ctl:10,2,BUTTON,1033,&Cancel,取消(&C),DONE,编辑器、调试与工程对话框
+DIALOG,373,ctl:11,1,BUTTON,1033,&Close,关闭(&C),DONE,编辑器、调试与工程对话框
+DIALOG,379,title,,,1033,Setup Performance Analyzer,设置性能分析器,DONE,编辑器、调试与工程对话框
+DIALOG,379,ctl:0,4294967295,STATIC,1033,Current &PA Ranges:,当前分析范围(&P):,DONE,编辑器、调试与工程对话框
+DIALOG,379,ctl:2,4294967295,STATIC,1033,Function &Symbols:,函数符号(&S):,DONE,编辑器、调试与工程对话框
+DIALOG,379,ctl:4,4294967295,STATIC,1033,D&efine Performance Analyzer Range:,定义性能分析范围(&E):,DONE,编辑器、调试与工程对话框
+DIALOG,379,ctl:6,1499,BUTTON,1033,&Define,定义(&D),DONE,编辑器、调试与工程对话框
+DIALOG,379,ctl:7,1500,BUTTON,1033,&Kill Selected,删除所选(&K),DONE,编辑器、调试与工程对话框
+DIALOG,379,ctl:8,1501,BUTTON,1033,Kill &All,全部删除(&A),DONE,编辑器、调试与工程对话框
+DIALOG,379,ctl:9,1,BUTTON,1033,&Close,关闭(&C),DONE,编辑器、调试与工程对话框
+DIALOG,383,title,,,1033,Toolbox,工具箱,DONE,编辑器、调试与工程对话框
+DIALOG,383,ctl:0,50500,BUTTON,1033,Update Windows,更新窗口,DONE,编辑器、调试与工程对话框
+DIALOG,385,title,,,1033,Symbols,符号,DONE,编辑器、调试与工程对话框
+DIALOG,385,ctl:1,4294967295,STATIC,1033,M&ode:,模式(&O):,DONE,编辑器、调试与工程对话框
+DIALOG,385,ctl:2,4294967295,STATIC,1033,&Module:,模块(&M):,DONE,编辑器、调试与工程对话框
+DIALOG,385,ctl:4,4294967295,STATIC,1033,M&ask:,掩码(&A):,DONE,编辑器、调试与工程对话框
+DIALOG,385,ctl:5,1639,BUTTON,1033,&Case Sensitive,区分大小写(&C),DONE,编辑器、调试与工程对话框
+DIALOG,387,title,,,1033,Debug Function Editor,调试函数编辑器,DONE,编辑器、调试与工程对话框
+DIALOG,387,ctl:0,1224,BUTTON,1033,&Open,打开(&O),DONE,编辑器、调试与工程对话框
+DIALOG,387,ctl:1,1517,BUTTON,1033,&New...,新建(&N)...,DONE,编辑器、调试与工程对话框
+DIALOG,387,ctl:2,1519,BUTTON,1033,&Save,保存(&S),DONE,编辑器、调试与工程对话框
+DIALOG,387,ctl:3,1518,BUTTON,1033,Save &As...,另存为(&A)...,DONE,编辑器、调试与工程对话框
+DIALOG,387,ctl:4,1233,BUTTON,1033,&Compile,编译(&C),DONE,编辑器、调试与工程对话框
+DIALOG,387,ctl:6,4294967295,STATIC,1033,Compile Errors:,编译错误:,DONE,编辑器、调试与工程对话框
+DIALOG,388,title,,,1033,Inline Assembler,内联汇编器,DONE,编辑器、调试与工程对话框
+DIALOG,388,ctl:1,4294967295,STATIC,1033,Cu&rrent Instruction:,当前指令(&R):,DONE,编辑器、调试与工程对话框
+DIALOG,388,ctl:3,4294967295,STATIC,1033,Current &Assembly Address:,当前汇编地址(&A):,DONE,编辑器、调试与工程对话框
+DIALOG,388,ctl:5,4294967295,STATIC,1033,Enter &New Instruction:,输入新指令(&N):,DONE,编辑器、调试与工程对话框
+DIALOG,476,title,,,1033,Setup Logic Analyzer,设置逻辑分析仪,DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:1,4294967295,BUTTON,1033,Signal Display,信号显示,DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:2,4294967295,STATIC,1033,Display Type:,显示类型:,DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:4,4294967295,STATIC,1033,Color:,颜色:,DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:5,1495,BUTTON,1033,More...,更多...,DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:6,1808,BUTTON,1033,Hexadecimal Display,十六进制显示,DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:7,4294967295,BUTTON,1033,Display Range,显示范围,DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:8,4294967295,STATIC,1033,Max:,最大值:,DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:10,4294967295,STATIC,1033,Min:,最小值:,DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:12,4294967295,BUTTON,1033,Display Formula (Signal && Mask) >> Shift,显示公式 (信号 && 掩码) >> 位移量,DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:13,4294967295,STATIC,1033,And Mask:,与掩码:,DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:15,4294967295,STATIC,1033,Shift Right:,右移位数:,DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:17,4294967295,BUTTON,1033,Export / Import,导出 / 导入,DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:18,1752,BUTTON,1033,Export Signal Definitions...,导出信号定义...,DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:19,1754,BUTTON,1033,Import Signal Definitions...,导入信号定义...,DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:20,1751,BUTTON,1033,Kill &All,全部删除(&A),DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:21,1,BUTTON,1033,&Close,关闭(&C),DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:22,9,BUTTON,1033,&Help,帮助(&H),DONE,编辑器、调试与工程对话框
+DIALOG,476,ctl:23,1987,BUTTON,1033,Delete actual Signals,删除当前信号,DONE,编辑器、调试与工程对话框
+DIALOG,521,title,,,1033,Symbols,符号,DONE,编辑器、调试与工程对话框
+DIALOG,610,title,,,1033,Time Range,时间范围,DONE,编辑器、调试与工程对话框
+DIALOG,610,ctl:4,4294967295,STATIC,1033,To:,至:,DONE,编辑器、调试与工程对话框
+DIALOG,610,ctl:5,4294967295,STATIC,1033,From:,从:,DONE,编辑器、调试与工程对话框
+DIALOG,612,title,,,1033,µVision - Cannot access target hardware,µVision - 无法访问目标硬件,DONE,编辑器、调试与工程对话框
+DIALOG,612,ctl:0,2004,BUTTON,1033,Stop Debugging,停止调试,DONE,编辑器、调试与工程对话框
+DIALOG,612,ctl:2,2076,STATIC,1033,Trying to recover debug connection...,正在尝试恢复调试连接...,DONE,编辑器、调试与工程对话框
+DIALOG,612,ctl:4,2077,STATIC,1033,"The CoreSight debug unit in the target device does not react.
+Typically, this happens when the application enters a deep sleep power saving mode and does not exit it.","目标器件中的 CoreSight 调试单元无响应。
+这通常是因为应用程序进入深度睡眠省电模式后未能退出。",DONE,编辑器、调试与工程对话框
+DIALOG,612,ctl:5,2003,BUTTON,1033,Reset Target,复位目标,DONE,编辑器、调试与工程对话框
+DIALOG,612,ctl:6,4294967295,STATIC,1033,Tries to reset the target hardware to recover the connection to the CoreSight debug unit.,尝试复位目标硬件以恢复与 CoreSight 调试单元的连接。,DONE,编辑器、调试与工程对话框
+DIALOG,612,ctl:7,4294967295,STATIC,1033,Stop the debug session and exit the Debugger.,停止调试会话并退出调试器。,DONE,编辑器、调试与工程对话框
+DIALOG,616,title,,,1033,RTE Component Properties,RTE 组件属性,DONE,编辑器、调试与工程对话框
+DIALOG,616,ctl:7,4294967295,STATIC,1033,Bundle:,组件包:,DONE,编辑器、调试与工程对话框
+DIALOG,616,ctl:8,4294967295,STATIC,1033,Vendor:,厂商:,DONE,编辑器、调试与工程对话框
+DIALOG,628,title,,,1033,Setup User Command Exit Stop Codes,设置中止构建的用户命令退出码,DONE,编辑器、调试与工程对话框
+DIALOG,628,ctl:3,1254,BUTTON,1033,&Beep When Complete,完成时蜂鸣(&B),DONE,编辑器、调试与工程对话框
+DIALOG,628,ctl:4,1255,BUTTON,1033,&Start Debugging,启动调试(&S),DONE,编辑器、调试与工程对话框
+DIALOG,646,title,,,1033,User Command,用户命令,DONE,编辑器、调试与工程对话框
+DIALOG,647,title,,,1033,Configure Merge Tool,配置合并工具,DONE,编辑器、调试与工程对话框
+DIALOG,647,ctl:0,4294967295,STATIC,1033,&Command:,命令(&C):,DONE,编辑器、调试与工程对话框
+DIALOG,647,ctl:3,4294967295,STATIC,1033,Arguments:,参数:,DONE,编辑器、调试与工程对话框
+DIALOG,647,ctl:5,4294967295,STATIC,1033,"Use the following placeholders as command line arguments:
+$previous - the outdated file
+$current - the current file to merge to
+$base- the original file used to create file","可在命令行参数中使用以下占位符：
+$previous - 旧版文件
+$current - 接收合并结果的当前文件
+$base - 创建文件时使用的原始文件",DONE,编辑器、调试与工程对话框
+DIALOG,815,title,,,1033,Select Event Types to Mark,选择要标记的事件类型,DONE,编辑器、调试与工程对话框
+DIALOG,856,title,,,1033,Save System Analyzer Data,保存系统分析器数据,DONE,编辑器、调试与工程对话框
+DIALOG,856,ctl:2,2216,BUTTON,1033,Items:,项目:,DONE,编辑器、调试与工程对话框
+DIALOG,856,ctl:4,4294967295,BUTTON,1033,Path:,路径:,DONE,编辑器、调试与工程对话框
+DIALOG,856,ctl:7,4294967295,STATIC,1033,File Type:,文件类型:,DONE,编辑器、调试与工程对话框
+DIALOG,856,ctl:9,2222,BUTTON,1033,SI Units,国际单位制,DONE,编辑器、调试与工程对话框
+DIALOG,856,ctl:10,2223,BUTTON,1033,Lines per File:,每文件行数:,DONE,编辑器、调试与工程对话框
+DIALOG,2045,title,,,1033,Progress,进度,DONE,编辑器、调试与工程对话框
+DIALOG,2045,ctl:0,2026,STATIC,1033,Progress Message:,进度消息:,DONE,编辑器、调试与工程对话框
+DIALOG,2046,title,,,1033,Save Trace,保存跟踪记录,DONE,编辑器、调试与工程对话框
+DIALOG,2046,ctl:4,4294967295,STATIC,1033,File name:,文件名:,DONE,编辑器、调试与工程对话框
+DIALOG,2046,ctl:5,4294967295,STATIC,1033,What:,内容:,DONE,编辑器、调试与工程对话框
+DIALOG,2046,ctl:8,4294967295,BUTTON,1033,Save Options,保存选项,DONE,编辑器、调试与工程对话框
+DIALOG,2046,ctl:9,1998,BUTTON,1033,Records per file:,每文件记录数:,DONE,编辑器、调试与工程对话框
+DIALOG,2046,ctl:10,1997,BUTTON,1033,Disk space:,磁盘空间:,DONE,编辑器、调试与工程对话框
+DIALOG,2046,ctl:11,1996,BUTTON,1033,Files:,文件数:,DONE,编辑器、调试与工程对话框
+DIALOG,20507,title,,,1033,Shortcut Keys,快捷键,DONE,编辑器、调试与工程对话框
+DIALOG,20507,ctl:0,65535,BUTTON,1033,Select a &macro:,选择宏(&M):,DONE,编辑器、调试与工程对话框
+DIALOG,20507,ctl:2,43063,BUTTON,1033,&Create Shortcut,创建快捷键(&C),DONE,编辑器、调试与工程对话框
+DIALOG,20507,ctl:3,65535,BUTTON,1033,Description,说明,DONE,编辑器、调试与工程对话框
+DIALOG,20507,ctl:5,65535,BUTTON,1033,Assigned &shortcuts:,已分配的快捷键(&S):,DONE,编辑器、调试与工程对话框
+DIALOG,20507,ctl:7,43064,BUTTON,1033,&Remove,移除(&R),DONE,编辑器、调试与工程对话框
+DIALOG,20507,ctl:10,43067,BUTTON,1033,Reset A&ll,全部重置(&L),DONE,编辑器、调试与工程对话框
+DIALOG,20508,title,,,1033,Assign Shortcut,分配快捷键,DONE,编辑器、调试与工程对话框
+DIALOG,20508,ctl:0,65535,STATIC,1033,Press new shortcut key:,请按新快捷键:,DONE,编辑器、调试与工程对话框
+DIALOG,20508,ctl:2,43071,STATIC,1033,Current Assignment,当前分配,DONE,编辑器、调试与工程对话框
+DIALOG,20509,title,,,1033,Commands,命令,DONE,编辑器、调试与工程对话框
+DIALOG,20509,ctl:0,43093,BUTTON,1033,Buttons,按钮,DONE,编辑器、调试与工程对话框
+DIALOG,20509,ctl:2,65535,STATIC,1033,Categories:,类别:,DONE,编辑器、调试与工程对话框
+DIALOG,20509,ctl:3,65535,STATIC,1033,"Select a category, then click a button to see its description. Drag the button to any toolbar",选择类别后，单击按钮可查看说明。可将按钮拖到任意工具栏。,DONE,编辑器、调试与工程对话框
+DIALOG,20509,ctl:4,65535,BUTTON,1033,Description,说明,DONE,编辑器、调试与工程对话框
+DIALOG,20510,title,,,1033,Toolbars,工具栏,DONE,编辑器、调试与工程对话框
+DIALOG,20510,ctl:0,4294967295,STATIC,1033,Toolbars:,工具栏:,DONE,编辑器、调试与工程对话框
+DIALOG,20510,ctl:2,1,BUTTON,1033,&Close,关闭(&C),DONE,编辑器、调试与工程对话框
+DIALOG,20510,ctl:3,43098,BUTTON,1033,&New...,新建(&N)...,DONE,编辑器、调试与工程对话框
+DIALOG,20510,ctl:4,43099,BUTTON,1033,C&ustomize...,自定义(&U)...,DONE,编辑器、调试与工程对话框
+DIALOG,20510,ctl:5,43100,BUTTON,1033,&Reset,重置(&R),DONE,编辑器、调试与工程对话框
+DIALOG,20510,ctl:6,57670,BUTTON,1033,&Help,帮助(&H),DONE,编辑器、调试与工程对话框
+DIALOG,20510,ctl:7,43097,STATIC,1033,Toolbar name:,工具栏名称:,DONE,编辑器、调试与工程对话框
+DIALOG,20510,ctl:10,43101,BUTTON,1033,&Show Tooltips,工具提示(&S),DONE,编辑器、调试与工程对话框
+DIALOG,20510,ctl:11,43104,BUTTON,1033,C&ool Look,扁平样式(&O),DONE,编辑器、调试与工程对话框
+DIALOG,20510,ctl:12,43103,BUTTON,1033,&Large Buttons,大按钮(&L),DONE,编辑器、调试与工程对话框
+DIALOG,20511,title,,,1033,New Toolbar,新建工具栏,DONE,编辑器、调试与工程对话框
+DIALOG,20511,ctl:0,65535,STATIC,1033,&Toolbar name:,工具栏名称(&T):,DONE,编辑器、调试与工程对话框
+DIALOG,20511,ctl:2,1,BUTTON,1033,&OK,确定(&O),DONE,编辑器、调试与工程对话框
+DIALOG,20511,ctl:3,2,BUTTON,1033,&Cancel,取消(&C),DONE,编辑器、调试与工程对话框
+DIALOG,20511,ctl:4,57670,BUTTON,1033,&Help,帮助(&H),DONE,编辑器、调试与工程对话框
+DIALOG,20512,title,,,1033,Customize User Tools Menu,自定义用户工具菜单,DONE,编辑器、调试与工程对话框
+DIALOG,20512,ctl:0,65535,STATIC,1033,Menu &Contents,菜单内容(&C),DONE,编辑器、调试与工程对话框
+DIALOG,20512,ctl:2,43088,STATIC,1033,&Menu Text:,菜单文本(&M):,DONE,编辑器、调试与工程对话框
+DIALOG,20512,ctl:4,43084,STATIC,1033,C&ommand:,命令(&O):,DONE,编辑器、调试与工程对话框
+DIALOG,20512,ctl:6,43089,STATIC,1033,Argume&nts:,参数(&N):,DONE,编辑器、调试与工程对话框
+DIALOG,20512,ctl:8,43090,STATIC,1033,&Initial Directory:,初始目录(&I):,DONE,编辑器、调试与工程对话框
+DIALOG,20512,ctl:12,57670,BUTTON,1033,&Help,帮助(&H),DONE,编辑器、调试与工程对话框
+DIALOG,20512,ctl:13,43079,BUTTON,1033,&Add,添加(&A),DONE,编辑器、调试与工程对话框
+DIALOG,20512,ctl:14,43080,BUTTON,1033,&Remove,移除(&R),DONE,编辑器、调试与工程对话框
+DIALOG,20512,ctl:15,43081,BUTTON,1033,Move &Up,上移(&U),DONE,编辑器、调试与工程对话框
+DIALOG,20512,ctl:16,43082,BUTTON,1033,Move &Down,下移(&D),DONE,编辑器、调试与工程对话框
+DIALOG,20513,title,,,1033,Toolbars,工具栏,DONE,编辑器、调试与工程对话框
+DIALOG,20513,ctl:0,65535,STATIC,1033,Toolbars:,工具栏:,DONE,编辑器、调试与工程对话框
+DIALOG,20513,ctl:2,43097,STATIC,1033,Toolbar name:,工具栏名称:,DONE,编辑器、调试与工程对话框
+DIALOG,20513,ctl:4,43101,BUTTON,1033,&Show Tooltips,工具提示(&S),DONE,编辑器、调试与工程对话框
+DIALOG,20513,ctl:5,43104,BUTTON,1033,C&ool Look,扁平样式(&O),DONE,编辑器、调试与工程对话框
+DIALOG,20513,ctl:6,43103,BUTTON,1033,&Large Buttons,大按钮(&L),DONE,编辑器、调试与工程对话框
+DIALOG,20513,ctl:7,43098,BUTTON,1033,&New...,新建(&N)...,DONE,编辑器、调试与工程对话框
+DIALOG,20513,ctl:8,43100,BUTTON,1033,&Reset,重置(&R),DONE,编辑器、调试与工程对话框
+DIALOG,32727,title,,,1033,Debug Restore Views,恢复调试视图,DONE,编辑器、调试与工程对话框
+DIALOG,32727,ctl:0,1,BUTTON,1033,&Close,关闭(&C),DONE,编辑器、调试与工程对话框
+DIALOG,32727,ctl:2,1949,BUTTON,1033,Copy -->,复制 -->,DONE,编辑器、调试与工程对话框
+DIALOG,32727,ctl:3,1950,BUTTON,1033,Move -->,移动 -->,DONE,编辑器、调试与工程对话框
+DIALOG,32727,ctl:4,1951,BUTTON,1033,<-- Copy,<-- 复制,DONE,编辑器、调试与工程对话框
+DIALOG,32727,ctl:5,1952,BUTTON,1033,<-- Move,<-- 移动,DONE,编辑器、调试与工程对话框
+DIALOG,32727,ctl:7,4294967295,STATIC,1033,Currently Active View:,当前活动视图:,DONE,编辑器、调试与工程对话框
+DIALOG,32727,ctl:9,1945,BUTTON,1033,&Set Active,激活视图(&S),DONE,编辑器、调试与工程对话框
+DIALOG,32735,title,,,1033,Memory,内存,DONE,编辑器、调试与工程对话框
+DIALOG,32735,ctl:0,4294967295,STATIC,1033,Code / Const:,代码 / 常量:,DONE,编辑器、调试与工程对话框
+DIALOG,32735,ctl:2,4294967295,STATIC,1033,Zero Initialized Data:,零初始化数据:,DONE,编辑器、调试与工程对话框
+DIALOG,32735,ctl:4,4294967295,STATIC,1033,Other Data:,其他数据:,DONE,编辑器、调试与工程对话框
+DIALOG,32735,ctl:6,4294967295,BUTTON,1033,Memory Assignment,内存分配,DONE,编辑器、调试与工程对话框
+DIALOG,32738,title,,,1033,Select Software Packs,选择软件包,DONE,编辑器、调试与工程对话框
+DIALOG,32738,ctl:3,2102,BUTTON,1033,Use latest versions of all installed Software Packs,使用所有已安装软件包的最新版本,DONE,编辑器、调试与工程对话框
+DIALOG,32739,title,,,1033,Wait for Pack Installer,等待 Pack 安装器,DONE,编辑器、调试与工程对话框
+DIALOG,32739,ctl:0,2026,STATIC,1033,See 'Pack Installer' GUI for details,详情请见 Pack 安装器窗口,DONE,编辑器、调试与工程对话框
+DIALOG,32739,ctl:1,2,BUTTON,1033,Stop Waiting,停止等待,DONE,编辑器、调试与工程对话框
+DIALOG,162,ctl:0,4294967295,STATIC,1033,Targets:,目标:,DONE,补充常用对话框
+DIALOG,164,title,,,1033,Database,数据库,DONE,补充常用对话框
+DIALOG,164,ctl:4,4294967295,STATIC,1033,&Vendor:,厂商(&V):,DONE,补充常用对话框
+DIALOG,164,ctl:6,4294967295,STATIC,1033,&Family:,系列(&F):,DONE,补充常用对话框
+DIALOG,164,ctl:8,4294967295,STATIC,1033,&Device:,器件(&D):,DONE,补充常用对话框
+DIALOG,164,ctl:10,4294967295,STATIC,1033,&Options:,选项(&O):,DONE,补充常用对话框
+DIALOG,164,ctl:11,4294967295,STATIC,1033,Des&cription,说明(&C),DONE,补充常用对话框
+DIALOG,164,ctl:13,1213,BUTTON,1033,&Add,添加(&A),DONE,补充常用对话框
+DIALOG,164,ctl:14,1233,BUTTON,1033,&Update,更新(&U),DONE,补充常用对话框
+DIALOG,164,ctl:15,1234,BUTTON,1033,&Remove,移除(&R),DONE,补充常用对话框
+DIALOG,176,title,,,1033,New Project,新建工程,DONE,补充常用对话框
+DIALOG,176,ctl:0,4294967295,BUTTON,1033,Project &Name:,工程名称(&N):,DONE,补充常用对话框
+DIALOG,176,ctl:2,4294967295,BUTTON,1033, Project &Folder: , 工程文件夹(&F): ,DONE,补充常用对话框
+DIALOG,176,ctl:4,1237,BUTTON,1033,&Browse...,浏览(&B)...,DONE,补充常用对话框
+DIALOG,176,ctl:5,4294967295,BUTTON,1033, Name and Location of &Project File: , 工程文件名和位置(&P): ,DONE,补充常用对话框
+DIALOG,176,ctl:7,1,BUTTON,1033,&OK,确定(&O),DONE,补充常用对话框
+DIALOG,176,ctl:8,2,BUTTON,1033,&Cancel,取消(&C),DONE,补充常用对话框
+DIALOG,188,ctl:0,4294967295,STATIC,1033,File Type:,文件类型:,DONE,补充常用对话框
+DIALOG,188,ctl:1,4294967295,STATIC,1033,Path:,路径:,DONE,补充常用对话框
+DIALOG,188,ctl:6,1323,STATIC,1033,last change:,上次修改:,DONE,补充常用对话框
+DIALOG,188,ctl:8,1326,STATIC,1033,Code &Bank:,代码分区(&B):,DONE,补充常用对话框
+DIALOG,188,ctl:10,4294967295,STATIC,1033,Stop on Exit Code:,停止构建退出码:,DONE,补充常用对话框
+DIALOG,188,ctl:12,1327,STATIC,1033,"Select Modules
+to Always
+Include:","始终
+包含的
+模块:",DONE,补充常用对话框
+DIALOG,188,ctl:14,4294967295,STATIC,1033,Custom Ar&guments:,自定义参数(&G):,DONE,补充常用对话框
+DIALOG,188,ctl:16,1318,BUTTON,1033,&Include in Target Build,参与目标构建(&I),DONE,补充常用对话框
+DIALOG,188,ctl:17,1319,BUTTON,1033,&Always Build,始终构建(&A),DONE,补充常用对话框
+DIALOG,188,ctl:18,1320,BUTTON,1033,Generate Assembler &SRC File,生成汇编 SRC 文件(&S),DONE,补充常用对话框
+DIALOG,188,ctl:19,1321,BUTTON,1033,Assemble S&RC File,汇编 SRC 文件(&R),DONE,补充常用对话框
+DIALOG,188,ctl:20,1338,BUTTON,1033,&Link Publics Only,仅链接公共符号(&L),DONE,补充常用对话框
+DIALOG,188,ctl:21,1339,BUTTON,1033,&Compile C File with EC++,用 EC++ 编译 C 文件(&C),DONE,补充常用对话框
+DIALOG,188,ctl:22,1324,STATIC,1033,last status:,上次状态:,DONE,补充常用对话框
+DIALOG,313,title,,,1033,Go To Line,转到行,DONE,补充常用对话框
+DIALOG,315,title,,,1033,Find,查找,DONE,补充常用对话框
+DIALOG,315,ctl:3,393,BUTTON,1033,Match case,区分大小写,DONE,补充常用对话框
+DIALOG,315,ctl:4,394,BUTTON,1033,Match whole word,全字匹配,DONE,补充常用对话框
+DIALOG,315,ctl:5,411,BUTTON,1033,Regular expression,正则表达式,DONE,补充常用对话框
+DIALOG,315,ctl:6,395,BUTTON,1033,Search up,向上查找,DONE,补充常用对话框
+DIALOG,315,ctl:7,397,BUTTON,1033,&Find Next,找下一个(&F),DONE,补充常用对话框
+DIALOG,315,ctl:8,1016,BUTTON,1033,&Bookmark All,全部加书签(&B),DONE,补充常用对话框
+DIALOG,315,ctl:9,4294967295,BUTTON,1033,Find options,查找选项,DONE,补充常用对话框
+DIALOG,315,ctl:10,4294967295,STATIC,1033,Find what:,查找内容:,DONE,补充常用对话框
+DIALOG,315,ctl:11,4294967295,STATIC,1033,Look in:,查找范围:,DONE,补充常用对话框
+DIALOG,315,ctl:12,57670,BUTTON,1033,&Help,帮助(&H),DONE,补充常用对话框
+DIALOG,353,title,,,1033,Breakpoints,断点,DONE,补充常用对话框
+DIALOG,353,ctl:0,4294967295,STATIC,1033,Current &Breakpoints:,当前断点(&B):,DONE,补充常用对话框
+DIALOG,353,ctl:2,4294967295,STATIC,1033,&Expression:,表达式(&E):,DONE,补充常用对话框
+DIALOG,353,ctl:4,4294967295,STATIC,1033,C&ount:,次数(&O):,DONE,补充常用对话框
+DIALOG,353,ctl:7,4294967295,STATIC,1033,Co&mmand:,命令(&M):,DONE,补充常用对话框
+DIALOG,353,ctl:9,4294967295,BUTTON,1033,Access,访问,DONE,补充常用对话框
+DIALOG,353,ctl:10,1443,BUTTON,1033,&Read,读(&R),DONE,补充常用对话框
+DIALOG,353,ctl:11,1444,BUTTON,1033,&Write,写(&W),DONE,补充常用对话框
+DIALOG,353,ctl:12,4294967295,STATIC,1033,&Size:,大小(&S):,DONE,补充常用对话框
+DIALOG,353,ctl:15,1449,BUTTON,1033,B&ytes,字节(&Y),DONE,补充常用对话框
+DIALOG,353,ctl:16,1450,BUTTON,1033,Ob&jects,对象(&J),DONE,补充常用对话框
+DIALOG,353,ctl:17,3,BUTTON,1033,&Define,定义(&D),DONE,补充常用对话框
+DIALOG,353,ctl:18,4,BUTTON,1033,&Kill Selected,清除所选(&K),DONE,补充常用对话框
+DIALOG,353,ctl:19,1438,BUTTON,1033,Kill &All,全部清除(&A),DONE,补充常用对话框
+DIALOG,353,ctl:20,1,BUTTON,1033,&Close,关闭(&C),DONE,补充常用对话框
+DIALOG,368,title,,,1033,Find in Files,在文件中查找,DONE,补充常用对话框
+DIALOG,368,ctl:0,4294967295,STATIC,1033,Fi&nd what:,查找内容(&N):,DONE,补充常用对话框
+DIALOG,368,ctl:2,4294967295,STATIC,1033,In files of t&ype:,文件类型(&Y):,DONE,补充常用对话框
+DIALOG,368,ctl:4,4294967295,STATIC,1033,In &folder:,文件夹(&F):,DONE,补充常用对话框
+DIALOG,368,ctl:6,1461,BUTTON,1033,Look in &subfolders,包含子文件夹(&S),DONE,补充常用对话框
+DIALOG,368,ctl:7,107,BUTTON,1033,Match &case,区分大小写(&C),DONE,补充常用对话框
+DIALOG,368,ctl:8,108,BUTTON,1033,&Match whole word only,全字匹配(&M),DONE,补充常用对话框
+DIALOG,368,ctl:9,106,BUTTON,1033,RegEx,正则表达式,DONE,补充常用对话框
+DIALOG,368,ctl:10,1,BUTTON,1033,&Find,查找(&F),DONE,补充常用对话框
+DIALOG,368,ctl:11,1463,BUTTON,1033,&Browse...,浏览(&B)...,DONE,补充常用对话框
+DIALOG,368,ctl:14,1464,BUTTON,1033,Search hidden files and folders,搜索隐藏文件和文件夹,DONE,补充常用对话框
+DIALOG,372,title,,,1033,Get Number Dialog,输入数值,DONE,补充常用对话框
+DIALOG,392,title,,,1033,Customize Tools Menu,自定义工具菜单,DONE,补充常用对话框
+DIALOG,392,ctl:1,1526,BUTTON,1033,Prompt for  Arguments,提示输入参数,DONE,补充常用对话框
+DIALOG,392,ctl:2,1527,BUTTON,1033,Run Minimized,最小化运行,DONE,补充常用对话框
+DIALOG,392,ctl:3,1638,BUTTON,1033,Run Independent,独立运行,DONE,补充常用对话框
+DIALOG,392,ctl:4,4294967295,STATIC,1033,Command:,命令:,DONE,补充常用对话框
+DIALOG,392,ctl:6,4294967295,STATIC,1033,Initial Folder:,初始文件夹:,DONE,补充常用对话框
+DIALOG,392,ctl:8,4294967295,STATIC,1033,Arguments:,参数:,DONE,补充常用对话框
+DIALOG,392,ctl:12,57670,BUTTON,1033,&Help,帮助(&H),DONE,补充常用对话框
+DIALOG,392,ctl:13,4294967295,BUTTON,1033,All Entries,全部条目,DONE,补充常用对话框
+DIALOG,392,ctl:14,1223,BUTTON,1033,Import...,导入...,DONE,补充常用对话框
+DIALOG,392,ctl:15,1232,BUTTON,1033,Export...,导出...,DONE,补充常用对话框
+DIALOG,394,title,,,1033,Application,应用程序,DONE,补充常用对话框
+DIALOG,394,ctl:0,4294967295,STATIC,1033,Arguments:,参数:,DONE,补充常用对话框
+DIALOG,402,title,,,1033,Browser - Resolve Ambiguity,源浏览器 - 消除歧义,DONE,补充常用对话框
+DIALOG,414,title,,,1033,Find in Files,在文件中查找,DONE,补充常用对话框
+DIALOG,414,ctl:5,396,BUTTON,1033,Include sub-folders,包含子文件夹,DONE,补充常用对话框
+DIALOG,414,ctl:6,393,BUTTON,1033,Match case,区分大小写,DONE,补充常用对话框
+DIALOG,414,ctl:7,394,BUTTON,1033,Match whole word,全字匹配,DONE,补充常用对话框
+DIALOG,414,ctl:8,411,BUTTON,1033,Regular expression,正则表达式,DONE,补充常用对话框
+DIALOG,414,ctl:9,4294967295,BUTTON,1033,Find options,查找选项,DONE,补充常用对话框
+DIALOG,414,ctl:10,4294967295,STATIC,1033,Find what:,查找内容:,DONE,补充常用对话框
+DIALOG,414,ctl:11,4294967295,STATIC,1033,Look in:,查找范围:,DONE,补充常用对话框
+DIALOG,414,ctl:12,4294967295,STATIC,1033,File types:,文件类型:,DONE,补充常用对话框
+DIALOG,414,ctl:13,397,BUTTON,1033,&Find All,全部查找(&F),DONE,补充常用对话框
+DIALOG,414,ctl:14,57670,BUTTON,1033,&Help,帮助(&H),DONE,补充常用对话框
+DIALOG,420,title,,,1033,Query for Text,输入文本,DONE,补充常用对话框
+DIALOG,420,ctl:0,4294967295,BUTTON,1033,&Enter Check-Point Text:,输入检查点说明(&E):,DONE,补充常用对话框
+DIALOG,420,ctl:2,4294967295,BUTTON,1033,Enter &Revision Text:,输入修订说明(&R):,DONE,补充常用对话框
+DIALOG,420,ctl:4,4294967295,BUTTON,1033,Enter &Comment Text:,输入注释(&C):,DONE,补充常用对话框
+DIALOG,423,title,,,1033,Add Books,添加书籍,DONE,补充常用对话框
+DIALOG,423,ctl:0,4294967295,STATIC,1033, List of Additional Books:, 附加书籍列表:,DONE,补充常用对话框
+DIALOG,423,ctl:2,4294967295,STATIC,1033,Book Path:,书籍路径:,DONE,补充常用对话框
+DIALOG,432,title,,,1033,Go To Line,转到行,DONE,补充常用对话框
+DIALOG,432,ctl:0,1923,STATIC,1033,Enter line number:,输入行号:,DONE,补充常用对话框
+DIALOG,432,ctl:2,1223,BUTTON,1033,&Go To,转到(&G),DONE,补充常用对话框
+DIALOG,432,ctl:4,1,BUTTON,1033,Ok,确定,DONE,补充常用对话框
+DIALOG,433,title,,,1033,Select a CPU Data Base File,选择 CPU 数据库文件,DONE,补充常用对话框
+DIALOG,469,title,,,1033,New / Change Book,新建或修改书籍,DONE,补充常用对话框
+DIALOG,469,ctl:0,4294967295,STATIC,1033,Book Title:,书名:,DONE,补充常用对话框
+DIALOG,469,ctl:2,4294967295,STATIC,1033,Book Path:,书籍路径:,DONE,补充常用对话框
+DIALOG,502,ctl:0,4294967295,STATIC,1033,File Type:,文件类型:,DONE,补充常用对话框
+DIALOG,502,ctl:1,4294967295,STATIC,1033,Path:,路径:,DONE,补充常用对话框
+DIALOG,502,ctl:6,1323,STATIC,1033,last change:,上次修改:,DONE,补充常用对话框
+DIALOG,502,ctl:8,4294967295,STATIC,1033,Stop on Exit Code:,停止构建退出码:,DONE,补充常用对话框
+DIALOG,502,ctl:10,4294967295,STATIC,1033,Custom Ar&guments:,自定义参数(&G):,DONE,补充常用对话框
+DIALOG,502,ctl:12,1318,BUTTON,1033,&Include in Target Build,参与目标构建(&I),DONE,补充常用对话框
+DIALOG,502,ctl:13,1319,BUTTON,1033,&Always Build,始终构建(&A),DONE,补充常用对话框
+DIALOG,502,ctl:15,4294967295,STATIC,1033,Memory Assignment:,内存分配:,DONE,补充常用对话框
+DIALOG,502,ctl:16,4294967295,STATIC,1033,Code / Const:,代码 / 常量:,DONE,补充常用对话框
+DIALOG,502,ctl:18,4294967295,STATIC,1033,Zero Initialized Data:,零初始化数据:,DONE,补充常用对话框
+DIALOG,502,ctl:20,4294967295,STATIC,1033,Other Data:,其他数据:,DONE,补充常用对话框
+DIALOG,502,ctl:22,1911,BUTTON,1033,Select Modules,选择模块,DONE,补充常用对话框
+DIALOG,502,ctl:24,1320,BUTTON,1033,Generate Assembler &SRC File,生成汇编 SRC 文件(&S),DONE,补充常用对话框
+DIALOG,502,ctl:25,1321,BUTTON,1033,Assemble S&RC File,汇编 SRC 文件(&R),DONE,补充常用对话框
+DIALOG,502,ctl:26,2080,BUTTON,1033,Image File Compression,映像文件压缩,DONE,补充常用对话框
+DIALOG,502,ctl:28,2229,STATIC,1033,Layer:,层:,DONE,补充常用对话框
+DIALOG,512,title,,,1033,µVision Project Items,µVision 工程条目,DONE,补充常用对话框
+DIALOG,512,ctl:3,1865,BUTTON,1033,&Set as Active Project,设为活动工程(&S),DONE,补充常用对话框
+DIALOG,512,ctl:4,1866,BUTTON,1033,Add µVision Project,添加 µVision 工程,DONE,补充常用对话框
+DIALOG,514,title,,,1033,µVision Project Dependencies,µVision 工程依赖关系,DONE,补充常用对话框
+DIALOG,514,ctl:0,4294967295,STATIC,1033,µVision Projects:,µVision 工程:,DONE,补充常用对话框
+DIALOG,514,ctl:2,4294967295,STATIC,1033,Target:,目标:,DONE,补充常用对话框
+DIALOG,514,ctl:4,4294967295,STATIC,1033,Dependes on:,依赖于:,DONE,补充常用对话框
+DIALOG,517,title,,,1033,Configure Socket Port,配置套接字端口,DONE,补充常用对话框
+DIALOG,517,ctl:0,4294967295,BUTTON,1033,Enter Socket Port Number:,输入套接字端口号:,DONE,补充常用对话框
+DIALOG,517,ctl:2,1904,BUTTON,1033,Enable Socket Port Interface,启用套接字端口接口,DONE,补充常用对话框
+DIALOG,582,title,,,1033,Replace,替换,DONE,补充常用对话框
+DIALOG,582,ctl:4,393,BUTTON,1033,Match case,区分大小写,DONE,补充常用对话框
+DIALOG,582,ctl:5,394,BUTTON,1033,Match whole word,全字匹配,DONE,补充常用对话框
+DIALOG,582,ctl:6,411,BUTTON,1033,Regular expression,正则表达式,DONE,补充常用对话框
+DIALOG,582,ctl:7,395,BUTTON,1033,Search up,向上查找,DONE,补充常用对话框
+DIALOG,582,ctl:8,400,BUTTON,1033,&Replace,替换(&R),DONE,补充常用对话框
+DIALOG,582,ctl:9,397,BUTTON,1033,&Find Next,找下一个(&F),DONE,补充常用对话框
+DIALOG,582,ctl:10,399,BUTTON,1033,Replace &All,全部替换(&A),DONE,补充常用对话框
+DIALOG,582,ctl:11,4294967295,BUTTON,1033,Find options,查找选项,DONE,补充常用对话框
+DIALOG,582,ctl:12,4294967295,STATIC,1033,Find what:,查找内容:,DONE,补充常用对话框
+DIALOG,582,ctl:13,4294967295,STATIC,1033,Replace with:,替换为:,DONE,补充常用对话框
+DIALOG,582,ctl:14,4294967295,STATIC,1033,Look in:,查找范围:,DONE,补充常用对话框
+DIALOG,582,ctl:15,57670,BUTTON,1033,&Help,帮助(&H),DONE,补充常用对话框
+DIALOG,618,ctl:0,4294967295,BUTTON,1033,Software pack details,软件包详情,DONE,补充常用对话框
+DIALOG,618,ctl:1,4294967295,STATIC,1033,Pack:,软件包:,DONE,补充常用对话框
+DIALOG,618,ctl:5,4294967295,STATIC,1033,Vendor:,厂商:,DONE,补充常用对话框
+DIALOG,618,ctl:8,2015,BUTTON,1033,Use for all project targets,用于所有工程目标,DONE,补充常用对话框
+DIALOG,618,ctl:9,2017,STATIC,1033,Variant:,变体:,DONE,补充常用对话框
+DIALOG,618,ctl:11,2019,STATIC,1033,Version:,版本:,DONE,补充常用对话框
+DIALOG,618,ctl:13,2016,BUTTON,1033,Use latest installed version,使用已安装的最新版本,DONE,补充常用对话框
+DIALOG,618,ctl:14,2229,STATIC,1033,Layer:,层:,DONE,补充常用对话框
+DIALOG,618,ctl:16,2014,BUTTON,1033,Include in target build,参与目标构建,DONE,补充常用对话框
+DIALOG,618,ctl:17,2021,BUTTON,1033,Include in library,包含在库中,DONE,补充常用对话框
+DIALOG,632,title,,,1033,ARM Compiler Versions,ARM 编译器版本,DONE,补充常用对话框
+DIALOG,632,ctl:3,4,BUTTON,1033,Add another ARM Compiler Version to List...,将其他版本的 ARM 编译器添加到列表...,DONE,补充常用对话框
+DIALOG,632,ctl:4,5,BUTTON,1033,Remove selected ARM Compiler Version from List,从列表中移除所选版本的 ARM 编译器,DONE,补充常用对话框
+DIALOG,644,title,,,1033,Setup Default Compiler Version,设置默认编译器版本,DONE,补充常用对话框
+DIALOG,832,title,,,1033,Create New Tracepoint,新建跟踪点,DONE,补充常用对话框
+DIALOG,832,ctl:3,4294967295,STATIC,1033,Type of Tracepoint:,跟踪点类型:,DONE,补充常用对话框
+DIALOG,832,ctl:5,4294967295,STATIC,1033,Address/Expression:,地址/表达式:,DONE,补充常用对话框
+DIALOG,835,title,,,1033,Create New Breakpoint,新建断点,DONE,补充常用对话框
+DIALOG,835,ctl:0,4294967295,STATIC,1033,&Expression:,表达式(&E):,DONE,补充常用对话框
+DIALOG,835,ctl:2,4294967295,STATIC,1033,C&ount:,次数(&O):,DONE,补充常用对话框
+DIALOG,835,ctl:5,4294967295,STATIC,1033,Co&mmand:,命令(&M):,DONE,补充常用对话框
+DIALOG,835,ctl:7,4294967295,BUTTON,1033,Access,访问,DONE,补充常用对话框
+DIALOG,835,ctl:8,1443,BUTTON,1033,&Read,读(&R),DONE,补充常用对话框
+DIALOG,835,ctl:9,1444,BUTTON,1033,&Write,写(&W),DONE,补充常用对话框
+DIALOG,835,ctl:11,1449,BUTTON,1033,B&ytes,字节(&Y),DONE,补充常用对话框
+DIALOG,835,ctl:12,1450,BUTTON,1033,Ob&ject(s),对象(&J),DONE,补充常用对话框
+DIALOG,835,ctl:14,4294967295,STATIC,1033,Access &Size:,访问大小(&S):,DONE,补充常用对话框
+DIALOG,2000,title,,,1033,Select Directory,选择目录,DONE,补充常用对话框
+DIALOG,2000,ctl:0,1090,STATIC,1033,File &name:,文件名(&N):,DONE,补充常用对话框
+DIALOG,2000,ctl:3,65535,STATIC,1033,&Folders:,文件夹(&F):,DONE,补充常用对话框
+DIALOG,2000,ctl:6,1089,STATIC,1033,List files of &type:,文件类型(&T):,DONE,补充常用对话框
+DIALOG,2000,ctl:8,1091,STATIC,1033,Dri&ves:,驱动器(&V):,DONE,补充常用对话框
+DIALOG,2000,ctl:12,1038,BUTTON,1033,&Help,帮助(&H),DONE,补充常用对话框
+DIALOG,2000,ctl:13,1040,BUTTON,1033,&Read only,只读(&R),DONE,补充常用对话框
+DIALOG,2000,ctl:14,1037,BUTTON,1033,Net&work...,网络(&W)...,DONE,补充常用对话框
+DIALOG,2036,title,,,1033,Find Trace,查找跟踪记录,DONE,补充常用对话框
+DIALOG,2036,ctl:4,2002,BUTTON,1033,Match whole word only,全字匹配,DONE,补充常用对话框
+DIALOG,2036,ctl:5,2004,BUTTON,1033,Match case,区分大小写,DONE,补充常用对话框
+DIALOG,2036,ctl:6,2010,BUTTON,1033,Up,向上,DONE,补充常用对话框
+DIALOG,2036,ctl:7,2011,BUTTON,1033,Down,向下,DONE,补充常用对话框
+DIALOG,2036,ctl:8,1,BUTTON,1033,Find Next,查找下一个,DONE,补充常用对话框
+DIALOG,2036,ctl:10,2055,STATIC,1033,Find What:,查找内容:,DONE,补充常用对话框
+DIALOG,2036,ctl:11,2056,STATIC,1033,In Column:,查找列:,DONE,补充常用对话框
+DIALOG,2036,ctl:12,2012,BUTTON,1033,Find Direction,查找方向,DONE,补充常用对话框
+DIALOG,2036,ctl:13,2057,STATIC,1033,Where:,位置:,DONE,补充常用对话框
+DIALOG,2036,ctl:14,4294967295,BUTTON,1033,Find Options,查找选项,DONE,补充常用对话框
+DIALOG,9569,title,,,1033,Add New Item to Group,向组中添加新项,DONE,补充常用对话框
+DIALOG,9569,ctl:1,2005,STATIC,1033,Add template file(s) to the project.,将模板文件添加到工程。,DONE,补充常用对话框
+DIALOG,9569,ctl:4,2084,STATIC,1033,Name:,名称:,DONE,补充常用对话框
+DIALOG,9569,ctl:6,2083,STATIC,1033,Location:,位置:,DONE,补充常用对话框
+DIALOG,22701,title,,,1033,Find,查找,DONE,补充常用对话框
+DIALOG,22701,ctl:0,65535,STATIC,1033,Fi&nd what:,查找(&N):,DONE,补充常用对话框
+DIALOG,22701,ctl:3,1040,BUTTON,1033,Match &whole word only,全字匹配(&W),DONE,补充常用对话框
+DIALOG,22701,ctl:4,1002,BUTTON,1033,Match &case,区分大小写(&C),DONE,补充常用对话框
+DIALOG,22701,ctl:5,1003,BUTTON,1033,Regular &expression,正则表达式(&E),DONE,补充常用对话框
+DIALOG,22701,ctl:6,1072,BUTTON,1033,Direction,方向,DONE,补充常用对话框
+DIALOG,22701,ctl:7,1004,BUTTON,1033,&Up,向上(&U),DONE,补充常用对话框
+DIALOG,22701,ctl:8,1005,BUTTON,1033,&Down,向下(&D),DONE,补充常用对话框
+DIALOG,22701,ctl:9,1,BUTTON,1033,&Find Next,找下一个(&F),DONE,补充常用对话框
+DIALOG,22701,ctl:10,1008,BUTTON,1033,&Mark All,全部标记(&M),DONE,补充常用对话框
+DIALOG,22702,title,,,1033,Replace,替换,DONE,补充常用对话框
+DIALOG,22702,ctl:0,65535,STATIC,1033,Fi&nd what:,查找(&N):,DONE,补充常用对话框
+DIALOG,22702,ctl:2,65535,STATIC,1033,Re&place with:,替换为(&P):,DONE,补充常用对话框
+DIALOG,22702,ctl:6,1040,BUTTON,1033,Match &whole word only,全字匹配(&W),DONE,补充常用对话框
+DIALOG,22702,ctl:7,1002,BUTTON,1033,Match &case,区分大小写(&C),DONE,补充常用对话框
+DIALOG,22702,ctl:8,1003,BUTTON,1033,Regular &expression,正则表达式(&E),DONE,补充常用对话框
+DIALOG,22702,ctl:9,1004,BUTTON,1033,&Selection,选定内容(&S),DONE,补充常用对话框
+DIALOG,22702,ctl:10,1005,BUTTON,1033,Wh&ole file,整个文件(&O),DONE,补充常用对话框
+DIALOG,22702,ctl:11,65535,BUTTON,1033,Replace In,替换范围,DONE,补充常用对话框
+DIALOG,22702,ctl:12,1,BUTTON,1033,&Find Next,找下一个(&F),DONE,补充常用对话框
+DIALOG,22702,ctl:13,1024,BUTTON,1033,&Replace,替换(&R),DONE,补充常用对话框
+DIALOG,22702,ctl:14,1025,BUTTON,1033,Replace &All,全部替换(&A),DONE,补充常用对话框
+DIALOG,32702,title,,,1033,Show Code at Address,显示指定地址的代码,DONE,补充常用对话框
+DIALOG,32702,ctl:0,4294967295,STATIC,1033,Address:,地址:,DONE,补充常用对话框
+DIALOG,32702,ctl:2,1,BUTTON,1033,&Go To,转到(&G),DONE,补充常用对话框
+DIALOG,32710,title,,,1033,Enter Text,输入文本,DONE,补充常用对话框
+DIALOG,32737,title,,,1033,µVision Device Support,µVision 器件支持,DONE,补充常用对话框
+DIALOG,32737,ctl:2,4294967295,STATIC,1033,Error: Device Support not found:,错误: 找不到器件支持:,DONE,补充常用对话框
+DIALOG,32737,ctl:3,4294967295,STATIC,1033,Device:,器件:,DONE,补充常用对话框
+DIALOG,32737,ctl:4,4294967295,STATIC,1033,Vendor:,厂商:,DONE,补充常用对话框
+DIALOG,32737,ctl:7,4294967295,STATIC,1033,The device support is part of a Software Pack that is not installed on your computer.,此器件所需的支持文件来自尚未安装的软件包。,DONE,补充常用对话框
+DIALOG,32737,ctl:8,4294967295,STATIC,1033,To download the missing Software Pack visit,要下载缺少的软件包，请访问,DONE,补充常用对话框
+DIALOG,32737,ctl:10,4294967295,STATIC,1033,Pack:,软件包:,DONE,补充常用对话框
+DIALOG,173,ctl:0,4294967295,BUTTON,1033, Preprocessor Symbols , 预处理器符号 ,DONE,补充常用对话框
+DIALOG,173,ctl:1,4294967295,STATIC,1033,&Define:,定义(&D),DONE,补充常用对话框
+DIALOG,173,ctl:3,4294967295,STATIC,1033,U&ndefine:,取消定义(&N),DONE,补充常用对话框
+DIALOG,173,ctl:5,4294967295,BUTTON,1033, Code Optimization , 代码优化 ,DONE,补充常用对话框
+DIALOG,173,ctl:6,4294967295,STATIC,1033,&Level:,级别(&L):,DONE,补充常用对话框
+DIALOG,173,ctl:8,4294967295,STATIC,1033,&Emphasis:,侧重点(&E):,DONE,补充常用对话框
+DIALOG,173,ctl:10,1595,BUTTON,1033,&Global Register Coloring,全局寄存器着色(&G),DONE,补充常用对话框
+DIALOG,173,ctl:11,1656,BUTTON,1033,Linker Code Packing (max. AJMP / ACALL),链接器代码压缩（尽量使用 AJMP / ACALL）,DONE,补充常用对话框
+DIALOG,173,ctl:12,1596,BUTTON,1033,Don't use absolute register accesses,禁用寄存器绝对寻址,DONE,补充常用对话框
+DIALOG,173,ctl:13,4294967295,STATIC,1033,&Warnings:,警告(&W):,DONE,补充常用对话框
+DIALOG,173,ctl:15,4294967295,STATIC,1033,Bits to &round for float compare:,浮点比较舍入位数(&R):,DONE,补充常用对话框
+DIALOG,173,ctl:17,1599,BUTTON,1033,Interrupt &vectors at address:,中断向量地址(&V):,DONE,补充常用对话框
+DIALOG,173,ctl:19,1601,BUTTON,1033,&Keep variables in order,保持变量顺序(&K),DONE,补充常用对话框
+DIALOG,173,ctl:20,1602,BUTTON,1033,Enable &ANSI integer promotion rules,启用 ANSI 整数提升规则(&A),DONE,补充常用对话框
+DIALOG,173,ctl:21,4294967295,STATIC,1033,"&Include
+Paths","包含
+路径(&I)",DONE,补充常用对话框
+DIALOG,173,ctl:24,4294967295,STATIC,1033,"&Misc
+Controls","杂项
+控制(&M)",DONE,补充常用对话框
+DIALOG,173,ctl:26,4294967295,STATIC,1033,"Compiler
+control
+string","编译器
+控制
+字符串",DONE,补充常用对话框
+DIALOG,174,ctl:0,4294967295,BUTTON,1033, Conditional Assembly Control Symbols , 条件汇编控制符号 ,DONE,补充常用对话框
+DIALOG,174,ctl:1,4294967295,STATIC,1033,&Set:,赋值(&S),DONE,补充常用对话框
+DIALOG,174,ctl:3,4294967295,STATIC,1033,&Reset:,清除(&R),DONE,补充常用对话框
+DIALOG,174,ctl:5,4294967295,BUTTON,1033, Macro processor , 宏处理器 ,DONE,补充常用对话框
+DIALOG,174,ctl:6,1610,BUTTON,1033,S&tandard,标准(&T),DONE,补充常用对话框
+DIALOG,174,ctl:8,4294967295,BUTTON,1033, Special Function Registers, 特殊功能寄存器,DONE,补充常用对话框
+DIALOG,174,ctl:9,1641,BUTTON,1033,&Define 8051 SFR Names,定义 8051 SFR 名称(&D),DONE,补充常用对话框
+DIALOG,174,ctl:10,4294967295,BUTTON,1033, Debug information , 调试信息 ,DONE,补充常用对话框
+DIALOG,174,ctl:11,1189,BUTTON,1033,&Exclude line numbers,排除行号(&E),DONE,补充常用对话框
+DIALOG,174,ctl:12,4294967295,STATIC,1033,"&Include
+Paths","包含
+路径(&I)",DONE,补充常用对话框
+DIALOG,174,ctl:15,4294967295,STATIC,1033,"&Misc
+Controls","杂项
+控制(&M)",DONE,补充常用对话框
+DIALOG,174,ctl:17,4294967295,STATIC,1033,"Assembler
+control
+string","汇编器
+控制
+字符串",DONE,补充常用对话框
+DIALOG,397,title,,,1033,PC-Lint Options,PC-Lint 选项,DONE,补充常用对话框
+DIALOG,397,ctl:1,4294967295,STATIC,1033,&Lint Executable:,Lint 可执行文件(&L):,DONE,补充常用对话框
+DIALOG,397,ctl:3,4294967295,STATIC,1033,&Configuration File:,配置文件(&C):,DONE,补充常用对话框
+DIALOG,397,ctl:7,57670,BUTTON,1033,&Help,帮助(&H),DONE,补充常用对话框
+DIALOG,397,ctl:10,2120,BUTTON,1033,Add 'Include Paths' from project target,添加工程目标的包含路径,DONE,补充常用对话框
+DIALOG,397,ctl:12,2121,BUTTON,1033,Add 'Preprocessor Symbols' from project target and compiler,添加工程目标和编译器的预处理器符号,DONE,补充常用对话框
+DIALOG,398,title,,,1033,Environment Setup,环境设置,DONE,补充常用对话框
+DIALOG,398,ctl:0,1534,BUTTON,1033,&Use Settings from TOOLS.INI,使用 TOOLS.INI 中的设置(&U),DONE,补充常用对话框
+DIALOG,398,ctl:1,4294967295,STATIC,1033,&BIN Folder:,&BIN 文件夹:,DONE,补充常用对话框
+DIALOG,398,ctl:3,4294967295,STATIC,1033,&INC Folder:,&INC 文件夹:,DONE,补充常用对话框
+DIALOG,398,ctl:5,4294967295,STATIC,1033,&LIB Folder:,&LIB 文件夹:,DONE,补充常用对话框
+DIALOG,398,ctl:7,4294967295,STATIC,1033,&Regfile Folder:,&Regfile 文件夹:,DONE,补充常用对话框
+DIALOG,424,title,,,1033,Environment Setup,环境设置,DONE,补充常用对话框
+DIALOG,424,ctl:0,1534,BUTTON,1033,&Use Settings from TOOLS.INI,使用 TOOLS.INI 中的设置(&U),DONE,补充常用对话框
+DIALOG,424,ctl:1,4294967295,STATIC,1033,&BIN Folder:,&BIN 文件夹:,DONE,补充常用对话框
+DIALOG,424,ctl:3,4294967295,STATIC,1033,&INC Folder:,&INC 文件夹:,DONE,补充常用对话框
+DIALOG,424,ctl:5,4294967295,STATIC,1033,&LIB Folder:,&LIB 文件夹:,DONE,补充常用对话框
+DIALOG,424,ctl:7,4294967295,STATIC,1033,&Regfile Folder:,&Regfile 文件夹:,DONE,补充常用对话框
+DIALOG,455,ctl:2,2097,BUTTON,1033,Execute-only Code,仅执行代码,DONE,补充常用对话框
+DIALOG,455,ctl:3,1684,BUTTON,1033,Enable ARM/&Thumb Interworking,启用 ARM/&Thumb 互操作,DONE,补充常用对话框
+DIALOG,455,ctl:5,1683,BUTTON,1033,Optimize &for Time,优先优化速度(&F),DONE,补充常用对话框
+DIALOG,455,ctl:6,1685,BUTTON,1033,&Split Load and Store Multiple,拆分多寄存器访存指令(&S),DONE,补充常用对话框
+DIALOG,455,ctl:7,1686,BUTTON,1033,One &ELF Section per Function,每个函数独立 &ELF 段,DONE,补充常用对话框
+DIALOG,455,ctl:8,1602,BUTTON,1033,Strict &ANSI C,严格遵循 &ANSI C,DONE,补充常用对话框
+DIALOG,455,ctl:9,1611,BUTTON,1033,Enum &Container always int,枚举始终使用 int 类型(&C),DONE,补充常用对话框
+DIALOG,455,ctl:10,1612,BUTTON,1033,&Plain Char is Signed,char 默认为有符号(&P),DONE,补充常用对话框
+DIALOG,455,ctl:11,1613,BUTTON,1033,Read-Onl&y Position Independent,只读位置无关(&Y),DONE,补充常用对话框
+DIALOG,455,ctl:12,1614,BUTTON,1033,&Read-Write Position Independent,读写位置无关(&R),DONE,补充常用对话框
+DIALOG,455,ctl:14,1714,BUTTON,1033,Thum&b Mode,Thumb 模式(&B),DONE,补充常用对话框
+DIALOG,455,ctl:15,1715,BUTTON,1033,No Auto Includes,禁止自动包含,DONE,补充常用对话框
+DIALOG,455,ctl:16,1716,BUTTON,1033,C99 Mode,C99 模式,DONE,补充常用对话框
+DIALOG,455,ctl:17,2207,BUTTON,1033,GNU extensions,GNU 扩展,DONE,补充常用对话框
+DIALOG,455,ctl:22,1610,BUTTON,1033,Bi&g Endian (default: Little Endian),大端模式(&G)（默认小端）,DONE,补充常用对话框
+DIALOG,455,ctl:23,4294967295,BUTTON,1033, Preprocessor Symbols , 预处理器符号 ,DONE,补充常用对话框
+DIALOG,455,ctl:24,4294967295,STATIC,1033,&Define:,定义(&D),DONE,补充常用对话框
+DIALOG,455,ctl:25,4294967295,STATIC,1033,U&ndefine:,取消定义(&N),DONE,补充常用对话框
+DIALOG,455,ctl:26,4294967295,BUTTON,1033, Language / Code Generation, 语言 / 代码生成,DONE,补充常用对话框
+DIALOG,455,ctl:27,4294967295,STATIC,1033,&Optimization:,优化(&O):,DONE,补充常用对话框
+DIALOG,455,ctl:28,4294967295,STATIC,1033,&Warnings:,警告(&W):,DONE,补充常用对话框
+DIALOG,455,ctl:29,4294967295,STATIC,1033,"&Include
+Paths","包含
+路径(&I)",DONE,补充常用对话框
+DIALOG,455,ctl:30,4294967295,STATIC,1033,"&Misc
+Controls","杂项
+控制(&M)",DONE,补充常用对话框
+DIALOG,455,ctl:31,4294967295,STATIC,1033,"Compiler
+control
+string","编译器
+控制
+字符串",DONE,补充常用对话框
+DIALOG,482,title,,,1033,Asm,汇编,DONE,补充常用对话框
+DIALOG,482,ctl:0,4294967295,BUTTON,1033, Conditional assembly control Symbols , 条件汇编控制符号 ,DONE,补充常用对话框
+DIALOG,482,ctl:1,4294967295,STATIC,1033,&Set:,赋值(&S),DONE,补充常用对话框
+DIALOG,482,ctl:3,4294967295,STATIC,1033,&Reset:,清除(&R),DONE,补充常用对话框
+DIALOG,482,ctl:5,4294967295,BUTTON,1033, Macro processor , 宏处理器 ,DONE,补充常用对话框
+DIALOG,482,ctl:6,1764,BUTTON,1033,St&andard,标准(&A),DONE,补充常用对话框
+DIALOG,482,ctl:7,1762,BUTTON,1033,&Case sensitive symbols,符号区分大小写(&C),DONE,补充常用对话框
+DIALOG,482,ctl:9,4294967295,STATIC,1033,"&Include
+Paths","包含
+路径(&I)",DONE,补充常用对话框
+DIALOG,482,ctl:12,4294967295,STATIC,1033,"&Misc
+Controls","杂项
+控制(&M)",DONE,补充常用对话框
+DIALOG,482,ctl:14,4294967295,STATIC,1033,"Assembler
+control
+string","汇编器
+控制
+字符串",DONE,补充常用对话框
+DIALOG,819,title,,,1033,PC-Lint Options,PC-Lint 选项,DONE,补充常用对话框
+DIALOG,819,ctl:0,4294967295,STATIC,1033,Lint Executable:,Lint 可执行文件:,DONE,补充常用对话框
+DIALOG,819,ctl:3,2143,BUTTON,1033,Add Compiler Config,添加编译器配置,DONE,补充常用对话框
+DIALOG,819,ctl:4,4294967295,STATIC,1033,&Config File:,配置文件(&C):,DONE,补充常用对话框
+DIALOG,819,ctl:8,2147,BUTTON,1033,Add 'Include' paths,添加包含路径,DONE,补充常用对话框
+DIALOG,819,ctl:9,2098,BUTTON,1033,Add 'Software Packs' paths,添加软件包路径,DONE,补充常用对话框
+DIALOG,819,ctl:10,2099,BUTTON,1033,Verify 'Software Packs' includes,检查软件包头文件,DONE,补充常用对话框
+DIALOG,819,ctl:11,2100,BUTTON,1033,Add 'Preprocessor' symbols,添加预处理器符号,DONE,补充常用对话框
+DIALOG,819,ctl:12,2101,BUTTON,1033,Add 'Define' symbols,添加宏定义,DONE,补充常用对话框
+DIALOG,819,ctl:17,57670,BUTTON,1033,&Help,帮助(&H),DONE,补充常用对话框
+DIALOG,819,ctl:18,4294967295,BUTTON,1033,Include Project Information,包含工程信息,DONE,补充常用对话框
+DIALOG,823,title,,,1033,Static Code Analysis - Analyzer Package Selection,静态代码分析 - 选择分析器包,DONE,补充常用对话框
+DIALOG,823,ctl:2,57670,BUTTON,1033,&Help,帮助(&H),DONE,补充常用对话框
+DIALOG,839,ctl:0,4294967295,STATIC,1033,Rules:,规则:,DONE,补充常用对话框
+DIALOG,839,ctl:2,2145,BUTTON,1033,Setup,设置,DONE,补充常用对话框
+DIALOG,839,ctl:4,2146,BUTTON,1033,Edit,编辑,DONE,补充常用对话框
+DIALOG,839,ctl:5,4294967295,STATIC,1033,Single File: Additional Lint Commands,单文件附加 Lint 命令,DONE,补充常用对话框
+DIALOG,839,ctl:6,4294967295,STATIC,1033,Multiple Files: Additional Lint Commands,多文件附加 Lint 命令,DONE,补充常用对话框
+DIALOG,839,ctl:9,4294967295,STATIC,1033,MISRA Rules Setup and Configuration:,MISRA 规则设置和配置:,DONE,补充常用对话框
+DIALOG,20500,title,,,1033,Tip of the Day,每日提示,DONE,补充常用对话框
+DIALOG,20500,ctl:2,43057,BUTTON,1033,&Next Tip,下一条(&N),DONE,补充常用对话框
+DIALOG,20500,ctl:3,43058,BUTTON,1033,&Previous Tip,上一条(&P),DONE,补充常用对话框
+DIALOG,20500,ctl:4,43059,BUTTON,1033,&Help,帮助(&H),DONE,补充常用对话框
+DIALOG,20500,ctl:5,43060,BUTTON,1033,&Show Tips at Startup,启动时显示提示(&S),DONE,补充常用对话框
+DIALOG,20501,title,,,1033,Windows,窗口,DONE,补充常用对话框
+DIALOG,20501,ctl:1,1,BUTTON,1033,&Activate,激活(&A),DONE,补充常用对话框
+DIALOG,20501,ctl:2,43074,BUTTON,1033,&Close Window,关闭窗口(&C),DONE,补充常用对话框
+DIALOG,20501,ctl:3,43075,BUTTON,1033,&Save,保存(&S),DONE,补充常用对话框
+DIALOG,20501,ctl:4,2,BUTTON,1033,&Cancel,取消(&C),DONE,补充常用对话框
+DIALOG,20501,ctl:5,43077,BUTTON,1033,&Help,帮助(&H),DONE,补充常用对话框
+DIALOG,20501,ctl:6,65535,BUTTON,1033,Open Windows ,已打开的窗口 ,DONE,补充常用对话框
+DIALOG,20502,title,,,1033,Workspace Manager,工作区管理器,DONE,补充常用对话框
+DIALOG,20502,ctl:1,65535,STATIC,1033,Active Workspace:,活动工作区:,DONE,补充常用对话框
+DIALOG,20502,ctl:3,43001,BUTTON,1033,&Open,打开(&O),DONE,补充常用对话框
+DIALOG,20502,ctl:4,43000,BUTTON,1033,&Save,保存(&S),DONE,补充常用对话框
+DIALOG,20502,ctl:5,2,BUTTON,1033,&Cancel,取消(&C),DONE,补充常用对话框
+DIALOG,20502,ctl:6,9,BUTTON,1033,&Help,帮助(&H),DONE,补充常用对话框
+DIALOG,20502,ctl:7,43053,BUTTON,1033,&Done,完成(&D),DONE,补充常用对话框
+DIALOG,22700,title,,,1033,Font and Color Settings,字体和颜色设置,DONE,补充常用对话框
+DIALOG,22700,ctl:2,65535,BUTTON,1033,Color,颜色,DONE,补充常用对话框
+DIALOG,22700,ctl:4,65535,STATIC,1033,&Foreground,前景色(&F),DONE,补充常用对话框
+DIALOG,22700,ctl:5,65535,STATIC,1033,&Background,背景色(&B),DONE,补充常用对话框
+DIALOG,22700,ctl:6,65535,STATIC,1033,Font:,字体:,DONE,补充常用对话框
+DIALOG,22700,ctl:8,1011,BUTTON,1033,Sample,示例,DONE,补充常用对话框
+DIALOG,22700,ctl:9,1006,BUTTON,1033,Reset All,全部重置,DONE,补充常用对话框
+DIALOG,22700,ctl:10,1008,BUTTON,1033,C&hoose Font,选择字体(&H),DONE,补充常用对话框
+DIALOG,22700,ctl:11,1025,BUTTON,1033,Forecolor,前景色,DONE,补充常用对话框
+DIALOG,22700,ctl:12,1026,BUTTON,1033,Backcolor,背景色,DONE,补充常用对话框
+DIALOG,22700,ctl:15,1027,BUTTON,1033,Automatic,自动,DONE,补充常用对话框
+DIALOG,22700,ctl:16,1028,BUTTON,1033,Automatic,自动,DONE,补充常用对话框
+DIALOG,22703,title,,,1033,Font,字体,DONE,补充常用对话框
+DIALOG,22703,ctl:0,1088,STATIC,1033,&Font:,字体(&F):,DONE,补充常用对话框
+DIALOG,22703,ctl:2,1089,STATIC,1033,Font st&yle:,字形(&Y):,DONE,补充常用对话框
+DIALOG,22703,ctl:4,1090,STATIC,1033,&Size:,大小(&S):,DONE,补充常用对话框
+DIALOG,22703,ctl:8,1026,BUTTON,1033,&Apply,应用(&A),DONE,补充常用对话框
+DIALOG,22703,ctl:9,1038,BUTTON,1033,&Help,帮助(&H),DONE,补充常用对话框
+DIALOG,22703,ctl:10,1072,BUTTON,1033,Effects,效果,DONE,补充常用对话框
+DIALOG,22703,ctl:11,1040,BUTTON,1033,Stri&keout,删除线(&K),DONE,补充常用对话框
+DIALOG,22703,ctl:12,1041,BUTTON,1033,&Underline,下划线(&U),DONE,补充常用对话框
+DIALOG,22703,ctl:13,1091,STATIC,1033,&Color:,颜色(&C):,DONE,补充常用对话框
+DIALOG,22703,ctl:15,1073,BUTTON,1033,Sample,示例,DONE,补充常用对话框
+DIALOG,22703,ctl:18,1094,STATIC,1033,Sc&ript:,文字系统(&R):,DONE,补充常用对话框
+DIALOG,32734,ctl:0,4294967295,BUTTON,1033, Preprocessor Symbols , 预处理器符号 ,DONE,补充常用对话框
+DIALOG,32734,ctl:1,4294967295,STATIC,1033,&Define:,定义(&D),DONE,补充常用对话框
+DIALOG,32734,ctl:3,4294967295,STATIC,1033,U&ndefine:,取消定义(&N),DONE,补充常用对话框
+DIALOG,32734,ctl:5,4294967295,STATIC,1033,&Misc Controls:,杂项控制(&M):,DONE,补充常用对话框
+DIALOG,32734,ctl:8,1683,BUTTON,1033,Optimize &for Time,优先优化速度(&F),DONE,补充常用对话框
+DIALOG,32734,ctl:9,4294967295,BUTTON,1033, Optimization, 优化,DONE,补充常用对话框
+DIALOG,32734,ctl:10,4294967295,STATIC,1033,Level:,级别:,DONE,补充常用对话框
+DIALOG,32734,ctl:11,1223,BUTTON,1033,Show Compiler Control String,显示编译器控制字符串,DONE,补充常用对话框
+DIALOG,32736,title,,,1033,Asm,汇编,DONE,补充常用对话框
+DIALOG,32736,ctl:0,4294967295,BUTTON,1033, Conditional Assembly Control Symbols , 条件汇编控制符号 ,DONE,补充常用对话框
+DIALOG,32736,ctl:1,4294967295,STATIC,1033,&Define:,定义(&D),DONE,补充常用对话框
+DIALOG,32736,ctl:3,4294967295,STATIC,1033,U&ndefine:,取消定义(&N),DONE,补充常用对话框
+DIALOG,32736,ctl:5,4294967295,STATIC,1033,&Misc Controls:,杂项控制(&M):,DONE,补充常用对话框
+DIALOG,32736,ctl:7,2230,STATIC,1033,Assembler Option:,汇编器选项:,DONE,补充常用对话框
+DIALOG,32736,ctl:9,1223,BUTTON,1033,Show Assembler Control String,显示汇编器控制字符串,DONE,补充常用对话框
+DIALOG,163,title,,,1033,Target,目标,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:1,4294967295,STATIC,1033,&Xtal (MHz):,晶振(&X)(MHz):,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:3,4294967295,STATIC,1033,Memory Model:,存储模型:,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:5,4294967295,STATIC,1033,Code Rom Size:,代码 ROM 大小:,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:7,4294967295,STATIC,1033,Operating system:,操作系统:,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:9,1570,BUTTON,1033,Use On-chip Code Rom,使用片上代码 ROM,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:10,1571,BUTTON,1033,Use On-chip Arithmetic Unit,使用片上运算单元,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:11,1572,BUTTON,1033,Use On-chip XRAM,使用片上 XRAM,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:12,1716,BUTTON,1033,Use On-chip XRAM,使用片上 XRAM,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:13,1195,BUTTON,1033,Use multiple DPTR registers,使用多个 DPTR 寄存器,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:14,4294967295,BUTTON,1033,Data Threshold,数据阈值,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:21,4294967295,STATIC,1033,Banks:,分区数:,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:23,4294967295,STATIC,1033,Bank Area:,分区范围:,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:25,4294967295,STATIC,1033,End:,结束:,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:28,4294967295,BUTTON,1033,Off-chip Code memory,片外代码存储器,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:40,4294967295,BUTTON,1033,Off-chip Xdata memory,片外 Xdata 存储器,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:53,1583,BUTTON,1033,Code Banking,代码分区,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:54,1223,BUTTON,1033,&Manage ...,管理(&M)...,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:56,4294967295,STATIC,1033,End:,结束:,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:57,4294967295,STATIC,1033,Banks:,分区数:,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:59,4294967295,STATIC,1033,Bank Area:,分区范围:,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:63,1586,BUTTON,1033,'far' memory type support,支持 'far' 存储类型,DONE,补充目标、列表文件与输出设置
+DIALOG,163,ctl:64,1650,BUTTON,1033,Save address extension SFR in interrupts,在中断中保存地址扩展 SFR,DONE,补充目标、列表文件与输出设置
+DIALOG,171,title,,,1033,Listing,列表文件,DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:0,1657,BUTTON,1033,&Select Folder for Listings...,选择列表文件目录(&S)...,DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:1,4294967295,STATIC,1033,Page &Width:,页面宽度(&W):,DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:4,4294967295,STATIC,1033,Pag&e Length:,页面长度(&E):,DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:8,1291,BUTTON,1033,&C Compiler Listing: *.lst (relative Pfad-Ausgabe),&C 编译器列表: *.lst（相对路径）,DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:9,1292,BUTTON,1033,Cond&itional,条件编译(&I),DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:10,1293,BUTTON,1033,Symbols,符号,DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:12,1295,BUTTON,1033,Assem&bly Code,汇编代码(&B),DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:14,1296,BUTTON,1033,C Preprocessor Listing: *.lst (relative Pfad-Ausgabe),C 预处理器列表: *.lst（相对路径）,DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:16,1297,BUTTON,1033,&Assembler Listing: *.lst (relative Pfad-Ausgabe),汇编列表(&A): *.lst（相对路径）,DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:17,1201,BUTTON,1033,Conditional,条件汇编,DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:18,1298,BUTTON,1033,Symbols,符号,DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:19,4294967295,STATIC,1033,Macros:,宏:,DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:21,1300,BUTTON,1033,Cross Reference,交叉引用,DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:22,4294967295,STATIC,1033,&Tab Space:,制表宽度(&T):,DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:26,1301,BUTTON,1033,Linker Listing: *.map (relative Pfad-Ausgabe),链接列表: *.map（相对路径）,DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:27,1211,BUTTON,1033,&Memory Map,内存映射(&M),DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:28,1086,BUTTON,1033,&Public Symbols,公共符号(&P),DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:29,1228,BUTTON,1033,&Local Symbols,局部符号(&L),DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:30,1214,BUTTON,1033,Line &Numbers,行号(&N),DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:31,1229,BUTTON,1033,Comment Records,注释记录,DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:32,1302,BUTTON,1033,Lin&ker Code Listing: *code (relative Pfad-Ausgabe),链接器代码列表(&K): *code（相对路径）,DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:33,1207,BUTTON,1033,Cross &Reference,交叉引用(&R),DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:34,1225,BUTTON,1033,&Generated Symbols,生成的符号(&G),DONE,补充目标、列表文件与输出设置
+DIALOG,171,ctl:35,1227,BUTTON,1033,Library Symb&ols,库符号(&O),DONE,补充目标、列表文件与输出设置
+DIALOG,172,title,,,1033,Output,输出,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:0,1244,BUTTON,1033,Select Folder for &Objects...,选择目标文件目录(&O)...,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:1,1970,STATIC,1033,&Name of Executable:,可执行文件名称(&N):,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:4,1230,BUTTON,1033,Cr&eate Executable: <rel path>\basename,创建可执行文件(&E): <rel path>\basename,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:5,1231,BUTTON,1033,Create &Library: <rel path>\basename,创建库(&L): <rel path>\basename,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:6,1246,BUTTON,1033,&Debug Information,调试信息(&D),DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:7,1530,BUTTON,1033,Bro&wse Information,浏览信息(&W),DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:8,1658,BUTTON,1033,Merge32K Hexfile,合并 32K HEX 文件,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:9,1655,STATIC,1033,Reclen:,记录长度:,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:12,1247,BUTTON,1033,Create HE&X File,创建 HEX 文件(&X),DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:13,1907,STATIC,1033,&HEX Format:,&HEX 格式:,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:15,1651,STATIC,1033,St&art:,起始(&A):,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:17,1652,STATIC,1033,E&nd:,结束(&N):,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:19,1248,BUTTON,1033,Create &Intel AOMF-51: <relpath>\basename.ABS,创建 &Intel AOMF-51: <relpath>\basename.ABS,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:20,1636,STATIC,1033,&FLASH Fill Byte:,&FLASH 填充字节:,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:22,1637,STATIC,1033,Offse&t:,偏移量(&T):,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:24,1715,BUTTON,1033,Create Batch File,创建批处理文件,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:25,4294967295,STATIC,1033,Before Make:,构建前:,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:26,1262,BUTTON,1033,Run &User Program #1:,运行用户程序 #1(&U):,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:29,1265,BUTTON,1033,Run User &Program #2:,运行用户程序 #2(&P):,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:32,4294967295,STATIC,1033,After Make:,构建后:,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:33,1254,BUTTON,1033,&Beep When Complete,完成时蜂鸣(&B),DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:34,1255,BUTTON,1033,&Start Debugging,启动调试(&S),DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:35,1256,BUTTON,1033,&Run tScope Target Debugger,运行 tScope 目标调试器(&R),DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:36,1257,BUTTON,1033,Run User Program #&1:,运行用户程序 #&1:,DONE,补充目标、列表文件与输出设置
+DIALOG,172,ctl:39,1258,BUTTON,1033,Run User Program #&2:,运行用户程序 #&2:,DONE,补充目标、列表文件与输出设置
+DIALOG,32707,title,,,1033,Listing,列表文件,DONE,补充目标、列表文件与输出设置
+DIALOG,32707,ctl:0,1657,BUTTON,1033,&Select Folder for Listings...,选择列表文件目录(&S)...,DONE,补充目标、列表文件与输出设置
+DIALOG,32707,ctl:2,1297,BUTTON,1033,&Assembler Listing: *.lst (relative Pfad-Ausgabe),汇编列表(&A): *.lst（相对路径）,DONE,补充目标、列表文件与输出设置
+DIALOG,32707,ctl:3,1294,BUTTON,1033,High &Level Source,高级语言源码(&L),DONE,补充目标、列表文件与输出设置
+DIALOG,32707,ctl:4,1201,BUTTON,1033,False Conditionals,条件不成立的分支,DONE,补充目标、列表文件与输出设置
+DIALOG,32707,ctl:5,1295,BUTTON,1033,Assem&bly Code,汇编代码(&B),DONE,补充目标、列表文件与输出设置
+DIALOG,32707,ctl:6,1202,BUTTON,1033,&Debugging Directives,调试指令(&D),DONE,补充目标、列表文件与输出设置
+DIALOG,32707,ctl:7,1299,BUTTON,1033,Macro &Expansions,宏展开(&E),DONE,补充目标、列表文件与输出设置
+DIALOG,32707,ctl:9,1298,BUTTON,1033,&Symbols,符号(&S),DONE,补充目标、列表文件与输出设置
+DIALOG,32707,ctl:11,1301,BUTTON,1033,Linker Listing: *.map (relative Pfad-Ausgabe),链接列表: *.map（相对路径）,DONE,补充目标、列表文件与输出设置
+DIALOG,32707,ctl:12,1211,BUTTON,1033,&Memory Map,内存映射(&M),DONE,补充目标、列表文件与输出设置
+DIALOG,32707,ctl:13,1207,BUTTON,1033,Cross &Reference,交叉引用(&R),DONE,补充目标、列表文件与输出设置
+DIALOG,32708,title,,,1033,Output,输出,DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:0,1244,BUTTON,1033,Select Folder for &Objects...,选择目标文件目录(&O)...,DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:1,1970,STATIC,1033,&Name of Executable:,可执行文件名称(&N):,DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:4,1230,BUTTON,1033,Cr&eate Executable: <rel path>\basename,创建可执行文件(&E): <rel path>\basename,DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:5,1231,BUTTON,1033,Create &Library: <rel path>\basename,创建库(&L): <rel path>\basename,DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:6,1246,BUTTON,1033,&Debug Information,调试信息(&D),DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:7,1248,BUTTON,1033,Create &ELF File: <relpath>\basename.ELF,创建 &ELF 文件: <relpath>\basename.ELF,DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:8,1715,BUTTON,1033,Create Batch File,创建批处理文件,DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:9,1247,BUTTON,1033,Create HE&X File,创建 HEX 文件(&X),DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:10,4294967295,STATIC,1033,&HEX Format:,&HEX 格式:,DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:12,1651,STATIC,1033,St&art:,起始(&A):,DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:14,1652,STATIC,1033,E&nd:,结束(&N):,DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:16,1682,BUTTON,1033,B&ig Endian,大端(&I),DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:17,1636,STATIC,1033,&FLASH Fill Byte:,&FLASH 填充字节:,DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:19,1637,STATIC,1033,Offse&t:,偏移量(&T):,DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:21,4294967295,BUTTON,1033,After Make,构建后,DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:22,1254,BUTTON,1033,&Beep When Complete,完成时蜂鸣(&B),DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:23,1255,BUTTON,1033,&Start Debugging,启动调试(&S),DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:24,1256,BUTTON,1033,&Run Target Debugger,运行目标调试器(&R),DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:25,1257,BUTTON,1033,Run User Program #&1:,运行用户程序 #&1:,DONE,补充目标、列表文件与输出设置
+DIALOG,32708,ctl:28,1258,BUTTON,1033,Run User Program #&2:,运行用户程序 #&2:,DONE,补充目标、列表文件与输出设置
+DIALOG,32709,title,,,1033,Target,目标,DONE,补充目标、列表文件与输出设置
+DIALOG,32709,ctl:1,4294967295,STATIC,1033,&Xtal (MHz):,晶振(&X)(MHz):,DONE,补充目标、列表文件与输出设置
+DIALOG,32709,ctl:3,4294967295,STATIC,1033,Operating system:,操作系统:,DONE,补充目标、列表文件与输出设置
+DIALOG,32709,ctl:5,1286,BUTTON,1033,Use On-chip ROM,使用片上 ROM,DONE,补充目标、列表文件与输出设置
+DIALOG,32709,ctl:6,1572,BUTTON,1033,Use On-chip RAM,使用片上 RAM,DONE,补充目标、列表文件与输出设置
+DIALOG,32709,ctl:7,1583,BUTTON,1033,Use On-chip XRAM,使用片上 XRAM,DONE,补充目标、列表文件与输出设置
+DIALOG,32709,ctl:8,4294967295,BUTTON,1033,Off-chip ROM,片外 ROM,DONE,补充目标、列表文件与输出设置
+DIALOG,32709,ctl:20,4294967295,BUTTON,1033,Off-chip RAM,片外 RAM,DONE,补充目标、列表文件与输出设置
+DIALOG,442,ctl:0,1224,BUTTON,1033,Expand All,全部展开,DONE,编辑器、调试与工程对话框
+DIALOG,442,ctl:1,1225,BUTTON,1033,Collapse All,全部折叠,DONE,编辑器、调试与工程对话框
+DIALOG,442,ctl:3,593,BUTTON,1033,Show Grid,显示网格,DONE,编辑器、调试与工程对话框
+DIALOG,581,ctl:0,591,BUTTON,1033,Collapse all,全部折叠,DONE,编辑器、调试与工程对话框
+DIALOG,581,ctl:2,582,BUTTON,1033,Expand all,全部展开,DONE,编辑器、调试与工程对话框
+DIALOG,581,ctl:3,583,BUTTON,1033,Expand prev.,展开上一项,DONE,编辑器、调试与工程对话框
+DIALOG,611,ctl:1,2074,BUTTON,1033,Always show this message,始终显示此消息,DONE,编辑器、调试与工程对话框
+DIALOG,461,ctl:16,4294967295,STATIC,1033,"Sca&tter
+File","分散加载
+文件(&T)",DONE,编辑器、调试与工程对话框
+DIALOG,510,ctl:27,1254,BUTTON,1033,&Beep When Complete,完成时蜂鸣(&B),DONE,编辑器、调试与工程对话框
+DIALOG,510,ctl:28,1255,BUTTON,1033,&Start Debugging,启动调试(&S),DONE,编辑器、调试与工程对话框
+DIALOG,510,ctl:30,4294967295,STATIC,1033,Stop Build/Rebuild #1 on Exit Code:,命令 #1 停止构建的退出码:,DONE,编辑器、调试与工程对话框
+DIALOG,510,ctl:32,4294967295,STATIC,1033,Stop Build/Rebuild #2 on Exit Code:,命令 #2 停止构建的退出码:,DONE,编辑器、调试与工程对话框
+DIALOG,510,ctl:34,1256,BUTTON,1033,&Run 'After-Build' Conditionally,按条件运行构建后命令(&R),DONE,编辑器、调试与工程对话框
+DIALOG,629,title,,,1033,MDK Version 5: Device Support,MDK 5 器件支持,DONE,编辑器、调试与工程对话框
+DIALOG,629,ctl:2,4294967295,STATIC,1033,This project was created in MDK Version 4 project format.,此工程采用 MDK 4 工程格式。,DONE,编辑器、调试与工程对话框
+DIALOG,629,ctl:3,4294967295,STATIC,1033,To continue with the old project format install MDK Version 5 - Legacy Support.,如需继续使用旧格式，请安装 MDK 5 旧版支持包。,DONE,编辑器、调试与工程对话框
+DIALOG,629,ctl:4,4294967295,STATIC,1033,For more information visit,了解详情请访问,DONE,编辑器、调试与工程对话框
+DIALOG,629,ctl:5,4294967295,STATIC,1033,To work with the new MDK Version 5 project format open the dialog,如需使用 MDK 5 的新工程格式，请打开,DONE,编辑器、调试与工程对话框
+DIALOG,629,ctl:7,4294967295,STATIC,1033,Project - Options for Target - Device and select 'Software Packs'.,“工程 → 目标选项 → 器件”，选择“软件包”。,DONE,编辑器、调试与工程对话框
+DIALOG,635,title,,,1033,MDK Version 5: Save µVision5 Project,MDK 5 保存 µVision5 工程,DONE,编辑器、调试与工程对话框
+DIALOG,635,ctl:2,4294967295,STATIC,1033,µVision will save this project in µVision5 format.,µVision 将以 µVision5 格式保存此工程。,DONE,编辑器、调试与工程对话框
+DIALOG,635,ctl:4,4294967295,STATIC,1033,Cancel will cause µVision to discard changed project options and the project will not be updated.,取消将丢弃对工程选项的更改，工程不会更新。,DONE,编辑器、调试与工程对话框
+DIALOG,635,ctl:5,2113,STATIC,1033,Note:,注意:,DONE,编辑器、调试与工程对话框
+DIALOG,636,title,,,1033,µVision Legacy Device Support,µVision 旧版器件支持,DONE,编辑器、调试与工程对话框
+DIALOG,636,ctl:2,4294967295,STATIC,1033,Error: Device Support not found:,错误: 找不到器件支持:,DONE,编辑器、调试与工程对话框
+DIALOG,636,ctl:3,4294967295,STATIC,1033,Device:,器件:,DONE,编辑器、调试与工程对话框
+DIALOG,636,ctl:4,4294967295,STATIC,1033,Vendor:,厂商:,DONE,编辑器、调试与工程对话框
+DIALOG,636,ctl:8,4294967295,STATIC,1033,The device support is part of a Legacy Pack that is not installed on your computer.,此器件所需的支持文件来自尚未安装的旧版软件包。,DONE,编辑器、调试与工程对话框
+DIALOG,636,ctl:9,4294967295,STATIC,1033,To download the missing Legacy Pack visit,要下载缺少的旧版软件包，请访问,DONE,编辑器、调试与工程对话框
+DIALOG,638,title,,,1033,Using an MDK Version 4 Project,使用 MDK 4 工程,DONE,编辑器、调试与工程对话框
+DIALOG,638,ctl:2,4294967295,STATIC,1033,This is an MDK Version 4 project requiring Device Support for Cortex-M based devices.,此 MDK 4 工程需要 Cortex-M 器件支持。,DONE,编辑器、调试与工程对话框
+DIALOG,638,ctl:3,4294967295,STATIC,1033,To work with this project in MDK Version 5 you can:,在 MDK 5 中使用此工程有以下两种方式。,DONE,编辑器、调试与工程对话框
+DIALOG,638,ctl:4,4294967295,STATIC,1033,Most Cortex-M devices are now supported with Software Packs. You can download such a Software Pack and migrate to the new format.,大多数 Cortex-M 器件现已提供软件包。可下载相应软件包并迁移到新格式。,DONE,编辑器、调试与工程对话框
+DIALOG,638,ctl:5,4294967295,STATIC,1033,To continue working with the old project format install the MDK Version 5 - Legacy Support for Cortex-M devices.,如需继续使用旧格式，请安装 MDK 5 的 Cortex-M 旧版支持包。,DONE,编辑器、调试与工程对话框
+DIALOG,638,ctl:6,3,BUTTON,1033,Migrate to Device Pack,迁移到器件包,DONE,编辑器、调试与工程对话框
+DIALOG,638,ctl:7,4,BUTTON,1033,Install Legacy Support,安装旧版支持包,DONE,编辑器、调试与工程对话框
+DIALOG,639,title,,,1033,Using an MDK Version 4 Project,使用 MDK 4 工程,DONE,编辑器、调试与工程对话框
+DIALOG,639,ctl:2,4294967295,STATIC,1033,This is an MDK Version 4 project requiring Device Support for Cortex-M based devices.,此 MDK 4 工程需要 Cortex-M 器件支持。,DONE,编辑器、调试与工程对话框
+DIALOG,639,ctl:3,4294967295,STATIC,1033,To work with this project in MDK Version 5 you can:,在 MDK 5 中使用此工程有以下两种方式。,DONE,编辑器、调试与工程对话框
+DIALOG,639,ctl:4,4294967295,STATIC,1033,The Software Packs are already installed and you may migrate to the new format.,已安装所需软件包，可以迁移到新格式。,DONE,编辑器、调试与工程对话框
+DIALOG,639,ctl:5,3,BUTTON,1033,Migrate to Device Pack,迁移到器件包,DONE,编辑器、调试与工程对话框
+DIALOG,639,ctl:6,4294967295,STATIC,1033,To continue working with the old project format install the MDK Version 5 - Legacy Support for Cortex-M devices.,如需继续使用旧格式，请安装 MDK 5 的 Cortex-M 旧版支持包。,DONE,编辑器、调试与工程对话框
+DIALOG,639,ctl:7,4,BUTTON,1033,Install Legacy Support,安装旧版支持包,DONE,编辑器、调试与工程对话框
+DIALOG,2047,ctl:11,10005,STATIC,1033,Use Project - Manage - Pack Installer or visit,请使用“工程 → 管理 → Pack 安装器”，或访问,DONE,编辑器、调试与工程对话框
+DIALOG,2047,ctl:12,10006,STATIC,1033,to identify and download the Software Pack for this device.,查找并下载此器件的软件包。,DONE,编辑器、调试与工程对话框
+DIALOG,2047,ctl:13,10007,STATIC,1033,"After installation of the Software Pack, open the dialog Project - Options for Target - Device.",安装完成后，打开“工程 → 目标选项 → 器件”。,DONE,编辑器、调试与工程对话框
+DIALOG,2047,ctl:14,10008,STATIC,1033,Choose 'Software Packs' and select the device.,选择“软件包”，再选择所需器件。,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:0,4294967295,STATIC,1033,Min Time,最小时间,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:2,4294967295,STATIC,1033,Max Time,最大时间,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:4,4294967295,STATIC,1033,Range:,范围:,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:6,4294967295,STATIC,1033,Grid,网格,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:9,4294967295,STATIC,1033,Zoom,缩放,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:10,1805,BUTTON,1033,In,+,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:11,1224,BUTTON,1033,Out,-,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:12,1227,BUTTON,1033,All,全,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:15,1228,BUTTON,1033,Code,代码,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:17,4294967295,STATIC,1033,Min/Max,极值,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:18,35468,BUTTON,1033,Auto,自动,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:20,1226,BUTTON,1033,Setup...,设置...,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:21,1229,BUTTON,1033,Export...,导出...,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:22,1230,BUTTON,1033,Load...,加载...,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:23,1231,BUTTON,1033,Save...,保存...,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:24,35470,BUTTON,1033,Adaptive,自适应,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:26,4294967295,STATIC,1033,Update Screen,屏幕更新,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:27,35471,BUTTON,1033,Stop,停止,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:29,4294967295,STATIC,1033,Transition,跳变,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:33,1956,BUTTON,1033,Use DirectX,使用 DirectX,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:34,4294967295,STATIC,1033,Ram usage,RAM 占用,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:36,1957,BUTTON,1033,Signal Info,信号信息,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:37,1958,BUTTON,1033,Cursor,光标,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:38,1959,BUTTON,1033,Signal Sidebar,信号侧栏,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:39,1960,BUTTON,1033,Show Cycles,显示周期,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:42,1964,BUTTON,1033,Amplitude,幅度,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:43,1975,BUTTON,1033,Trace,跟踪,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:44,1963,STATIC,1033,Jump to,跳转到,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:45,35472,BUTTON,1033,Clear,清除,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:46,1981,STATIC,1033,TS Err,时间戳错误,DONE,编辑器、调试与工程对话框
+DIALOG,32719,ctl:47,2114,BUTTON,1033,Timestamps Enable,启用时间戳,DONE,编辑器、调试与工程对话框

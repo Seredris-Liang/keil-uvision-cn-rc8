@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""RC6 第二阶段：原位汉化 .rdata 中未进入 RT_STRING 的 ANSI 界面名称。
+"""可选第二阶段：原位汉化 .rdata 中未进入 RT_STRING 的 ANSI 界面名称。
 
 所有替换都写在原字符串占用的字节范围内（含其原有 NUL 之前的空间），
 不移动节区、不改变长度、不分配新空间。源字节与输入哈希均强校验。
@@ -10,11 +10,11 @@ import hashlib
 import json
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-REPO = HERE.parent / "src" / "keil-uvision-cn-main"
+from catalog import validate_text
+
 EXPECTED_INPUT_SHA256 = "40ea75156fe78e1d77007774a734755eda96956cd2aa80e83db1a67cfa9154ca"
 
-# (文件偏移, 原版 ASCII, 中文). 每个偏移在原版及 RC5 中都必须精确匹配。
+# (文件偏移, 原版 ASCII, 中文). 每个偏移在资源版中都必须精确匹配。
 ENTRIES = [
     (0x7CF0D0, "Instruction Trace", "指令跟踪"),
     (0x7CF0E4, "Logic Analyzer", "逻辑分析仪"),
@@ -81,57 +81,85 @@ ENTRIES = [
     (0x7C3AB0, "Encode in ANSI", "ANSI 编码"),
 ]
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--input", required=True)
-    ap.add_argument("--output", required=True)
-    ap.add_argument("--manifest", required=True)
-    args = ap.parse_args()
-    in_path = Path(args.input).resolve()
-    data = in_path.read_bytes()
-    sha_in = hashlib.sha256(data).hexdigest()
-    if sha_in != EXPECTED_INPUT_SHA256:
-        raise SystemExit(f"input SHA256 mismatch: {sha_in}")
+
+EXPECTED_OUTPUT_SHA256 = "178466e5a82fb78bb23eb1d41ec406bcb69154ba4eaf3290f31b8c922b0e4a2f"
+CURRENT_CAPTIONS = {0x7CF310: "构建输出", 0x795120: "构建输出窗口"}
+
+
+def apply_captions(data, *, legacy=False):
+    """调用方已验证完整资源版 SHA-256。对照原文、结尾 NUL、槽位范围逐条替换。"""
+    from pe_resources import PEFile
+
+    image = PEFile(data)
     out = bytearray(data)
-    records = []
+    records, occupied = [], set()
+    changed = 0
     for offset, original, chinese in ENTRIES:
-        src = original.encode("ascii")
-        dst = chinese.encode("gbk")
-        if b"\0" in dst:
-            raise SystemExit(f"NUL in translation at {offset:#x}")
-        if len(dst) > len(src):
-            raise SystemExit(f"translation too long at {offset:#x}: {len(dst)} > {len(src)} ({chinese})")
-        if data[offset:offset + len(src) + 1] != src + b"\0":
-            raise SystemExit(f"source mismatch at {offset:#x}: {data[offset:offset+len(src)+1]!r}")
-        # 保留原 NUL 分隔符；写入汉字与零填充，不触碰下一个字符串。
-        out[offset:offset + len(src)] = dst + b"\0" * (len(src) - len(dst))
+        if not legacy:
+            chinese = CURRENT_CAPTIONS.get(offset, chinese)
+        validate_text(original, chinese)
+        src, dst = original.encode("ascii"), chinese.encode("gbk")
+        end = offset + len(src)
+        slot = range(offset, end + 1)
+        if (image.off2section(offset) != ".rdata" or image.off2section(end) != ".rdata"
+                or occupied.intersection(slot) or len(dst) > len(src)):
+            raise ValueError(f"ANSI 槽位越界、重叠或译文过长 {offset:#x}")
+        if data[offset:end + 1] != src + b"\0":
+            raise ValueError(f"ANSI 原文或结束符不匹配 {offset:#x}")
+        occupied.update(slot)
+        padded = dst.ljust(len(src), b"\0")
+        out[offset:end] = padded
+        changed += sum(a != b for a, b in zip(src, padded))
         records.append({
             "file_offset": f"0x{offset:x}", "original": original,
             "translation": chinese, "gbk_hex": dst.hex(" "),
             "original_bytes": len(src), "localized_bytes": len(dst),
             "slack_bytes": len(src) - len(dst),
         })
-    assert len(out) == len(data)
-    changed = [i for i, (a, b) in enumerate(zip(data, out)) if a != b]
-    allowed = set()
-    for offset, original, _ in ENTRIES:
-        allowed.update(range(offset, offset + len(original)))
-    if not set(changed) <= allowed:
-        raise SystemExit("changed bytes escaped allowed ANSI caption slots")
-    out_path = Path(args.output).resolve()
-    out_path.write_bytes(out)
-    out_sha = hashlib.sha256(out).hexdigest()
-    manifest = {
-        "description": "RC8: expanded resources + in-place ANSI pane, menu, dialog and configuration captions",
-        "input_sha256": sha_in, "output_sha256": out_sha,
-        "entries": len(records), "changed_byte_count": len(changed),
-        "records": records,
+    return bytes(out), {
+        "description": ("RC8" if legacy else "Local") + ": expanded resources + in-place ANSI pane, menu, dialog and configuration captions",
+        "input_sha256": hashlib.sha256(data).hexdigest(),
+        "output_sha256": hashlib.sha256(out).hexdigest(),
+        "entries": len(records), "changed_byte_count": changed, "records": records,
     }
-    Path(args.manifest).write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"patched={len(records)} changed_bytes={len(changed)}")
-    print(f"input_sha256={sha_in}")
-    print(f"output_sha256={out_sha}")
-    print(f"output={out_path}")
+
+
+def write_outputs(exe, target, manifest, report):
+    """用独占创建避免覆盖任何已有文件（包括输入、硬链接和历史清单）。"""
+    if target.name.lower() == "uv4.exe" or manifest.suffix.lower() != ".json":
+        raise ValueError("不能生成 UV4.exe，且清单必须使用 .json 后缀")
+    payload = (json.dumps(report, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+    created = []
+    try:
+        for path, content in ((manifest, payload), (target, exe)):
+            path.parent.mkdir(parents=True, exist_ok=True)
+            with path.open("xb") as f:
+                created.append(path)
+                f.write(content)
+    except BaseException:
+        for path in created:
+            path.unlink(missing_ok=True)
+        raise
+
+
+def main():
+    ap = argparse.ArgumentParser(description="仅用于复现历史 RC8。新版请用 build.py --ansi")
+    ap.add_argument("--input", type=Path, required=True)
+    ap.add_argument("--output", type=Path, required=True)
+    ap.add_argument("--manifest", type=Path, required=True)
+    args = ap.parse_args()
+    try:
+        data = args.input.read_bytes()
+        if hashlib.sha256(data).hexdigest() != EXPECTED_INPUT_SHA256:
+            raise ValueError("仅接受历史 RC8 资源版输入")
+        out, report = apply_captions(data, legacy=True)
+        if report["output_sha256"] != EXPECTED_OUTPUT_SHA256:
+            raise ValueError("输出与 RC8 历史哈希不一致")
+        write_outputs(out, args.output, args.manifest, report)
+        print(f"RC8 SHA-256 {report['output_sha256']}")
+    except (OSError, ValueError) as exc:
+        ap.exit(1, f"错误：{exc}\n")
+
 
 if __name__ == "__main__":
     main()
